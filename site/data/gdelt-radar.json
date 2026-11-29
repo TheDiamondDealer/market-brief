@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-11-29T03:43:56Z",
+  "generatedAtUtc": "2026-11-29T13:20:15Z",
   "provider": {
     "id": "gdelt-doc-2",
     "name": "GDELT DOC 2.0 API",
@@ -11,11 +11,11 @@
     "status": "partial",
     "expectedCadence": "Hourly",
     "queryCount": 6,
-    "successfulQueryCount": 4,
-    "rawArticleCount": 200,
+    "successfulQueryCount": 2,
+    "rawArticleCount": 100,
     "selectedArticleCount": 48,
-    "lastSuccessfulAt": "2026-11-29T03:43:56Z",
-    "error": "strategic-materials: HTTPError: HTTP Error 429: Too Many Requests; ags-softs: HTTPError: HTTP Error 429: Too Many Requests"
+    "lastSuccessfulAt": "2026-11-29T13:20:15Z",
+    "error": "strategic-materials: HTTPError: HTTP Error 429: Too Many Requests; ags-softs: HTTPError: HTTP Error 429: Too Many Requests; semiconductors-ai: HTTPError: HTTP Error 429: Too Many Requests; macro-policy: HTTPError: HTTP Error 429: Too Many Requests"
   },
   "disclaimer": "Unverified discovery radar. A GDELT match is evidence that media coverage exists, not proof that the underlying claim is true or financially material.",
   "topics": [
@@ -52,281 +52,815 @@
   ],
   "articles": [
     {
-      "id": "c06649dc153917ce2f2c",
-      "title": "Michael Burry Stock Tracker Puts Oracle Five - Year Default Risk at 23 %",
-      "url": "https://econotimes.com/Michael-Burry-Stock-Tracker-Puts-Oracle-s-Five-Year-Default-Risk-at-23-1781431",
-      "domain": "econotimes.com",
+      "id": "068cb30c118174311c7c",
+      "title": "Eni secures Indonesian approval for $8 Tcf Geliga - Gula gas development",
+      "url": "https://tradearabia.com:443/News/490127/Eni-secures-Indonesian-approval-for-$8-Tcf-Geliga-Gula-gas-development",
+      "domain": "tradearabia.com",
+      "language": "English",
+      "sourceCountry": "United Arab Emirates",
+      "seenAt": "2026-11-29T10:45:00Z",
+      "firstSeenAt": "2026-11-29T10:45:00Z",
+      "topicIds": [
+        "energy-security",
+        "gas-markets"
+      ],
+      "topics": [
+        "Energy & security",
+        "Gas markets"
+      ],
+      "assets": [
+        "brent",
+        "defence",
+        "gas-uk",
+        "gas-us",
+        "uranium",
+        "wti"
+      ],
+      "materialityScore": 28,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 2
+    },
+    {
+      "id": "17fd56dbf13e9485b858",
+      "title": "Cyprus needs a new energy strategy before it too late",
+      "url": "https://cyprus-mail.com/2026/11/29/cyprus-needs-a-new-energy-strategy-before-it-is-too-late",
+      "domain": "cyprus-mail.com",
+      "language": "English",
+      "sourceCountry": "Cyprus",
+      "seenAt": "2026-11-29T12:45:00Z",
+      "firstSeenAt": "2026-11-29T12:45:00Z",
+      "topicIds": [
+        "energy-security",
+        "gas-markets"
+      ],
+      "topics": [
+        "Energy & security",
+        "Gas markets"
+      ],
+      "assets": [
+        "brent",
+        "defence",
+        "gas-uk",
+        "gas-us",
+        "uranium",
+        "wti"
+      ],
+      "materialityScore": 26,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 2
+    },
+    {
+      "id": "e615fb82b5dea7064806",
+      "title": "Enerji Düzenlemeleri İçeren Kanun Teklifi TBMMye Sunuluyor",
+      "url": "https://www.haberaktuel.com/enerji-duzenlemeleri-iceren-kanun-teklifi-tbmmye-sunuluyor-3536124",
+      "domain": "haberaktuel.com",
+      "language": "Turkish",
+      "sourceCountry": "Turkey",
+      "seenAt": "2026-11-29T12:45:00Z",
+      "firstSeenAt": "2026-11-29T12:45:00Z",
+      "topicIds": [
+        "gas-markets"
+      ],
+      "topics": [
+        "Gas markets"
+      ],
+      "assets": [
+        "gas-uk",
+        "gas-us"
+      ],
+      "materialityScore": 26,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "92f213ec122af864131b",
+      "title": "Südkaporwale in Patagonien und der Gasexport",
+      "url": "https://www.tierwelt.ch/artikel/wildtiere-zoo/suedkaporwale-in-patagonien-gasexport-plaene-bereiten-walbeobachtern-sorge",
+      "domain": "tierwelt.ch",
+      "language": "German",
+      "sourceCountry": "Switzerland",
+      "seenAt": "2026-11-29T12:30:00Z",
+      "firstSeenAt": "2026-11-29T12:30:00Z",
+      "topicIds": [
+        "gas-markets"
+      ],
+      "topics": [
+        "Gas markets"
+      ],
+      "assets": [
+        "gas-uk",
+        "gas-us"
+      ],
+      "materialityScore": 26,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "dbe6b40997091d5e9ec9",
+      "title": "Enerjiye ilişkin düzenlemeleri de içeren kanun teklifi TBMMye geliyor",
+      "url": "https://bigpara.hurriyet.com.tr/haberler/ekonomi-haberleri/enerjiye-iliskin-duzenlemeleri-de-iceren-kanun-teklifi-tbmmye-geliyor_ID102296302/",
+      "domain": "bigpara.hurriyet.com.tr",
+      "language": "Turkish",
+      "sourceCountry": "Turkey",
+      "seenAt": "2026-11-29T12:15:00Z",
+      "firstSeenAt": "2026-11-29T12:15:00Z",
+      "topicIds": [
+        "gas-markets"
+      ],
+      "topics": [
+        "Gas markets"
+      ],
+      "assets": [
+        "gas-uk",
+        "gas-us"
+      ],
+      "materialityScore": 26,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "d78fe827e38fabe4ba18",
+      "title": "Iran war to keep OPEC+ oil output unchanged",
+      "url": "https://www.illawarramercury.com.au/story/9400189/iran-war-to-keep-opec-oil-output-unchanged/",
+      "domain": "illawarramercury.com.au",
+      "language": "English",
+      "sourceCountry": "Australia",
+      "seenAt": "2026-11-29T12:15:00Z",
+      "firstSeenAt": "2026-11-29T12:15:00Z",
+      "topicIds": [
+        "energy-security"
+      ],
+      "topics": [
+        "Energy & security"
+      ],
+      "assets": [
+        "brent",
+        "defence",
+        "gas-uk",
+        "gas-us",
+        "uranium",
+        "wti"
+      ],
+      "materialityScore": 26,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "798f68ab7ead1e3fcf03",
+      "title": "Energía , geopolítica e inteligencia artificial : las claves de una oportunidad estratégica para la Argentina",
+      "url": "https://tn.com.ar/opinion/2026/11/29/energia-geopolitica-e-inteligencia-artificial-las-claves-de-una-oportunidad-estrategica-para-la-argentina/",
+      "domain": "tn.com.ar",
+      "language": "Spanish",
+      "sourceCountry": "Argentina",
+      "seenAt": "2026-11-29T10:45:00Z",
+      "firstSeenAt": "2026-11-29T10:45:00Z",
+      "topicIds": [
+        "energy-security",
+        "gas-markets"
+      ],
+      "topics": [
+        "Energy & security",
+        "Gas markets"
+      ],
+      "assets": [
+        "brent",
+        "defence",
+        "gas-uk",
+        "gas-us",
+        "semiconductors",
+        "uranium",
+        "wti"
+      ],
+      "materialityScore": 20,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 2
+    },
+    {
+      "id": "b943e2e75842c9703854",
+      "title": "Adıyaman Gölbaşı nda doğalgaz sızıntısı 6 kişilik aileyi hastanelik etti",
+      "url": "https://www.haberler.com/3-sayfa/adiyaman-golbasi-nda-dogalgaz-sizintisi-6-kisilik-20473346-haberi/",
+      "domain": "haberler.com",
+      "language": "Turkish",
+      "sourceCountry": "Turkey",
+      "seenAt": "2026-11-29T10:45:00Z",
+      "firstSeenAt": "2026-11-29T10:45:00Z",
+      "topicIds": [
+        "gas-markets"
+      ],
+      "topics": [
+        "Gas markets"
+      ],
+      "assets": [
+        "gas-uk",
+        "gas-us"
+      ],
+      "materialityScore": 20,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "da9eeaeac94464ddf225",
+      "title": "Bir dönem adı terörle anılan Gabarda hedef belli oldu",
+      "url": "https://www.yeniakit.com.tr/haber/bir-donem-adi-terorle-anilan-gabarda-hedef-belli-oldu-2036307.html",
+      "domain": "yeniakit.com.tr",
+      "language": "Turkish",
+      "sourceCountry": "Turkey",
+      "seenAt": "2026-11-29T10:45:00Z",
+      "firstSeenAt": "2026-11-29T10:45:00Z",
+      "topicIds": [
+        "energy-security"
+      ],
+      "topics": [
+        "Energy & security"
+      ],
+      "assets": [
+        "brent",
+        "defence",
+        "gas-uk",
+        "gas-us",
+        "uranium",
+        "wti"
+      ],
+      "materialityScore": 20,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "ece669b4daee156f0ae9",
+      "title": "조선주 , 하루 5~8 % 반등에도 11월은 마이너스 … 회복 열쇠는 본업",
+      "url": "https://www.etoday.co.kr/news/view/2654099",
+      "domain": "etoday.co.kr",
+      "language": "Korean",
+      "sourceCountry": "South Korea",
+      "seenAt": "2026-11-29T10:30:00Z",
+      "firstSeenAt": "2026-11-29T10:30:00Z",
+      "topicIds": [
+        "energy-security",
+        "gas-markets"
+      ],
+      "topics": [
+        "Energy & security",
+        "Gas markets"
+      ],
+      "assets": [
+        "brent",
+        "defence",
+        "gas-uk",
+        "gas-us",
+        "uranium",
+        "wti"
+      ],
+      "materialityScore": 20,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 2
+    },
+    {
+      "id": "07681574e843aa7359ae",
+      "title": "Все по - скъпият руски газ поставя под съмнение Силата на Сибир 2",
+      "url": "https://www.segabg.com/hot/category-foreign-country/vse-po-skupiyat-ruski-gaz-postavya-pod-sumnenie-silata-na-sibir-2",
+      "domain": "segabg.com",
+      "language": "Bulgarian",
+      "sourceCountry": "Bulgaria",
+      "seenAt": "2026-11-29T10:30:00Z",
+      "firstSeenAt": "2026-11-29T10:30:00Z",
+      "topicIds": [
+        "gas-markets"
+      ],
+      "topics": [
+        "Gas markets"
+      ],
+      "assets": [
+        "gas-uk",
+        "gas-us"
+      ],
+      "materialityScore": 20,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "2e8bf7d11d78deb9558d",
+      "title": "首创脱碳工艺 ！ 海上富碳气田实现二氧化碳封存利用双向收益 - 今晚在线 - www . jwb . com . cn",
+      "url": "https://www.jwb.com.cn/yule/2026/1129/8370.html",
+      "domain": "jwb.com.cn",
+      "language": "Chinese",
+      "sourceCountry": "China",
+      "seenAt": "2026-11-29T10:30:00Z",
+      "firstSeenAt": "2026-11-29T10:30:00Z",
+      "topicIds": [
+        "gas-markets"
+      ],
+      "topics": [
+        "Gas markets"
+      ],
+      "assets": [
+        "gas-uk",
+        "gas-us"
+      ],
+      "materialityScore": 20,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "980deeda10e71093dc3f",
+      "title": "Oil notches first weekly gain in November on supply fears | The Peninsula Qatar",
+      "url": "http://thepeninsulaqatar.com/article/29/11/2026/oil-notches-first-weekly-gain-in-november-on-supply-fears",
+      "domain": "thepeninsulaqatar.com",
+      "language": "English",
+      "sourceCountry": "Qatar",
+      "seenAt": "2026-11-29T10:15:00Z",
+      "firstSeenAt": "2026-11-29T10:15:00Z",
+      "topicIds": [
+        "energy-security",
+        "gas-markets"
+      ],
+      "topics": [
+        "Energy & security",
+        "Gas markets"
+      ],
+      "assets": [
+        "brent",
+        "defence",
+        "gas-uk",
+        "gas-us",
+        "uranium",
+        "wti"
+      ],
+      "materialityScore": 20,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 2
+    },
+    {
+      "id": "2a72cb38ada8627fea60",
+      "title": "تطورات سوق النفط .. عرقاب يشارك في اجتماعات أوبك / أوبك+ – النهار أونلاين",
+      "url": "https://www.ennaharonline.com/%D8%AA%D8%B7%D9%88%D8%B1%D8%A7%D8%AA-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%B9%D8%B1%D9%82%D8%A7%D8%A8-%D9%8A%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9/",
+      "domain": "ennaharonline.com",
+      "language": "Arabic",
+      "sourceCountry": "Algeria",
+      "seenAt": "2026-11-29T10:15:00Z",
+      "firstSeenAt": "2026-11-29T10:15:00Z",
+      "topicIds": [
+        "energy-security"
+      ],
+      "topics": [
+        "Energy & security"
+      ],
+      "assets": [
+        "brent",
+        "defence",
+        "gas-uk",
+        "gas-us",
+        "uranium",
+        "wti"
+      ],
+      "materialityScore": 20,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "a51984b3840469b1d8da",
+      "title": "আজ বৈঠকে বসছে ওপেক প্লাস : Daily Naya Diganta ( দৈনিক নয়া দিগন্ত )",
+      "url": "https://www.dailynayadiganta.com/post/international/1073838",
+      "domain": "dailynayadiganta.com",
+      "language": "Bengali",
+      "sourceCountry": "Bangladesh",
+      "seenAt": "2026-11-29T09:45:00Z",
+      "firstSeenAt": "2026-11-29T09:45:00Z",
+      "topicIds": [
+        "energy-security"
+      ],
+      "topics": [
+        "Energy & security"
+      ],
+      "assets": [
+        "brent",
+        "defence",
+        "gas-uk",
+        "gas-us",
+        "uranium",
+        "wti"
+      ],
+      "materialityScore": 20,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "fbb2f8c6ac7d8ac78eae",
+      "title": "Pétrole : lArabie saoudite , la Russie et les 19 membres de lOpep + face au casse - tête des quotas de production pour 2027",
+      "url": "https://www.sudouest.fr:443/international/moyen-orient/petrole-l-arabie-saoudite-la-russie-et-les-19-membres-de-l-opep-face-au-casse-tete-des-quotas-de-production-pour-2027-31715321.php",
+      "domain": "sudouest.fr",
+      "language": "French",
+      "sourceCountry": "France",
+      "seenAt": "2026-11-29T09:45:00Z",
+      "firstSeenAt": "2026-11-29T09:45:00Z",
+      "topicIds": [
+        "energy-security"
+      ],
+      "topics": [
+        "Energy & security"
+      ],
+      "assets": [
+        "brent",
+        "defence",
+        "gas-uk",
+        "gas-us",
+        "uranium",
+        "wti"
+      ],
+      "materialityScore": 20,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "2674fdd47ef6c860ae1c",
+      "title": "Российский СПГ спустя полгода . Что изменилось и во сколько Европе обойдется запрет на его импорт ? ( The National Interest , США )",
+      "url": "https://inosmi.ru/20261129/rossiya-281429976.html",
+      "domain": "inosmi.ru",
+      "language": "Russian",
+      "sourceCountry": "Russia",
+      "seenAt": "2026-11-29T09:30:00Z",
+      "firstSeenAt": "2026-11-29T09:30:00Z",
+      "topicIds": [
+        "energy-security",
+        "gas-markets"
+      ],
+      "topics": [
+        "Energy & security",
+        "Gas markets"
+      ],
+      "assets": [
+        "brent",
+        "defence",
+        "gas-uk",
+        "gas-us",
+        "uranium",
+        "wti"
+      ],
+      "materialityScore": 20,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 2
+    },
+    {
+      "id": "4b9350cee0c68e0bc2e9",
+      "title": "Сенатор оценил отношения России и Европы",
+      "url": "https://www.infox.ru/news/251/393672-senator-ocenil-otnosenia-rossii-i-evropy",
+      "domain": "infox.ru",
+      "language": "Russian",
+      "sourceCountry": "Russia",
+      "seenAt": "2026-11-29T09:15:00Z",
+      "firstSeenAt": "2026-11-29T09:15:00Z",
+      "topicIds": [
+        "energy-security",
+        "gas-markets"
+      ],
+      "topics": [
+        "Energy & security",
+        "Gas markets"
+      ],
+      "assets": [
+        "brent",
+        "defence",
+        "gas-uk",
+        "gas-us",
+        "uranium",
+        "wti"
+      ],
+      "materialityScore": 20,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 2
+    },
+    {
+      "id": "b53d11ea0f2d485f18af",
+      "title": "تحالف أوبك+ يستعد لمفاوضات صعبة حول إنتاج النفط في 2027 | اقتصاد",
+      "url": "https://www.ammonnews.net/article/1048648",
+      "domain": "ammonnews.net",
+      "language": "Arabic",
+      "sourceCountry": "Jordan",
+      "seenAt": "2026-11-29T09:15:00Z",
+      "firstSeenAt": "2026-11-29T09:15:00Z",
+      "topicIds": [
+        "energy-security"
+      ],
+      "topics": [
+        "Energy & security"
+      ],
+      "assets": [
+        "brent",
+        "defence",
+        "gas-uk",
+        "gas-us",
+        "uranium",
+        "wti"
+      ],
+      "materialityScore": 20,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "ca1975dbf0de9c8b1f7a",
+      "title": "Germany gas storage levels drop to 54 . 5 %",
+      "url": "https://en.apa.az/europe/germanys-gas-storage-levels-drop-to-545-539172",
+      "domain": "en.apa.az",
+      "language": "English",
+      "sourceCountry": "Azerbaijan",
+      "seenAt": "2026-11-29T07:15:00Z",
+      "firstSeenAt": "2026-11-29T07:15:00Z",
+      "topicIds": [
+        "gas-markets"
+      ],
+      "topics": [
+        "Gas markets"
+      ],
+      "assets": [
+        "gas-uk",
+        "gas-us"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "d687a28c3bb325ed853a",
+      "title": "Enterprise Products : 3 Key Takeaways for Long - Term Investors",
+      "url": "https://www.fool.com/earnings/takeaways/2026/11/29/enterprise-products-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+      "domain": "fool.com",
       "language": "English",
       "sourceCountry": "United States",
-      "seenAt": "2026-11-29T01:45:00Z",
-      "firstSeenAt": "2026-11-29T01:45:00Z",
+      "seenAt": "2026-11-29T07:15:00Z",
+      "firstSeenAt": "2026-11-29T07:15:00Z",
       "topicIds": [
-        "semiconductors-ai"
+        "gas-markets"
       ],
       "topics": [
-        "Semiconductors & AI infrastructure"
+        "Gas markets"
       ],
       "assets": [
-        "ai-infrastructure",
-        "semiconductors"
+        "gas-uk",
+        "gas-us"
       ],
-      "materialityScore": 34,
+      "materialityScore": 14,
       "sourceTier": "discovery",
       "verificationStatus": "unverified",
       "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
       "duplicateCount": 1
     },
     {
-      "id": "5a694cf99af250bac1e1",
-      "title": "HBM4 · 파운드리 승진자 몰아준 삼성 인사 … 젠슨 황 복귀 속 美 대중 규제 변수 부상 [ 위클리반도체 ]",
-      "url": "https://www.ddaily.co.kr:443/page/view/2026112909023807146",
-      "domain": "ddaily.co.kr",
-      "language": "Korean",
-      "sourceCountry": "South Korea",
-      "seenAt": "2026-11-29T02:30:00Z",
-      "firstSeenAt": "2026-11-29T02:30:00Z",
-      "topicIds": [
-        "semiconductors-ai"
-      ],
-      "topics": [
-        "Semiconductors & AI infrastructure"
-      ],
-      "assets": [
-        "ai-infrastructure",
-        "semiconductors"
-      ],
-      "materialityScore": 26,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "667ab2df3692c5881fd2",
-      "title": "[ 단독 ] 삼성전자 , 내년 하반기부터 인간형 로봇 공장 투입 … 두뇌는 엔비디아 칩",
-      "url": "https://www.hani.co.kr/arti/economy/marketing/1289561.html",
-      "domain": "hani.co.kr",
-      "language": "Korean",
-      "sourceCountry": "South Korea",
-      "seenAt": "2026-11-29T02:30:00Z",
-      "firstSeenAt": "2026-11-29T02:30:00Z",
-      "topicIds": [
-        "semiconductors-ai"
-      ],
-      "topics": [
-        "Semiconductors & AI infrastructure"
-      ],
-      "assets": [
-        "ai-infrastructure",
-        "semiconductors"
-      ],
-      "materialityScore": 26,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "beca2ebbe02e7f285811",
-      "title": "K - AI 얼라이언스 , 회원사 100곳 · 기업가치 100조원 생태계 구축 추진",
-      "url": "https://www.ddaily.co.kr:443/page/view/2026112909265499753",
-      "domain": "ddaily.co.kr",
-      "language": "Korean",
-      "sourceCountry": "South Korea",
-      "seenAt": "2026-11-29T02:30:00Z",
-      "firstSeenAt": "2026-11-29T02:30:00Z",
-      "topicIds": [
-        "semiconductors-ai"
-      ],
-      "topics": [
-        "Semiconductors & AI infrastructure"
-      ],
-      "assets": [
-        "ai-infrastructure",
-        "semiconductors"
-      ],
-      "materialityScore": 26,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "933d2b7eb4fca480bbb1",
-      "title": "Iran Rial Falls to Near 3 Million to US Dollar as Sanctions , Blockade Weigh",
-      "url": "https://english.aawsat.com/world/5346669-iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh",
-      "domain": "english.aawsat.com",
-      "language": "English",
-      "sourceCountry": "Syria",
-      "seenAt": "2026-11-28T17:45:00Z",
-      "firstSeenAt": "2026-11-28T17:45:00Z",
-      "topicIds": [
-        "macro-policy"
-      ],
-      "topics": [
-        "Macro, trade & policy"
-      ],
-      "assets": [
-        "global-equities",
-        "rates",
-        "us-dollar"
-      ],
-      "materialityScore": 26,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "a6efcdb1494696a141c0",
-      "title": "Arab News | Iran rial falls to near 3 million to US dollar as sanctions , blockade weigh",
-      "url": "https://www.arabnews.com/middle-east/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-3014407",
-      "domain": "arabnews.com",
-      "language": "English",
-      "sourceCountry": "Saudi Arabia",
-      "seenAt": "2026-11-28T17:45:00Z",
-      "firstSeenAt": "2026-11-28T17:45:00Z",
-      "topicIds": [
-        "macro-policy"
-      ],
-      "topics": [
-        "Macro, trade & policy"
-      ],
-      "assets": [
-        "global-equities",
-        "rates",
-        "us-dollar"
-      ],
-      "materialityScore": 26,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "63108d4a86e9f7b09ad2",
-      "title": "Nomura Sees 60 % Chance of 50 - Bps RBI Rate Hike",
-      "url": "https://www.businessworld.in/article/nomura-sees-60-chance-of-50-bps-rbi-rate-hike-635664",
-      "domain": "businessworld.in",
+      "id": "04f7faa1e10c54c43fe5",
+      "title": "GAIL plans data centre foray , seeks 50 : 50 JV partner for 5 MW Haryana facility",
+      "url": "https://www.thehindubusinessline.com/companies/gail-plans-data-centre-foray-seeks-5050-jv-partner-for-5-mw-haryana-facility/article71757025.ece",
+      "domain": "thehindubusinessline.com",
       "language": "English",
       "sourceCountry": "India",
-      "seenAt": "2026-11-28T19:45:00Z",
-      "firstSeenAt": "2026-11-28T19:45:00Z",
+      "seenAt": "2026-11-29T07:15:00Z",
+      "firstSeenAt": "2026-11-29T07:15:00Z",
       "topicIds": [
-        "macro-policy"
+        "gas-markets"
       ],
       "topics": [
-        "Macro, trade & policy"
-      ],
-      "assets": [
-        "global-equities",
-        "rates",
-        "us-dollar"
-      ],
-      "materialityScore": 25,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "fd7f92aaad924abf8e1e",
-      "title": "BB governor signals further policy rate cuts",
-      "url": "https://www.thedailystar.net/business/economy/news/bb-governor-signals-further-policy-rate-cuts-4335351",
-      "domain": "thedailystar.net",
-      "language": "English",
-      "sourceCountry": "Bangladesh",
-      "seenAt": "2026-11-28T19:00:00Z",
-      "firstSeenAt": "2026-11-28T19:00:00Z",
-      "topicIds": [
-        "macro-policy"
-      ],
-      "topics": [
-        "Macro, trade & policy"
-      ],
-      "assets": [
-        "global-equities",
-        "rates",
-        "us-dollar"
-      ],
-      "materialityScore": 25,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "fce9c78ed4d6306ce945",
-      "title": "Netizens Brand Trump a Compulsive Liar Over Inflation Claim as New Tariffs Target 14 Economies",
-      "url": "https://www.ibtimes.co.uk/netizens-brand-trump-compulsive-liar-over-inflation-claim-new-tariffs-target-14-economies-1835369",
-      "domain": "ibtimes.co.uk",
-      "language": "English",
-      "sourceCountry": "United Kingdom",
-      "seenAt": "2026-11-28T14:45:00Z",
-      "firstSeenAt": "2026-11-28T14:45:00Z",
-      "topicIds": [
-        "macro-policy"
-      ],
-      "topics": [
-        "Macro, trade & policy"
-      ],
-      "assets": [
-        "global-equities",
-        "rates",
-        "us-dollar"
-      ],
-      "materialityScore": 24,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "541c257f289ff80a2ffd",
-      "title": "From Amazon to FedEx , US Government Issues Billions in Tariff Refunds to Businesses",
-      "url": "https://www.theepochtimes.com/business/from-amazon-to-fedex-us-government-issues-billions-in-tariff-refunds-to-businesses-6129982",
-      "domain": "theepochtimes.com",
-      "language": "English",
-      "sourceCountry": "United States",
-      "seenAt": "2026-11-28T12:30:00Z",
-      "firstSeenAt": "2026-11-28T12:30:00Z",
-      "topicIds": [
-        "macro-policy"
-      ],
-      "topics": [
-        "Macro, trade & policy"
-      ],
-      "assets": [
-        "global-equities",
-        "rates",
-        "us-dollar"
-      ],
-      "materialityScore": 24,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "2c054fe9feb2fbe1abef",
-      "title": "SpaceX One Million Data Center Satellites Got FCC Approval , But Plans To Park Unneeded Satellites Around The Sun Are On Hold",
-      "url": "https://wccftech.com/spacexs-one-million-data-center-satellites-got-fcc-approval-but-plans-to-park-unneeded-satellites-around-the-sun-are-on-hold/",
-      "domain": "wccftech.com",
-      "language": "English",
-      "sourceCountry": "United States",
-      "seenAt": "2026-11-28T05:15:00Z",
-      "firstSeenAt": "2026-11-28T05:15:00Z",
-      "topicIds": [
-        "semiconductors-ai"
-      ],
-      "topics": [
-        "Semiconductors & AI infrastructure"
+        "Gas markets"
       ],
       "assets": [
         "ai-infrastructure",
-        "semiconductors"
+        "gas-uk",
+        "gas-us"
       ],
-      "materialityScore": 22,
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "f6a2da91491cae0fd036",
+      "title": "NGC re - engages Moody as outlook improves to Stable | Local Business",
+      "url": "https://trinidadexpress.com/business/local/ngc-re-engages-moody-s-as-outlook-improves-to-stable/article_1bcea25b-8467-4c5b-9e40-c3d4433a14b3.html",
+      "domain": "trinidadexpress.com",
+      "language": "English",
+      "sourceCountry": "Trinidad and Tobago",
+      "seenAt": "2026-11-29T05:45:00Z",
+      "firstSeenAt": "2026-11-29T05:45:00Z",
+      "topicIds": [
+        "gas-markets"
+      ],
+      "topics": [
+        "Gas markets"
+      ],
+      "assets": [
+        "gas-uk",
+        "gas-us"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "d2ae5d0e1d2bedfadbe1",
+      "title": "Antalya , la COP indecisa e la lezione per lEuropa : clima e sicurezza energetica non si possono più separare",
+      "url": "https://www.secoloditalia.it/2026/11/antalya-la-cop-indecisa-e-la-lezione-per-leuropa-passare-dal-consenso-universale-a-unalleanza-per-lenergia/",
+      "domain": "secoloditalia.it",
+      "language": "Italian",
+      "sourceCountry": "Italy",
+      "seenAt": "2026-11-29T05:45:00Z",
+      "firstSeenAt": "2026-11-29T05:45:00Z",
+      "topicIds": [
+        "gas-markets"
+      ],
+      "topics": [
+        "Gas markets"
+      ],
+      "assets": [
+        "gas-uk",
+        "gas-us"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "70f1ad647aaded476c75",
+      "title": "廢除非核家園公投743萬人力挺 ！ 彭博 ： 晶片重鎮台灣迎核能政策轉折 | 公投與大選總覽 | 要聞",
+      "url": "https://udn.com/news/story/125076/9909045",
+      "domain": "udn.com",
+      "language": "Chinese",
+      "sourceCountry": "Taiwan",
+      "seenAt": "2026-11-29T05:45:00Z",
+      "firstSeenAt": "2026-11-29T05:45:00Z",
+      "topicIds": [
+        "energy-security"
+      ],
+      "topics": [
+        "Energy & security"
+      ],
+      "assets": [
+        "brent",
+        "defence",
+        "gas-uk",
+        "gas-us",
+        "uranium",
+        "wti"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "4ff3da596d6999542a80",
+      "title": "廢除非核家園公投743萬人力挺 ！ 彭博 ： 晶片重鎮台灣迎核能政策轉折 | 公投與大選總覽 | 要聞",
+      "url": "https://udn.com/news/story/6809/9909045",
+      "domain": "udn.com",
+      "language": "Chinese",
+      "sourceCountry": "Taiwan",
+      "seenAt": "2026-11-29T05:45:00Z",
+      "firstSeenAt": "2026-11-29T05:45:00Z",
+      "topicIds": [
+        "energy-security"
+      ],
+      "topics": [
+        "Energy & security"
+      ],
+      "assets": [
+        "brent",
+        "defence",
+        "gas-uk",
+        "gas-us",
+        "uranium",
+        "wti"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "49df21a5a904f480652a",
+      "title": "Daily natural gas output at Xinjiang Oilfield , Northwest China , exceeds 17 million cubic meters , hitting a record high",
+      "url": "https://www.globaltimes.cn/page/202611/1375254.shtml",
+      "domain": "globaltimes.cn",
+      "language": "English",
+      "sourceCountry": "China",
+      "seenAt": "2026-11-29T05:15:00Z",
+      "firstSeenAt": "2026-11-29T05:15:00Z",
+      "topicIds": [
+        "energy-security",
+        "gas-markets"
+      ],
+      "topics": [
+        "Energy & security",
+        "Gas markets"
+      ],
+      "assets": [
+        "brent",
+        "defence",
+        "gas-uk",
+        "gas-us",
+        "uranium",
+        "wti"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 2
+    },
+    {
+      "id": "be7d21d70e79dc27a582",
+      "title": "Türkiyenin 2040 milli enerji vizyonu",
+      "url": "https://www.aksam.com.tr/yazarlar/dr-eray-gucluer/turkiyenin-2040-milli-enerji-vizyonu/haber-1718201",
+      "domain": "aksam.com.tr",
+      "language": "Turkish",
+      "sourceCountry": "Turkey",
+      "seenAt": "2026-11-29T05:15:00Z",
+      "firstSeenAt": "2026-11-29T05:15:00Z",
+      "topicIds": [
+        "energy-security"
+      ],
+      "topics": [
+        "Energy & security"
+      ],
+      "assets": [
+        "brent",
+        "defence",
+        "gas-uk",
+        "gas-us",
+        "uranium",
+        "wti"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "cb5f1ce00fc19a1eff9c",
+      "title": "Opec+ braces for difficult 2027 oil output talks",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/29/opec-braces-for-difficult-2027-oil-output-talks",
+      "domain": "freemalaysiatoday.com",
+      "language": "English",
+      "sourceCountry": "Malaysia",
+      "seenAt": "2026-11-29T05:15:00Z",
+      "firstSeenAt": "2026-11-29T05:15:00Z",
+      "topicIds": [
+        "energy-security"
+      ],
+      "topics": [
+        "Energy & security"
+      ],
+      "assets": [
+        "brent",
+        "defence",
+        "gas-uk",
+        "gas-us",
+        "uranium",
+        "wti"
+      ],
+      "materialityScore": 14,
       "sourceTier": "discovery",
       "verificationStatus": "unverified",
       "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
@@ -357,7 +891,7 @@
         "uranium",
         "wti"
       ],
-      "materialityScore": 20,
+      "materialityScore": 14,
       "sourceTier": "discovery",
       "verificationStatus": "unverified",
       "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
@@ -382,234 +916,6 @@
         "gas-uk",
         "gas-us"
       ],
-      "materialityScore": 20,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "38078ebd563d7d99c860",
-      "title": "SK , K - AI 얼라이언스 제대로 … 100개사 · 기업가치 100조 목표",
-      "url": "http://inews24.com/view/2031560",
-      "domain": "inews24.com",
-      "language": "Korean",
-      "sourceCountry": "Unknown",
-      "seenAt": "2026-11-29T01:45:00Z",
-      "firstSeenAt": "2026-11-29T01:45:00Z",
-      "topicIds": [
-        "semiconductors-ai"
-      ],
-      "topics": [
-        "Semiconductors & AI infrastructure"
-      ],
-      "assets": [
-        "ai-infrastructure",
-        "semiconductors"
-      ],
-      "materialityScore": 20,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "13b6e62ac6155b4e6b64",
-      "title": "삼성전자 이사회 , CES 출격할 휴머노이드 점검 … 폴더블 기술 접목",
-      "url": "http://inews24.com/view/2031556",
-      "domain": "inews24.com",
-      "language": "Korean",
-      "sourceCountry": "Unknown",
-      "seenAt": "2026-11-29T01:45:00Z",
-      "firstSeenAt": "2026-11-29T01:45:00Z",
-      "topicIds": [
-        "semiconductors-ai"
-      ],
-      "topics": [
-        "Semiconductors & AI infrastructure"
-      ],
-      "assets": [
-        "ai-infrastructure",
-        "semiconductors"
-      ],
-      "materialityScore": 20,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "a5db0993931bcf2f93dc",
-      "title": "[ 사이드B ] 메모리 초호황의 과실 , 이제 주주에게",
-      "url": "http://inews24.com/view/2031440",
-      "domain": "inews24.com",
-      "language": "Korean",
-      "sourceCountry": "Unknown",
-      "seenAt": "2026-11-29T01:45:00Z",
-      "firstSeenAt": "2026-11-29T01:45:00Z",
-      "topicIds": [
-        "semiconductors-ai"
-      ],
-      "topics": [
-        "Semiconductors & AI infrastructure"
-      ],
-      "assets": [
-        "ai-infrastructure",
-        "semiconductors"
-      ],
-      "materialityScore": 20,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "6c2b7dbd68d0fe150f65",
-      "title": "삼성전자 1000만원어치 샀다가 457만원 됐다 … 두 배 올라도 본전 못 찾는 이유 [ 숫자 뒤의 진실 ]",
-      "url": "https://www.segye.com:443/newsView/20261129500760",
-      "domain": "segye.com",
-      "language": "Korean",
-      "sourceCountry": "South Korea",
-      "seenAt": "2026-11-29T01:15:00Z",
-      "firstSeenAt": "2026-11-29T01:15:00Z",
-      "topicIds": [
-        "semiconductors-ai"
-      ],
-      "topics": [
-        "Semiconductors & AI infrastructure"
-      ],
-      "assets": [
-        "ai-infrastructure",
-        "semiconductors"
-      ],
-      "materialityScore": 20,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "2bc81528eb596dbe0f17",
-      "title": "Martín Menem festejó la reforma del BCRA : Se acabó la fiesta de unos pocos",
-      "url": "https://elintransigente.com/2026/11/28/martin-menem-festejo-reforma-bcra-acabo-fiesta-pocos/",
-      "domain": "elintransigente.com",
-      "language": "Spanish",
-      "sourceCountry": "Argentina",
-      "seenAt": "2026-11-28T22:30:00Z",
-      "firstSeenAt": "2026-11-28T22:30:00Z",
-      "topicIds": [
-        "macro-policy"
-      ],
-      "topics": [
-        "Macro, trade & policy"
-      ],
-      "assets": [
-        "global-equities",
-        "rates",
-        "us-dollar"
-      ],
-      "materialityScore": 20,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "3b00f83adb9151153eb4",
-      "title": "Jobless Growth : What A Shrinking Workforce Means For Investors",
-      "url": "http://www.zerohedge.com/markets/jobless-growth-what-shrinking-workforce-means-investors",
-      "domain": "zerohedge.com",
-      "language": "English",
-      "sourceCountry": "United States",
-      "seenAt": "2026-11-28T22:30:00Z",
-      "firstSeenAt": "2026-11-28T22:30:00Z",
-      "topicIds": [
-        "macro-policy"
-      ],
-      "topics": [
-        "Macro, trade & policy"
-      ],
-      "assets": [
-        "global-equities",
-        "rates",
-        "us-dollar"
-      ],
-      "materialityScore": 20,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "46f52fa18d8359d6af9d",
-      "title": "Nvidia : Τα απαγορευμένα τσιπ βρέθηκαν στη Σαγκάη - Η Άλις Χουάνγκ και το θρίλερ κατασκοπείας",
-      "url": "https://www.newsbomb.gr/kosmos/story/1779688/nvidia-ta-apagorevmena-tsip-vrethikan-sti-sagkai-i-alis-xouangk-kai-to-thriler-kataskopeias",
-      "domain": "newsbomb.gr",
-      "language": "Greek",
-      "sourceCountry": "Greece",
-      "seenAt": "2026-11-28T22:15:00Z",
-      "firstSeenAt": "2026-11-28T22:15:00Z",
-      "topicIds": [
-        "semiconductors-ai"
-      ],
-      "topics": [
-        "Semiconductors & AI infrastructure"
-      ],
-      "assets": [
-        "ai-infrastructure",
-        "semiconductors"
-      ],
-      "materialityScore": 20,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "642daa4187bd5988a595",
-      "title": "머스크 구글 , 스페이스X 연산자원 추가 임차에 관심",
-      "url": "https://www.koreatimes.com/article/11633169",
-      "domain": "koreatimes.com",
-      "language": "Korean",
-      "sourceCountry": "South Korea",
-      "seenAt": "2026-11-28T22:15:00Z",
-      "firstSeenAt": "2026-11-28T22:15:00Z",
-      "topicIds": [
-        "semiconductors-ai"
-      ],
-      "topics": [
-        "Semiconductors & AI infrastructure"
-      ],
-      "assets": [
-        "ai-infrastructure",
-        "semiconductors"
-      ],
-      "materialityScore": 20,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "4a0e297185629ab3afda",
-      "title": "Argentina entra en recesión técnica : Milei descarta frenar política de austeridad",
-      "url": "https://www.vanguardia.com/mundo/2026/11/28/argentina-entra-en-recesion-tecnica-milei-descarta-frenar-politica-de-austeridad/",
-      "domain": "vanguardia.com",
-      "language": "Spanish",
-      "sourceCountry": "Colombia",
-      "seenAt": "2026-11-28T21:15:00Z",
-      "firstSeenAt": "2026-11-28T21:15:00Z",
-      "topicIds": [
-        "macro-policy"
-      ],
-      "topics": [
-        "Macro, trade & policy"
-      ],
-      "assets": [
-        "global-equities",
-        "rates",
-        "us-dollar"
-      ],
       "materialityScore": 14,
       "sourceTier": "discovery",
       "verificationStatus": "unverified",
@@ -623,64 +929,6 @@
       "domain": "memleket.com.tr",
       "language": "Turkish",
       "sourceCountry": "Turkey",
-      "seenAt": "2026-11-28T20:30:00Z",
-      "firstSeenAt": "2026-11-28T20:30:00Z",
-      "topicIds": [
-        "energy-security"
-      ],
-      "topics": [
-        "Energy & security"
-      ],
-      "assets": [
-        "brent",
-        "defence",
-        "gas-uk",
-        "gas-us",
-        "uranium",
-        "wti"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "d1748a0afd64c80ac39f",
-      "title": "La OPEP+ se reúne este domingo para acordar su oferta petrolera en 2027",
-      "url": "https://ultimasnoticias.com.ve/economia/petroleo/la-opep-se-reune-este-domingo-para-acordar-su-oferta-petrolera-en-2027/",
-      "domain": "ultimasnoticias.com.ve",
-      "language": "Spanish",
-      "sourceCountry": "Venezuela",
-      "seenAt": "2026-11-28T20:30:00Z",
-      "firstSeenAt": "2026-11-28T20:30:00Z",
-      "topicIds": [
-        "energy-security"
-      ],
-      "topics": [
-        "Energy & security"
-      ],
-      "assets": [
-        "brent",
-        "defence",
-        "gas-uk",
-        "gas-us",
-        "uranium",
-        "wti"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "c0438628102138810987",
-      "title": "Vaca Muerta , la carta económica de Argentina para frenar el petróleo en Malvinas :: El Diario de La Pampa",
-      "url": "https://www.eldiariodelapampa.com.ar/pais/83808/vaca-muerta-la-carta-economica-de-argentina-para-frenar-el-petroleo-en-malvinas",
-      "domain": "eldiariodelapampa.com.ar",
-      "language": "Spanish",
-      "sourceCountry": "Argentina",
       "seenAt": "2026-11-28T20:30:00Z",
       "firstSeenAt": "2026-11-28T20:30:00Z",
       "topicIds": [
@@ -783,82 +1031,6 @@
         "gas-us",
         "uranium",
         "wti"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "5bd571587ee9c3234fb6",
-      "title": "Nvidia $950 billion comeback hides a 2028 retirement test",
-      "url": "https://www.aol.com/articles/nvidias-950-billion-comeback-hides-153300000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "sourceCountry": "United States",
-      "seenAt": "2026-11-28T19:30:00Z",
-      "firstSeenAt": "2026-11-28T19:30:00Z",
-      "topicIds": [
-        "semiconductors-ai"
-      ],
-      "topics": [
-        "Semiconductors & AI infrastructure"
-      ],
-      "assets": [
-        "ai-infrastructure",
-        "semiconductors"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "c1e3f7e7db81df4fc454",
-      "title": "2 Stocks to Buy in the AI Chip Stock Sell - Off and Hold for 5 Years",
-      "url": "https://www.aol.com/articles/2-stocks-buy-ai-chip-182002000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "sourceCountry": "United States",
-      "seenAt": "2026-11-28T19:30:00Z",
-      "firstSeenAt": "2026-11-28T19:30:00Z",
-      "topicIds": [
-        "semiconductors-ai"
-      ],
-      "topics": [
-        "Semiconductors & AI infrastructure"
-      ],
-      "assets": [
-        "ai-infrastructure",
-        "semiconductors"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "ef1735e36964e01bcebf",
-      "title": "Los pasivos remunerados del BCRA alcanzaron el récord de 6 billones de pesos",
-      "url": "http://www.eldestapeweb.com/economia/pasivos-remunerados-bcra-alcanzaron-record-6-billones-pesos-20261128161046",
-      "domain": "eldestapeweb.com",
-      "language": "Spanish",
-      "sourceCountry": "Argentina",
-      "seenAt": "2026-11-28T19:30:00Z",
-      "firstSeenAt": "2026-11-28T19:30:00Z",
-      "topicIds": [
-        "macro-policy"
-      ],
-      "topics": [
-        "Macro, trade & policy"
-      ],
-      "assets": [
-        "global-equities",
-        "rates",
-        "us-dollar"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -1033,108 +1205,6 @@
       "duplicateCount": 2
     },
     {
-      "id": "fb6daeb6febdd2509ea5",
-      "title": "2 Stocks to Buy in the AI Chip Stock Sell - Off and Hold for 5 Years",
-      "url": "https://www.fool.com/investing/2026/11/28/2-stocks-to-buy-in-the-ai-chip-stock-sell-off-and-hold-for-5-years/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "sourceCountry": "United States",
-      "seenAt": "2026-11-28T19:15:00Z",
-      "firstSeenAt": "2026-11-28T19:15:00Z",
-      "topicIds": [
-        "semiconductors-ai"
-      ],
-      "topics": [
-        "Semiconductors & AI infrastructure"
-      ],
-      "assets": [
-        "ai-infrastructure",
-        "semiconductors"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "302934dc5de914931a76",
-      "title": "Google moral ustaviti gradnjo podatkovnega centra v Belgiji",
-      "url": "https://www.24ur.com/novice/tujina/google-moral-ustaviti-gradnjo-podatkovnega-centra-v-belgiji.html",
-      "domain": "24ur.com",
-      "language": "Slovenian",
-      "sourceCountry": "Slovenia",
-      "seenAt": "2026-11-28T19:15:00Z",
-      "firstSeenAt": "2026-11-28T19:15:00Z",
-      "topicIds": [
-        "semiconductors-ai"
-      ],
-      "topics": [
-        "Semiconductors & AI infrastructure"
-      ],
-      "assets": [
-        "ai-infrastructure",
-        "semiconductors"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "df85bc4411c75f008e38",
-      "title": "A Recession Could Be Coming in 2027 . Here Why Im Not Worried .",
-      "url": "https://www.fool.com/investing/2026/11/28/a-recession-could-be-coming-in-2027-heres-why-im-not-worried/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "sourceCountry": "United States",
-      "seenAt": "2026-11-28T19:15:00Z",
-      "firstSeenAt": "2026-11-28T19:15:00Z",
-      "topicIds": [
-        "macro-policy"
-      ],
-      "topics": [
-        "Macro, trade & policy"
-      ],
-      "assets": [
-        "global-equities",
-        "rates",
-        "us-dollar"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "538c8c126feea0f25036",
-      "title": "Jutarnji list - Novi monetarni guru Europe provocira zazivajući mrtvog velikana . Je li ovo luđe od svega dosad ?",
-      "url": "https://www.jutarnji.hr/vijesti/svijet/novi-monetarni-guru-europe-provocira-zazivajuci-mrtvog-velikana-je-li-ovo-lude-od-svega-dosad-15769811",
-      "domain": "jutarnji.hr",
-      "language": "Croatian",
-      "sourceCountry": "Croatia",
-      "seenAt": "2026-11-28T19:15:00Z",
-      "firstSeenAt": "2026-11-28T19:15:00Z",
-      "topicIds": [
-        "macro-policy"
-      ],
-      "topics": [
-        "Macro, trade & policy"
-      ],
-      "assets": [
-        "global-equities",
-        "rates",
-        "us-dollar"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
       "id": "50be489fe502f2e33fad",
       "title": "Bakan Bayraktar : Türkiye nükleer santrali mutlaka Akkuyuda , Sinopta , Trakyada yapmak zorunda",
       "url": "https://www.dha.com.tr/politika/bakan-bayraktar-turkiye-nukleer-santrali-mutlaka-akkuyuda-sinopta-trakyada-yapmak-zorunda-2990541",
@@ -1258,12 +1328,10 @@
       "seenAt": "2026-11-28T18:30:00Z",
       "firstSeenAt": "2026-11-28T18:30:00Z",
       "topicIds": [
-        "energy-security",
-        "gas-markets"
+        "energy-security"
       ],
       "topics": [
-        "Energy & security",
-        "Gas markets"
+        "Energy & security"
       ],
       "assets": [
         "brent",
@@ -1277,26 +1345,30 @@
       "sourceTier": "discovery",
       "verificationStatus": "unverified",
       "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 2
+      "duplicateCount": 1
     },
     {
-      "id": "e0d4dd96e430f49489e5",
-      "title": "Elon Musk Starmind : ಬಾಹ್ಯಾಕಾಶದಲ್ಲಿ ಡೇಟಾ ಸೆಂಟರ್ : ಎಲಾನ್ ಮಸ್ಕ್ ಸ್ಟಾರ್‌ಮೈಂಡ್ ಯೋಜನೆಯ ಸುತ್ತ",
-      "url": "https://www.prajavani.net/technology/science/elon-musk-spacex-starmind-space-data-center-ai-4426357",
-      "domain": "prajavani.net",
-      "language": "Kannada",
-      "sourceCountry": "India",
+      "id": "51680c64996724cf94d2",
+      "title": "Bakan Bayraktar : Osman Gazi Yüzer Üretim Platformunu birkaç gün içerisinde devreye alacağız",
+      "url": "https://www.trthaber.com/haber/ekonomi/bakan-bayraktar-osman-gazi-yuzer-uretim-platformunu-birkac-gun-icerisinde-devreye-alacagiz-964753.html",
+      "domain": "trthaber.com",
+      "language": "Turkish",
+      "sourceCountry": "Turkey",
       "seenAt": "2026-11-28T18:30:00Z",
       "firstSeenAt": "2026-11-28T18:30:00Z",
       "topicIds": [
-        "semiconductors-ai"
+        "energy-security"
       ],
       "topics": [
-        "Semiconductors & AI infrastructure"
+        "Energy & security"
       ],
       "assets": [
-        "ai-infrastructure",
-        "semiconductors"
+        "brent",
+        "defence",
+        "gas-uk",
+        "gas-us",
+        "uranium",
+        "wti"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -1305,23 +1377,27 @@
       "duplicateCount": 1
     },
     {
-      "id": "04654c2dd1cbb6abd054",
-      "title": "La empresa israelí de chips Altair recauda 100 millones de dólares para conectar la próxima generación de dispositivos de IA",
-      "url": "https://itongadol.com/noticias/la-empresa-israeli-de-chips-altair-recauda-100-millones-de-dolares-para-conectar-la-proxima-generacion-de-dispositivos-de-ia",
-      "domain": "itongadol.com",
-      "language": "Spanish",
-      "sourceCountry": "Israel",
+      "id": "b3aca946f976b6658620",
+      "title": "Bakan Bayraktar Yüzyılın Gençliği : Enerji programında konuştu",
+      "url": "https://www.posta.com.tr/ekonomi/bakan-bayraktar-yuzyilin-gencligi-enerji-programinda-konustu-3069677",
+      "domain": "posta.com.tr",
+      "language": "Turkish",
+      "sourceCountry": "Turkey",
       "seenAt": "2026-11-28T18:30:00Z",
       "firstSeenAt": "2026-11-28T18:30:00Z",
       "topicIds": [
-        "semiconductors-ai"
+        "energy-security"
       ],
       "topics": [
-        "Semiconductors & AI infrastructure"
+        "Energy & security"
       ],
       "assets": [
-        "ai-infrastructure",
-        "semiconductors"
+        "brent",
+        "defence",
+        "gas-uk",
+        "gas-us",
+        "uranium",
+        "wti"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -1335,11 +1411,11 @@
       "id": "gdelt-doc-2",
       "source": "GDELT DOC 2.0 public API",
       "status": "partial",
-      "observationDate": "2026-11-29T02:30:00Z",
-      "lastSuccessfulAt": "2026-11-29T03:43:56Z",
+      "observationDate": "2026-11-29T12:45:00Z",
+      "lastSuccessfulAt": "2026-11-29T13:20:15Z",
       "expectedCadence": "Hourly",
-      "detail": "48 discovery leads selected from 200 returned records across 4/6 successful queries.",
-      "error": "strategic-materials: HTTPError: HTTP Error 429: Too Many Requests; ags-softs: HTTPError: HTTP Error 429: Too Many Requests",
+      "detail": "48 discovery leads selected from 100 returned records across 2/6 successful queries.",
+      "error": "strategic-materials: HTTPError: HTTP Error 429: Too Many Requests; ags-softs: HTTPError: HTTP Error 429: Too Many Requests; semiconductors-ai: HTTPError: HTTP Error 429: Too Many Requests; macro-policy: HTTPError: HTTP Error 429: Too Many Requests",
       "url": "https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/"
     }
   ],
