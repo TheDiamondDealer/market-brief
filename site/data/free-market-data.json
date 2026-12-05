@@ -1,6 +1,6 @@
 {
-  "generatedAt": "5 December 2026, 1:56 PM AEDT",
-  "generatedAtUtc": "2026-12-05T02:56:25+00:00",
+  "generatedAt": "5 December 2026, 9:37 PM AEDT",
+  "generatedAtUtc": "2026-12-05T10:37:02+00:00",
   "rates": [
     {
       "id": "DGS2",
@@ -478,7 +478,7 @@
         "exchange": "CHICAGO MERCANTILE EXCHANGE",
         "marketName": "AUSTRALIAN DOLLAR - CHICAGO MERCANTILE EXCHANGE"
       },
-      "dataState": "current",
+      "dataState": "stale-retained",
       "dataMethod": "CFTC public reporting API exact contract registry"
     },
     {
@@ -3916,23 +3916,17 @@
       "name": "E-mini S&P 500",
       "market": "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE",
       "category": "Leveraged funds",
-      "reportDate": "2026-11-24",
-      "long": 209829,
-      "short": 442266,
-      "net": -232437,
-      "weekChange": 2541,
-      "fourWeekChange": 168167,
-      "openInterest": 2177354,
-      "netPercentile5y": 88.8,
+      "reportDate": "2026-12-01",
+      "long": 181845,
+      "short": 430205,
+      "net": -248360,
+      "weekChange": -15923,
+      "fourWeekChange": 123958,
+      "openInterest": 2093279,
+      "netPercentile5y": 86.1,
       "crowding": "Elevated long",
-      "historyCount": 251,
+      "historyCount": 252,
       "history52": [
-        {
-          "date": "2025-12-02",
-          "long": 179974,
-          "short": 623198,
-          "net": -443224
-        },
         {
           "date": "2025-12-09",
           "long": 169485,
@@ -4238,6 +4232,12 @@
           "long": 209829,
           "short": 442266,
           "net": -232437
+        },
+        {
+          "date": "2026-12-01",
+          "long": 181845,
+          "short": 430205,
+          "net": -248360
         }
       ],
       "source": "CFTC Commitments of Traders",
@@ -4251,7 +4251,7 @@
         "exchange": "CHICAGO MERCANTILE EXCHANGE",
         "marketName": "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE"
       },
-      "dataState": "stale-retained",
+      "dataState": "current",
       "dataMethod": "CFTC public reporting API exact contract registry"
     },
     {
@@ -9404,23 +9404,17 @@
       "name": "Swiss Franc",
       "market": "SWISS FRANC - CHICAGO MERCANTILE EXCHANGE",
       "category": "Leveraged funds",
-      "reportDate": "2026-11-24",
-      "long": 8468,
-      "short": 25270,
-      "net": -16802,
-      "weekChange": 2961,
-      "fourWeekChange": 700,
-      "openInterest": 145682,
-      "netPercentile5y": 4.2,
-      "crowding": "Crowded short",
+      "reportDate": "2026-12-01",
+      "long": 9983,
+      "short": 22038,
+      "net": -12055,
+      "weekChange": 4747,
+      "fourWeekChange": 4790,
+      "openInterest": 138982,
+      "netPercentile5y": 15.4,
+      "crowding": "Elevated short",
       "historyCount": 260,
       "history52": [
-        {
-          "date": "2025-12-02",
-          "long": 5302,
-          "short": 8541,
-          "net": -3239
-        },
         {
           "date": "2025-12-09",
           "long": 7223,
@@ -9726,6 +9720,12 @@
           "long": 8468,
           "short": 25270,
           "net": -16802
+        },
+        {
+          "date": "2026-12-01",
+          "long": 9983,
+          "short": 22038,
+          "net": -12055
         }
       ],
       "source": "CFTC Commitments of Traders",
@@ -9739,7 +9739,7 @@
         "exchange": "CHICAGO MERCANTILE EXCHANGE",
         "marketName": "SWISS FRANC - CHICAGO MERCANTILE EXCHANGE"
       },
-      "dataState": "stale-retained",
+      "dataState": "current",
       "dataMethod": "CFTC public reporting API exact contract registry"
     },
     {
@@ -15584,7 +15584,7 @@
     {
       "source": "CFTC Commitments of Traders",
       "status": "partial",
-      "detail": "sp500-emini: The read operation timed out; swiss-franc: The read operation timed out Retained previously verified rows for: sp500-emini, swiss-franc.",
+      "detail": "aud: <urlopen error _ssl.c:994: The handshake operation timed out> Retained previously verified rows for: aud.",
       "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
     }
   ],
