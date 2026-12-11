@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-11T06:32:43Z",
+  "generatedAtUtc": "2026-12-11T07:23:36Z",
   "provider": {
     "id": "gdelt-doc-2",
     "name": "GDELT DOC 2.0 API",
@@ -11,11 +11,11 @@
     "status": "partial",
     "expectedCadence": "Hourly",
     "queryCount": 6,
-    "successfulQueryCount": 4,
-    "rawArticleCount": 198,
+    "successfulQueryCount": 3,
+    "rawArticleCount": 148,
     "selectedArticleCount": 48,
-    "lastSuccessfulAt": "2026-12-11T06:32:43Z",
-    "error": "macro-policy: HTTPError: HTTP Error 429: Too Many Requests; energy-security: HTTPError: HTTP Error 429: Too Many Requests"
+    "lastSuccessfulAt": "2026-12-11T07:23:36Z",
+    "error": "ags-softs: HTTPError: HTTP Error 429: Too Many Requests; semiconductors-ai: HTTPError: HTTP Error 429: Too Many Requests; energy-security: HTTPError: HTTP Error 429: Too Many Requests"
   },
   "disclaimer": "Unverified discovery radar. A GDELT match is evidence that media coverage exists, not proof that the underlying claim is true or financially material.",
   "topics": [
@@ -51,33 +51,6 @@
     }
   ],
   "articles": [
-    {
-      "id": "0ba1895ef644903ceb91",
-      "title": "Prediction : The Fed Latest Rate Hike Will Be Huge for Artificial Intelligence ( AI ) Stocks . Here the One Id Buy .",
-      "url": "https://www.fool.com/investing/2026/12/10/prediction-the-fed-s-latest-rate-hike-will-be-huge-for-artificial-intelligence-ai-stocks-here-s-the-one-i-d-buy/",
-      "domain": "fool.com",
-      "language": "English",
-      "sourceCountry": "United States",
-      "seenAt": "2026-12-10T15:00:00Z",
-      "firstSeenAt": "2026-12-10T15:00:00Z",
-      "topicIds": [
-        "semiconductors-ai"
-      ],
-      "topics": [
-        "Semiconductors & AI infrastructure"
-      ],
-      "assets": [
-        "ai-infrastructure",
-        "rates",
-        "semiconductors",
-        "us-dollar"
-      ],
-      "materialityScore": 25,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
     {
       "id": "93cbbb545e87bc37f0af",
       "title": "FG Communities Holdings Provides Update on Its Investment in FG Communities , Inc . Following the Acquisition of Two Winston - Salem Area Communities",
@@ -379,16 +352,20 @@
       "seenAt": "2026-12-10T15:00:00Z",
       "firstSeenAt": "2026-12-10T15:00:00Z",
       "topicIds": [
+        "macro-policy",
         "strategic-materials"
       ],
       "topics": [
+        "Macro, trade & policy",
         "Strategic materials"
       ],
       "assets": [
         "copper",
+        "global-equities",
         "gold",
         "lithium",
         "rare-earths",
+        "rates",
         "silver",
         "uranium",
         "us-dollar"
@@ -397,7 +374,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "unverified",
       "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
+      "duplicateCount": 2
     },
     {
       "id": "ac489f9128367eada55b",
@@ -1192,20 +1169,16 @@
       "seenAt": "2026-12-10T15:00:00Z",
       "firstSeenAt": "2026-12-10T15:00:00Z",
       "topicIds": [
-        "semiconductors-ai",
         "strategic-materials"
       ],
       "topics": [
-        "Semiconductors & AI infrastructure",
         "Strategic materials"
       ],
       "assets": [
-        "ai-infrastructure",
         "copper",
         "gold",
         "lithium",
         "rare-earths",
-        "semiconductors",
         "silver",
         "uranium"
       ],
@@ -1213,7 +1186,7 @@
       "sourceTier": "discovery",
       "verificationStatus": "unverified",
       "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 2
+      "duplicateCount": 1
     },
     {
       "id": "98d3f07b86d6435ba2cc",
@@ -1447,6 +1420,35 @@
       "verificationStatus": "unverified",
       "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
       "duplicateCount": 1
+    },
+    {
+      "id": "0396c9b3ee61abaca469",
+      "title": "Συνάντηση Τραμπ - Ερντογάν στο Μαϊάμι – « Προς Ιράκ οι S - 400 »",
+      "url": "https://www.kathimerini.gr/world/564645586/tramp-to-irak-exetazei-to-endechomeno-apoktisis-ton-s-400-apo-tin-toyrkia/",
+      "domain": "kathimerini.gr",
+      "language": "Greek",
+      "sourceCountry": "Greece",
+      "seenAt": "2026-12-10T15:00:00Z",
+      "firstSeenAt": "2026-12-10T15:00:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
     }
   ],
   "sourceStatus": [
@@ -1455,10 +1457,10 @@
       "source": "GDELT DOC 2.0 public API",
       "status": "partial",
       "observationDate": "2026-12-10T15:00:00Z",
-      "lastSuccessfulAt": "2026-12-11T06:32:43Z",
+      "lastSuccessfulAt": "2026-12-11T07:23:36Z",
       "expectedCadence": "Hourly",
-      "detail": "48 discovery leads selected from 198 returned records across 4/6 successful queries.",
-      "error": "macro-policy: HTTPError: HTTP Error 429: Too Many Requests; energy-security: HTTPError: HTTP Error 429: Too Many Requests",
+      "detail": "48 discovery leads selected from 148 returned records across 3/6 successful queries.",
+      "error": "ags-softs: HTTPError: HTTP Error 429: Too Many Requests; semiconductors-ai: HTTPError: HTTP Error 429: Too Many Requests; energy-security: HTTPError: HTTP Error 429: Too Many Requests",
       "url": "https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/"
     }
   ],
