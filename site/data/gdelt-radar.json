@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-12T01:25:08Z",
+  "generatedAtUtc": "2026-12-12T02:26:22Z",
   "provider": {
     "id": "gdelt-doc-2",
     "name": "GDELT DOC 2.0 API",
@@ -11,11 +11,11 @@
     "status": "partial",
     "expectedCadence": "Hourly",
     "queryCount": 6,
-    "successfulQueryCount": 3,
-    "rawArticleCount": 0,
-    "selectedArticleCount": 0,
-    "lastSuccessfulAt": "2026-12-12T01:25:08Z",
-    "error": "strategic-materials: HTTPError: HTTP Error 429: Too Many Requests; gas-markets: HTTPError: HTTP Error 429: Too Many Requests; semiconductors-ai: HTTPError: HTTP Error 429: Too Many Requests"
+    "successfulQueryCount": 1,
+    "rawArticleCount": 5,
+    "selectedArticleCount": 4,
+    "lastSuccessfulAt": "2026-12-12T02:26:22Z",
+    "error": "strategic-materials: HTTPError: HTTP Error 429: Too Many Requests; ags-softs: HTTPError: HTTP Error 429: Too Many Requests; semiconductors-ai: HTTPError: HTTP Error 429: Too Many Requests; macro-policy: HTTPError: HTTP Error 429: Too Many Requests; energy-security: HTTPError: HTTP Error 429: Too Many Requests"
   },
   "disclaimer": "Unverified discovery radar. A GDELT match is evidence that media coverage exists, not proof that the underlying claim is true or financially material.",
   "topics": [
@@ -50,17 +50,118 @@
       "query": "(oil OR LNG OR \"natural gas\" OR OPEC OR nuclear OR defence OR defense)"
     }
   ],
-  "articles": [],
+  "articles": [
+    {
+      "id": "be954cb178ac87c3dd17",
+      "title": "Enbridge Inc . and Westcoast Energy Inc . Announce Noteholder Approval of Proposed Debt Exchange Transaction",
+      "url": "https://nationalpost.com/press-releases/pr-newswire/enbridge-inc-and-westcoast-energy-inc-announce-noteholder-approval-of-proposed-debt-exchange-transaction/",
+      "domain": "nationalpost.com",
+      "language": "English",
+      "sourceCountry": "Canada",
+      "seenAt": "2026-12-12T01:30:00Z",
+      "firstSeenAt": "2026-12-12T01:30:00Z",
+      "topicIds": [
+        "gas-markets"
+      ],
+      "topics": [
+        "Gas markets"
+      ],
+      "assets": [
+        "gas-uk",
+        "gas-us"
+      ],
+      "materialityScore": 34,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "bf060f295928e4a7d87d",
+      "title": "Enbridge Inc . and Westcoast Energy Inc . Announce Noteholder Approval of Proposed Debt Exchange Transaction",
+      "url": "https://www.stratfordbeaconherald.com/press-releases/pr-newswire/enbridge-inc-and-westcoast-energy-inc-announce-noteholder-approval-of-proposed-debt-exchange-transaction/",
+      "domain": "stratfordbeaconherald.com",
+      "language": "English",
+      "sourceCountry": "Canada",
+      "seenAt": "2026-12-12T01:30:00Z",
+      "firstSeenAt": "2026-12-12T01:30:00Z",
+      "topicIds": [
+        "gas-markets"
+      ],
+      "topics": [
+        "Gas markets"
+      ],
+      "assets": [
+        "gas-uk",
+        "gas-us"
+      ],
+      "materialityScore": 34,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "374c86950fe8a8dedbd5",
+      "title": "Reforma tributaria no para de desinflarse : subsidio al diésel y descuento en Soat abren hueco adicional de hasta $ 19 billones",
+      "url": "https://www.eltiempo.com/economia/sectores/reforma-tributaria-no-para-de-desinflarse-subsidio-al-diesel-y-descuento-en-soat-abren-hueco-adicional-de-hasta-19-billones-3608259",
+      "domain": "eltiempo.com",
+      "language": "Spanish",
+      "sourceCountry": "Colombia",
+      "seenAt": "2026-12-12T01:30:00Z",
+      "firstSeenAt": "2026-12-12T01:30:00Z",
+      "topicIds": [
+        "gas-markets"
+      ],
+      "topics": [
+        "Gas markets"
+      ],
+      "assets": [
+        "gas-uk",
+        "gas-us"
+      ],
+      "materialityScore": 26,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "e897b055eb9cf94c3d7b",
+      "title": "中国珠海航展示新式军力 ； 分析人士 ： 美军正努力维持优势",
+      "url": "https://www.voachinese.com/a/zhuhai-airshow-china-20261211/8234072.html",
+      "domain": "voachinese.com",
+      "language": "Chinese",
+      "sourceCountry": "China",
+      "seenAt": "2026-12-12T01:30:00Z",
+      "firstSeenAt": "2026-12-12T01:30:00Z",
+      "topicIds": [
+        "gas-markets"
+      ],
+      "topics": [
+        "Gas markets"
+      ],
+      "assets": [
+        "gas-uk",
+        "gas-us"
+      ],
+      "materialityScore": 26,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    }
+  ],
   "sourceStatus": [
     {
       "id": "gdelt-doc-2",
       "source": "GDELT DOC 2.0 public API",
       "status": "partial",
-      "observationDate": null,
-      "lastSuccessfulAt": "2026-12-12T01:25:08Z",
+      "observationDate": "2026-12-12T01:30:00Z",
+      "lastSuccessfulAt": "2026-12-12T02:26:22Z",
       "expectedCadence": "Hourly",
-      "detail": "0 discovery leads selected from 0 returned records across 3/6 successful queries.",
-      "error": "strategic-materials: HTTPError: HTTP Error 429: Too Many Requests; gas-markets: HTTPError: HTTP Error 429: Too Many Requests; semiconductors-ai: HTTPError: HTTP Error 429: Too Many Requests",
+      "detail": "4 discovery leads selected from 5 returned records across 1/6 successful queries.",
+      "error": "strategic-materials: HTTPError: HTTP Error 429: Too Many Requests; ags-softs: HTTPError: HTTP Error 429: Too Many Requests; semiconductors-ai: HTTPError: HTTP Error 429: Too Many Requests; macro-policy: HTTPError: HTTP Error 429: Too Many Requests; energy-security: HTTPError: HTTP Error 429: Too Many Requests",
       "url": "https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/"
     }
   ],
