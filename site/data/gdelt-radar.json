@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-12T23:18:47Z",
+  "generatedAtUtc": "2026-12-13T01:25:29Z",
   "provider": {
     "id": "gdelt-doc-2",
     "name": "GDELT DOC 2.0 API",
@@ -11,11 +11,11 @@
     "status": "partial",
     "expectedCadence": "Hourly",
     "queryCount": 6,
-    "successfulQueryCount": 2,
-    "rawArticleCount": 58,
+    "successfulQueryCount": 3,
+    "rawArticleCount": 150,
     "selectedArticleCount": 48,
-    "lastSuccessfulAt": "2026-12-12T23:18:47Z",
-    "error": "ags-softs: HTTPError: HTTP Error 429: Too Many Requests; semiconductors-ai: HTTPError: HTTP Error 429: Too Many Requests; macro-policy: HTTPError: HTTP Error 429: Too Many Requests; energy-security: HTTPError: HTTP Error 429: Too Many Requests"
+    "lastSuccessfulAt": "2026-12-13T01:25:29Z",
+    "error": "ags-softs: HTTPError: HTTP Error 429: Too Many Requests; gas-markets: HTTPError: HTTP Error 429: Too Many Requests; macro-policy: HTTPError: HTTP Error 429: Too Many Requests"
   },
   "disclaimer": "Unverified discovery radar. A GDELT match is evidence that media coverage exists, not proof that the underlying claim is true or financially material.",
   "topics": [
@@ -52,6 +52,31 @@
   ],
   "articles": [
     {
+      "id": "e0904bca1c0a331079c2",
+      "title": "US to impose export controls on quantum computing technology",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/12/us-to-impose-export-controls-on-quantum-computing-technology",
+      "domain": "freemalaysiatoday.com",
+      "language": "English",
+      "sourceCountry": "Malaysia",
+      "seenAt": "2026-12-12T01:30:00Z",
+      "firstSeenAt": "2026-12-12T01:30:00Z",
+      "topicIds": [
+        "semiconductors-ai"
+      ],
+      "topics": [
+        "Semiconductors & AI infrastructure"
+      ],
+      "assets": [
+        "ai-infrastructure",
+        "semiconductors"
+      ],
+      "materialityScore": 28,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
       "id": "be954cb178ac87c3dd17",
       "title": "Enbridge Inc . and Westcoast Energy Inc . Announce Noteholder Approval of Proposed Debt Exchange Transaction",
       "url": "https://nationalpost.com/press-releases/pr-newswire/enbridge-inc-and-westcoast-energy-inc-announce-noteholder-approval-of-proposed-debt-exchange-transaction/",
@@ -61,14 +86,18 @@
       "seenAt": "2026-12-12T01:30:00Z",
       "firstSeenAt": "2026-12-12T01:30:00Z",
       "topicIds": [
-        "gas-markets"
+        "energy-security"
       ],
       "topics": [
-        "Gas markets"
+        "Energy & security"
       ],
       "assets": [
+        "brent",
+        "defence",
         "gas-uk",
-        "gas-us"
+        "gas-us",
+        "uranium",
+        "wti"
       ],
       "materialityScore": 22,
       "sourceTier": "discovery",
@@ -86,14 +115,18 @@
       "seenAt": "2026-12-12T01:30:00Z",
       "firstSeenAt": "2026-12-12T01:30:00Z",
       "topicIds": [
-        "gas-markets"
+        "energy-security"
       ],
       "topics": [
-        "Gas markets"
+        "Energy & security"
       ],
       "assets": [
+        "brent",
+        "defence",
         "gas-uk",
-        "gas-us"
+        "gas-us",
+        "uranium",
+        "wti"
       ],
       "materialityScore": 22,
       "sourceTier": "discovery",
@@ -198,24 +231,31 @@
       "seenAt": "2026-12-12T08:30:00Z",
       "firstSeenAt": "2026-12-12T08:30:00Z",
       "topicIds": [
+        "energy-security",
         "strategic-materials"
       ],
       "topics": [
+        "Energy & security",
         "Strategic materials"
       ],
       "assets": [
+        "brent",
         "copper",
+        "defence",
+        "gas-uk",
+        "gas-us",
         "gold",
         "lithium",
         "rare-earths",
         "silver",
-        "uranium"
+        "uranium",
+        "wti"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
       "verificationStatus": "unverified",
       "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
+      "duplicateCount": 2
     },
     {
       "id": "842984ae66816e7d028f",
@@ -276,6 +316,131 @@
       "duplicateCount": 1
     },
     {
+      "id": "de3a4f12d5d3fb8b1c70",
+      "title": "नेपाल के कानून चीन के पक्ष में झुके , अमेरिकी दूत की बालेन शाह के मंत्री से मुलाकात , बताई चिंता",
+      "url": "https://navbharattimes.indiatimes.com/world/nepal/us-envoy-megan-bouldin-meet-balen-shah-minister-nepal-laws-favour-china-companies/articleshow/136674911.cms",
+      "domain": "navbharattimes.indiatimes.com",
+      "language": "Hindi",
+      "sourceCountry": "India",
+      "seenAt": "2026-12-12T08:30:00Z",
+      "firstSeenAt": "2026-12-12T08:30:00Z",
+      "topicIds": [
+        "semiconductors-ai"
+      ],
+      "topics": [
+        "Semiconductors & AI infrastructure"
+      ],
+      "assets": [
+        "ai-infrastructure",
+        "semiconductors"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "32cb3a442676da4d11a1",
+      "title": "Integrar la inteligencia artificial en la enseñanza sin entregarle las llaves de las aulas",
+      "url": "https://www.diariovasco.com/startinnova/integrar-inteligencia-artificial-ensenanza-entregarle-llaves-aulas-20261212075013-nt.html",
+      "domain": "diariovasco.com",
+      "language": "Spanish",
+      "sourceCountry": "Spain",
+      "seenAt": "2026-12-12T08:30:00Z",
+      "firstSeenAt": "2026-12-12T08:30:00Z",
+      "topicIds": [
+        "semiconductors-ai"
+      ],
+      "topics": [
+        "Semiconductors & AI infrastructure"
+      ],
+      "assets": [
+        "ai-infrastructure",
+        "semiconductors"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "83b57faf37b7c265872f",
+      "title": "Трамп під час розмови із Зеленським підвищував голос ,",
+      "url": "https://uainfo.org/blognews/1797053986-tramp-pid-chas-rozmovi-iz-zelenskim-pidvishchuvav-golos--.html",
+      "domain": "uainfo.org",
+      "language": "Ukrainian",
+      "sourceCountry": "Ukraine",
+      "seenAt": "2026-12-12T08:30:00Z",
+      "firstSeenAt": "2026-12-12T08:30:00Z",
+      "topicIds": [
+        "semiconductors-ai"
+      ],
+      "topics": [
+        "Semiconductors & AI infrastructure"
+      ],
+      "assets": [
+        "ai-infrastructure",
+        "semiconductors"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "dc8e53027bb1051712b5",
+      "title": "Möbel - Abholmarkt schließt : Rogg & Roll verlässt Standort im Balinger Gewerbegebiet Gehrn",
+      "url": "https://www.schwarzwaelder-bote.de/lokales/balingen/verkaufsstandort-im-gewerbegebiet-schliesst-rogg-amp-roll-zieht-in-die-widerholdstrasse-79845441.html",
+      "domain": "schwarzwaelder-bote.de",
+      "language": "German",
+      "sourceCountry": "Germany",
+      "seenAt": "2026-12-12T08:30:00Z",
+      "firstSeenAt": "2026-12-12T08:30:00Z",
+      "topicIds": [
+        "semiconductors-ai"
+      ],
+      "topics": [
+        "Semiconductors & AI infrastructure"
+      ],
+      "assets": [
+        "ai-infrastructure",
+        "semiconductors"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "96b3328012ba8db6cfdc",
+      "title": "Cosa cambia ora con Eisenkot ?",
+      "url": "https://www.zazoom.it/2026-12-12/cosa-cambia-ora-con-eisenkot/20046636/",
+      "domain": "zazoom.it",
+      "language": "Italian",
+      "sourceCountry": "Italy",
+      "seenAt": "2026-12-12T08:30:00Z",
+      "firstSeenAt": "2026-12-12T08:30:00Z",
+      "topicIds": [
+        "semiconductors-ai"
+      ],
+      "topics": [
+        "Semiconductors & AI infrastructure"
+      ],
+      "assets": [
+        "ai-infrastructure",
+        "semiconductors"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
       "id": "f58b9b232e83e5a57d1a",
       "title": "İngiltereden Falkland misillemesi",
       "url": "https://www.radikal.com.tr/dunya/ingiltereden-falkland-misillemesi-41427/",
@@ -285,14 +450,47 @@
       "seenAt": "2026-12-12T08:30:00Z",
       "firstSeenAt": "2026-12-12T08:30:00Z",
       "topicIds": [
-        "gas-markets"
+        "energy-security"
       ],
       "topics": [
-        "Gas markets"
+        "Energy & security"
       ],
       "assets": [
+        "brent",
+        "defence",
         "gas-uk",
-        "gas-us"
+        "gas-us",
+        "uranium",
+        "wti"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "4126707e13bcc4fda6c5",
+      "title": "Šta je Prva iskra Barič gde se noćas dogodila serija eksplozija ?",
+      "url": "https://www.danas.rs/vesti/drustvo/sta-je-prva-iskra-baric-gde-se-nocas-dogodila-serija-eksplozija/",
+      "domain": "danas.rs",
+      "language": "Bosnian",
+      "sourceCountry": "Serbia",
+      "seenAt": "2026-12-12T08:30:00Z",
+      "firstSeenAt": "2026-12-12T08:30:00Z",
+      "topicIds": [
+        "energy-security"
+      ],
+      "topics": [
+        "Energy & security"
+      ],
+      "assets": [
+        "brent",
+        "defence",
+        "gas-uk",
+        "gas-us",
+        "uranium",
+        "wti"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -310,14 +508,18 @@
       "seenAt": "2026-12-12T08:30:00Z",
       "firstSeenAt": "2026-12-12T08:30:00Z",
       "topicIds": [
-        "gas-markets"
+        "energy-security"
       ],
       "topics": [
-        "Gas markets"
+        "Energy & security"
       ],
       "assets": [
+        "brent",
+        "defence",
         "gas-uk",
-        "gas-us"
+        "gas-us",
+        "uranium",
+        "wti"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -326,23 +528,85 @@
       "duplicateCount": 1
     },
     {
-      "id": "a485266ca47875d4d3ad",
-      "title": "Russian refining sinks to post - Soviet lows on Ukraine attacks",
-      "url": "http://www.israelherald.com/news/279498373/russian-refining-sinks-to-post-soviet-lows-on-ukraine-attacks",
-      "domain": "israelherald.com",
-      "language": "English",
-      "sourceCountry": "Israel",
+      "id": "e9d3128a2cc37a04f101",
+      "title": "Πανεύκολα γεμιστά του πεντάλεπτου : Το τέλειο μεσημεριανό για τη νηστεία",
+      "url": "https://www.thetoc.gr/new-life/article/sab-paneukola-orfana-gemista-tou-pentaleptou-to-teleio-mesimeriano-gia-ti-nisteia/",
+      "domain": "thetoc.gr",
+      "language": "Greek",
+      "sourceCountry": "Greece",
       "seenAt": "2026-12-12T08:30:00Z",
       "firstSeenAt": "2026-12-12T08:30:00Z",
       "topicIds": [
-        "gas-markets"
+        "energy-security"
       ],
       "topics": [
-        "Gas markets"
+        "Energy & security"
       ],
       "assets": [
+        "brent",
+        "defence",
         "gas-uk",
-        "gas-us"
+        "gas-us",
+        "uranium",
+        "wti"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "91808000530c178410fb",
+      "title": "로봇 병사에 드론항모까지 … 전장에도 中 AI 굴기 [ 세계는 지금 ]",
+      "url": "https://www.segye.com:443/newsView/20261209519948",
+      "domain": "segye.com",
+      "language": "Korean",
+      "sourceCountry": "South Korea",
+      "seenAt": "2026-12-12T08:30:00Z",
+      "firstSeenAt": "2026-12-12T08:30:00Z",
+      "topicIds": [
+        "energy-security"
+      ],
+      "topics": [
+        "Energy & security"
+      ],
+      "assets": [
+        "brent",
+        "defence",
+        "gas-uk",
+        "gas-us",
+        "uranium",
+        "wti"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "fae0ca157ff426f7fb20",
+      "title": "Irak Devlet Bakanı S - 400 hava savunma sistemini istedi",
+      "url": "https://www.haberekspres.com.tr/irak-devlet-bakani-s-400-hava-savunma-sistemini-istedi",
+      "domain": "haberekspres.com.tr",
+      "language": "Turkish",
+      "sourceCountry": "Turkey",
+      "seenAt": "2026-12-12T08:30:00Z",
+      "firstSeenAt": "2026-12-12T08:30:00Z",
+      "topicIds": [
+        "energy-security"
+      ],
+      "topics": [
+        "Energy & security"
+      ],
+      "assets": [
+        "brent",
+        "defence",
+        "gas-uk",
+        "gas-us",
+        "uranium",
+        "wti"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -418,24 +682,31 @@
       "seenAt": "2026-12-12T01:30:00Z",
       "firstSeenAt": "2026-12-12T01:30:00Z",
       "topicIds": [
+        "energy-security",
         "strategic-materials"
       ],
       "topics": [
+        "Energy & security",
         "Strategic materials"
       ],
       "assets": [
+        "brent",
         "copper",
+        "defence",
+        "gas-uk",
+        "gas-us",
         "gold",
         "lithium",
         "rare-earths",
         "silver",
-        "uranium"
+        "uranium",
+        "wti"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
       "verificationStatus": "unverified",
       "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
+      "duplicateCount": 2
     },
     {
       "id": "abb66e120fabea4611c3",
@@ -998,24 +1269,31 @@
       "seenAt": "2026-12-12T01:30:00Z",
       "firstSeenAt": "2026-12-12T01:30:00Z",
       "topicIds": [
+        "energy-security",
         "strategic-materials"
       ],
       "topics": [
+        "Energy & security",
         "Strategic materials"
       ],
       "assets": [
+        "brent",
         "copper",
+        "defence",
+        "gas-uk",
+        "gas-us",
         "gold",
         "lithium",
         "rare-earths",
         "silver",
-        "uranium"
+        "uranium",
+        "wti"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
       "verificationStatus": "unverified",
       "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
+      "duplicateCount": 2
     },
     {
       "id": "efa8d12213a3506e7d9d",
@@ -1027,24 +1305,31 @@
       "seenAt": "2026-12-12T01:30:00Z",
       "firstSeenAt": "2026-12-12T01:30:00Z",
       "topicIds": [
+        "energy-security",
         "strategic-materials"
       ],
       "topics": [
+        "Energy & security",
         "Strategic materials"
       ],
       "assets": [
+        "brent",
         "copper",
+        "defence",
+        "gas-uk",
+        "gas-us",
         "gold",
         "lithium",
         "rare-earths",
         "silver",
-        "uranium"
+        "uranium",
+        "wti"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
       "verificationStatus": "unverified",
       "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
+      "duplicateCount": 2
     },
     {
       "id": "fb5d143b51f3f685fce2",
@@ -1161,268 +1446,6 @@
       "verificationStatus": "unverified",
       "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
       "duplicateCount": 1
-    },
-    {
-      "id": "1eaf62a99373829e7e69",
-      "title": "মুক্তি পেয়েছে প্রেমের ছবি জান্নাত , মুখ্য চরিত্রে গৌরব",
-      "url": "https://bartamanpatrika.com/news/in-the-love-story",
-      "domain": "bartamanpatrika.com",
-      "language": "Bengali",
-      "sourceCountry": "India",
-      "seenAt": "2026-12-12T01:30:00Z",
-      "firstSeenAt": "2026-12-12T01:30:00Z",
-      "topicIds": [
-        "strategic-materials"
-      ],
-      "topics": [
-        "Strategic materials"
-      ],
-      "assets": [
-        "copper",
-        "gold",
-        "lithium",
-        "rare-earths",
-        "silver",
-        "uranium"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "339654588c9f60632fc9",
-      "title": "Caja Metropolitana ofrece más de 1 . 000 piezas de oro en feria navideña",
-      "url": "https://larepublica.pe/sociedad/2026/12/11/caja-metropolitana-ofrece-mas-de-1000-piezas-de-oro-en-feria-navidena-299277",
-      "domain": "larepublica.pe",
-      "language": "Spanish",
-      "sourceCountry": "Peru",
-      "seenAt": "2026-12-12T01:30:00Z",
-      "firstSeenAt": "2026-12-12T01:30:00Z",
-      "topicIds": [
-        "strategic-materials"
-      ],
-      "topics": [
-        "Strategic materials"
-      ],
-      "assets": [
-        "copper",
-        "gold",
-        "lithium",
-        "rare-earths",
-        "silver",
-        "uranium"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "c456cc7af75785bbb842",
-      "title": "昨夜华尔街 : AI恐慌遇Fed狠招 半导体却成资金避风港 - CFi . CN 中财网",
-      "url": "http://www.cfi.net.cn/p20261212000243.html",
-      "domain": "cfi.net.cn",
-      "language": "Chinese",
-      "sourceCountry": "China",
-      "seenAt": "2026-12-12T01:30:00Z",
-      "firstSeenAt": "2026-12-12T01:30:00Z",
-      "topicIds": [
-        "strategic-materials"
-      ],
-      "topics": [
-        "Strategic materials"
-      ],
-      "assets": [
-        "copper",
-        "gold",
-        "lithium",
-        "rare-earths",
-        "silver",
-        "uranium",
-        "us-dollar"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "bc11c677d207ec6c34a9",
-      "title": "Cuộc đua mới trên các lòng hồ thủy điện : VinEnergo , REE và Trung Nam tung vốn tỷ đô",
-      "url": "https://baomoi.com/cuoc-dua-moi-tren-cac-long-ho-thuy-dien-vinenergo-ree-va-trung-nam-tung-von-ty-do-c56736207.epi",
-      "domain": "baomoi.com",
-      "language": "Vietnamese",
-      "sourceCountry": "Vietnam",
-      "seenAt": "2026-12-12T01:30:00Z",
-      "firstSeenAt": "2026-12-12T01:30:00Z",
-      "topicIds": [
-        "strategic-materials"
-      ],
-      "topics": [
-        "Strategic materials"
-      ],
-      "assets": [
-        "copper",
-        "gold",
-        "lithium",
-        "rare-earths",
-        "silver",
-        "uranium"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "a2f06154a802ed26e0ce",
-      "title": "Электростанция Crescent Dunes : как масштабный проект стал провалом",
-      "url": "https://www.unian.net/curiosities/elektrostanciya-crescent-dunes-kak-masshtabnyy-proekt-stal-provalom-13588503.html",
-      "domain": "unian.net",
-      "language": "Russian",
-      "sourceCountry": "Ukraine",
-      "seenAt": "2026-12-12T01:30:00Z",
-      "firstSeenAt": "2026-12-12T01:30:00Z",
-      "topicIds": [
-        "strategic-materials"
-      ],
-      "topics": [
-        "Strategic materials"
-      ],
-      "assets": [
-        "copper",
-        "gold",
-        "lithium",
-        "rare-earths",
-        "silver",
-        "uranium"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "885de0b367b4034e2b4d",
-      "title": "Preocupación en Rosario Central : Jorge Almirón sufrió una descompensación en la previa de la final ante River",
-      "url": "https://www.diariopanorama.com/noticia/575943/preocupacion-rosario-central-jorge-almiron-sufrio-descompensacion-previa-final-ante-river",
-      "domain": "diariopanorama.com",
-      "language": "Spanish",
-      "sourceCountry": "Argentina",
-      "seenAt": "2026-12-12T01:30:00Z",
-      "firstSeenAt": "2026-12-12T01:30:00Z",
-      "topicIds": [
-        "strategic-materials"
-      ],
-      "topics": [
-        "Strategic materials"
-      ],
-      "assets": [
-        "copper",
-        "gold",
-        "lithium",
-        "rare-earths",
-        "silver",
-        "uranium"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "2b43eafa9a41c01df1fc",
-      "title": "Ponzio y Beltrán palpitaron la final ante Rosario Central y destacaron el presente de River",
-      "url": "https://www.diariopanorama.com/noticia/575941/ponzio-beltran-palpitaron-final-ante-rosario-central-destacaron-presente-river",
-      "domain": "diariopanorama.com",
-      "language": "Spanish",
-      "sourceCountry": "Argentina",
-      "seenAt": "2026-12-12T01:30:00Z",
-      "firstSeenAt": "2026-12-12T01:30:00Z",
-      "topicIds": [
-        "strategic-materials"
-      ],
-      "topics": [
-        "Strategic materials"
-      ],
-      "assets": [
-        "copper",
-        "gold",
-        "lithium",
-        "rare-earths",
-        "silver",
-        "uranium"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "0cb85b516b8f8fce0651",
-      "title": "শিল্পাঞ্চলে শ্রমিক শোষণ চলছেই বিধানসভায় সরব বিজেপি বিধায়করা",
-      "url": "https://bartamanpatrika.com/news/bjp-mlas-raise-voice-in-assembly-over-ongoing-exploitation-of-workers-in-industrial-areas",
-      "domain": "bartamanpatrika.com",
-      "language": "Bengali",
-      "sourceCountry": "India",
-      "seenAt": "2026-12-12T01:30:00Z",
-      "firstSeenAt": "2026-12-12T01:30:00Z",
-      "topicIds": [
-        "strategic-materials"
-      ],
-      "topics": [
-        "Strategic materials"
-      ],
-      "assets": [
-        "copper",
-        "gold",
-        "lithium",
-        "rare-earths",
-        "silver",
-        "uranium"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "c522e1adcb2e338f360b",
-      "title": "Judo Milli Takımlar Teknik Direktör Mesut Kapan : Büykler Avrupa Takımlar Şampiyonası nda ekibimiz ncü oldu",
-      "url": "https://www.aa.com.tr/tr/spor/judo-milli-takimlar-teknik-direktoru-mesut-kapan-buyukler-avrupa-takimlar-sampiyonasinda-ekibimiz-ucuncu-oldu/4156371",
-      "domain": "aa.com.tr",
-      "language": "Turkish",
-      "sourceCountry": "Turkey",
-      "seenAt": "2026-12-12T01:30:00Z",
-      "firstSeenAt": "2026-12-12T01:30:00Z",
-      "topicIds": [
-        "strategic-materials"
-      ],
-      "topics": [
-        "Strategic materials"
-      ],
-      "assets": [
-        "copper",
-        "gold",
-        "lithium",
-        "rare-earths",
-        "silver",
-        "uranium"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
     }
   ],
   "sourceStatus": [
@@ -1431,10 +1454,10 @@
       "source": "GDELT DOC 2.0 public API",
       "status": "partial",
       "observationDate": "2026-12-12T08:30:00Z",
-      "lastSuccessfulAt": "2026-12-12T23:18:47Z",
+      "lastSuccessfulAt": "2026-12-13T01:25:29Z",
       "expectedCadence": "Hourly",
-      "detail": "48 discovery leads selected from 58 returned records across 2/6 successful queries.",
-      "error": "ags-softs: HTTPError: HTTP Error 429: Too Many Requests; semiconductors-ai: HTTPError: HTTP Error 429: Too Many Requests; macro-policy: HTTPError: HTTP Error 429: Too Many Requests; energy-security: HTTPError: HTTP Error 429: Too Many Requests",
+      "detail": "48 discovery leads selected from 150 returned records across 3/6 successful queries.",
+      "error": "ags-softs: HTTPError: HTTP Error 429: Too Many Requests; gas-markets: HTTPError: HTTP Error 429: Too Many Requests; macro-policy: HTTPError: HTTP Error 429: Too Many Requests",
       "url": "https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/"
     }
   ],
