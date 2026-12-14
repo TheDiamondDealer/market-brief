@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T09:22:04+11:00",
+  "generatedAt": "2026-12-15T09:22:57+11:00",
   "politicianId": "pelosi",
   "name": "Nancy Pelosi",
   "chamber": "House",
   "status": "Partial — previous verified records retained",
-  "updated": "14 December 2026, 09:22 AEDT",
-  "tradeCount": 102,
+  "updated": "15 December 2026, 09:22 AEDT",
+  "tradeCount": 103,
   "years": [
     2026,
     2025,
@@ -22,9 +22,27 @@
     2015,
     2014
   ],
-  "latestTrade": "2026-09-08",
-  "latestFiling": "2026-10-02",
+  "latestTrade": "2026-11-16",
+  "latestFiling": "2026-12-11",
   "recentTrades": [
+    {
+      "id": "e8d616dd3212c32578ae062e",
+      "filingId": "20037991",
+      "asset": "1635 Chestnut Street [OT]",
+      "ticker": "",
+      "type": "Purchase",
+      "owner": "SP",
+      "traded": "2026-11-16",
+      "filed": "2026-12-11",
+      "lag": "25 days",
+      "lagDays": 25,
+      "amount": "$1,000,001 - $5,000,000",
+      "source": "Official House Periodic Transaction Report",
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf",
+      "page": 1,
+      "filingContentHash": "9d913dc1a2651227a8bb3b19a39774e59e554f056377cbb4196429f371f5e984",
+      "parserVersion": "political-ptr-v3"
+    },
     {
       "id": "058342a58571c0d86832c6b5",
       "filingId": "20035553",
@@ -498,30 +516,23 @@
       "source": "Official House Periodic Transaction Report",
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022664.pdf",
       "page": 1
-    },
-    {
-      "id": "21cae895d065f9fda21ce5f0",
-      "filingId": "20022260",
-      "asset": "Netflix, Inc. (NFLX) [ST]",
-      "ticker": "NFLX",
-      "type": "Sale (partial)",
-      "owner": "SP",
-      "traded": "2022-12-30",
-      "filed": "2023-01-12",
-      "lag": "13 days",
-      "lagDays": 13,
-      "amount": "$250,001 - $500,000",
-      "source": "Official House Periodic Transaction Report",
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022260.pdf",
-      "page": 1
     }
   ],
   "portfolio": {
-    "updated": "14 December 2026, 09:22 AEDT",
+    "updated": "15 December 2026, 09:22 AEDT",
     "status": "Transaction-derived estimate",
     "basis": "Built from verified Periodic Transaction Reports. It does not yet include a complete annual holdings baseline, so sales and pre-existing positions may be unresolved.",
     "valuation": "Amounts are statutory disclosure ranges, not share counts or current market values.",
     "holdings": [
+      {
+        "asset": "1635 Chestnut Street [OT]",
+        "owner": "SP",
+        "amount": "$1,000,001–$5,000,000 disclosed activity",
+        "status": "Transaction-derived open",
+        "lastActivity": "2026-11-16",
+        "confidence": "Low — PTR-derived only",
+        "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf"
+      },
       {
         "asset": "REOF XXX, LLC [AB]",
         "owner": "SP",
@@ -833,6 +844,7 @@
   "emptyMessage": "",
   "sourceStatus": {
     "errors": [
+      "House pelosi 8214491: no transaction rows parsed",
       "House pelosi 20012343: no transaction rows parsed",
       "House pelosi 20016155: no transaction rows parsed",
       "House pelosi 20017123: no transaction rows parsed",
@@ -843,6 +855,6 @@
       "House pelosi 20033337: no transaction rows parsed",
       "House pelosi 20035780: no transaction rows parsed"
     ],
-    "newTrades": 0
+    "newTrades": 1
   }
 }

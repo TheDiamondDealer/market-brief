@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T09:22:04+11:00",
-  "generatedAtHuman": "14 December 2026, 09:22 AEDT",
+  "generatedAt": "2026-12-15T09:22:57+11:00",
+  "generatedAtHuman": "15 December 2026, 09:22 AEDT",
   "methodology": "Official House PTR PDFs and Senate eFD PTR pages. Existing verified trades are retained during source failures. Portfolio estimates are PTR-derived until annual holdings baselines are added.",
-  "totalTrades": 4010,
+  "totalTrades": 4011,
   "trackers": {
     "pelosi": {
       "politicianId": "pelosi",
       "name": "Nancy Pelosi",
       "chamber": "House",
       "status": "Partial — previous verified records retained",
-      "tradeCount": 102,
-      "latestTrade": "2026-09-08",
-      "latestFiling": "2026-10-02",
+      "tradeCount": 103,
+      "latestTrade": "2026-11-16",
+      "latestFiling": "2026-12-11",
       "years": [
         2026,
         2025,
@@ -29,6 +29,24 @@
         2014
       ],
       "recentTrades": [
+        {
+          "id": "e8d616dd3212c32578ae062e",
+          "filingId": "20037991",
+          "asset": "1635 Chestnut Street [OT]",
+          "ticker": "",
+          "type": "Purchase",
+          "owner": "SP",
+          "traded": "2026-11-16",
+          "filed": "2026-12-11",
+          "lag": "25 days",
+          "lagDays": 25,
+          "amount": "$1,000,001 - $5,000,000",
+          "source": "Official House Periodic Transaction Report",
+          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf",
+          "page": 1,
+          "filingContentHash": "9d913dc1a2651227a8bb3b19a39774e59e554f056377cbb4196429f371f5e984",
+          "parserVersion": "political-ptr-v3"
+        },
         {
           "id": "058342a58571c0d86832c6b5",
           "filingId": "20035553",
@@ -502,26 +520,11 @@
           "source": "Official House Periodic Transaction Report",
           "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022664.pdf",
           "page": 1
-        },
-        {
-          "id": "21cae895d065f9fda21ce5f0",
-          "filingId": "20022260",
-          "asset": "Netflix, Inc. (NFLX) [ST]",
-          "ticker": "NFLX",
-          "type": "Sale (partial)",
-          "owner": "SP",
-          "traded": "2022-12-30",
-          "filed": "2023-01-12",
-          "lag": "13 days",
-          "lagDays": 13,
-          "amount": "$250,001 - $500,000",
-          "source": "Official House Periodic Transaction Report",
-          "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022260.pdf",
-          "page": 1
         }
       ],
       "sourceStatus": {
         "errors": [
+          "House pelosi 8214491: no transaction rows parsed",
           "House pelosi 20012343: no transaction rows parsed",
           "House pelosi 20016155: no transaction rows parsed",
           "House pelosi 20017123: no transaction rows parsed",
@@ -532,7 +535,7 @@
           "House pelosi 20033337: no transaction rows parsed",
           "House pelosi 20035780: no transaction rows parsed"
         ],
-        "newTrades": 0
+        "newTrades": 1
       }
     },
     "tim-moore": {
@@ -3676,7 +3679,7 @@
       "politicianId": "sheldon-whitehouse",
       "name": "Sheldon Whitehouse",
       "chamber": "Senate",
-      "status": "Current",
+      "status": "Partial — previous verified records retained",
       "tradeCount": 1039,
       "latestTrade": "2026-10-15",
       "latestFiling": "2026-11-02",
@@ -4174,12 +4177,35 @@
         }
       ],
       "sourceStatus": {
-        "errors": [],
+        "errors": [
+          "Senate session: 403 Client Error: Forbidden for url: https://efdsearch.senate.gov/search/home/"
+        ],
         "newTrades": 0
       }
     }
   },
   "recentFilings": [
+    {
+      "politicianId": "pelosi",
+      "politician": "Nancy Pelosi",
+      "chamber": "House",
+      "id": "e8d616dd3212c32578ae062e",
+      "filingId": "20037991",
+      "asset": "1635 Chestnut Street [OT]",
+      "ticker": "",
+      "type": "Purchase",
+      "owner": "SP",
+      "traded": "2026-11-16",
+      "filed": "2026-12-11",
+      "lag": "25 days",
+      "lagDays": 25,
+      "amount": "$1,000,001 - $5,000,000",
+      "source": "Official House Periodic Transaction Report",
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf",
+      "page": 1,
+      "filingContentHash": "9d913dc1a2651227a8bb3b19a39774e59e554f056377cbb4196429f371f5e984",
+      "parserVersion": "political-ptr-v3"
+    },
     {
       "politicianId": "dan-meuser",
       "politician": "Dan Meuser",
@@ -6159,37 +6185,21 @@
       "source": "Official House Periodic Transaction Report",
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034585.pdf",
       "page": 3
-    },
-    {
-      "politicianId": "josh-gottheimer",
-      "politician": "Josh Gottheimer",
-      "chamber": "House",
-      "id": "ae597e400a57214c8598a550",
-      "filingId": "20034585",
-      "asset": "Dollar Tree, Inc. - Common Stock (DLTR) [ST]",
-      "ticker": "DLTR",
-      "type": "Sale",
-      "owner": "JT",
-      "traded": "2026-04-09",
-      "filed": "2026-05-19",
-      "lag": "40 days",
-      "lagDays": 40,
-      "amount": "$1,001 - $15,000",
-      "source": "Official House Periodic Transaction Report",
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034585.pdf",
-      "page": 2
     }
   ],
   "sourceStatus": {
     "house": {
-      "filingsDiscovered": 325,
+      "filingsDiscovered": 329,
       "errors": []
     },
     "senate": {
-      "errors": []
+      "errors": [
+        "Senate session: 403 Client Error: Forbidden for url: https://efdsearch.senate.gov/search/home/"
+      ]
     },
     "parsing": {
       "errors": [
+        "House pelosi 8214491: no transaction rows parsed",
         "House josh-gottheimer 9110522: no transaction rows parsed",
         "House josh-gottheimer 9111258: no transaction rows parsed",
         "House josh-gottheimer 9111844: no transaction rows parsed",
@@ -6218,15 +6228,14 @@
         "House cleo-fields 20027855: no transaction rows parsed",
         "House donald-beyer 20030262: no transaction rows parsed",
         "House rob-bresnahan 20030336: no transaction rows parsed",
-        "House donald-beyer 20030746: no transaction rows parsed",
-        "House rob-bresnahan 20030998: no transaction rows parsed"
+        "House donald-beyer 20030746: no transaction rows parsed"
       ]
     },
     "filingLedger": {
       "parserVersion": "political-ptr-v3",
-      "filings": 454,
+      "filings": 455,
       "states": {
-        "parsed": 410,
+        "parsed": 411,
         "failed": 44
       },
       "retryable": 44,
@@ -6237,7 +6246,7 @@
           "filingId": "8214491",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-11T10:23:21+00:00",
+          "nextRetryAt": "2026-12-15T10:23:03+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2013/8214491.pdf"
         },
         {
@@ -6246,7 +6255,7 @@
           "filingId": "9110522",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:09+00:00",
+          "nextRetryAt": "2026-12-15T10:23:03+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2017/9110522.pdf"
         },
         {
@@ -6255,7 +6264,7 @@
           "filingId": "9111258",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:09+00:00",
+          "nextRetryAt": "2026-12-15T10:23:03+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2017/9111258.pdf"
         },
         {
@@ -6264,7 +6273,7 @@
           "filingId": "9111844",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:09+00:00",
+          "nextRetryAt": "2026-12-15T10:23:03+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2017/9111844.pdf"
         },
         {
@@ -6273,7 +6282,7 @@
           "filingId": "9111984",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:09+00:00",
+          "nextRetryAt": "2026-12-15T10:23:03+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2017/9111984.pdf"
         },
         {
@@ -6282,7 +6291,7 @@
           "filingId": "9112308",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:09+00:00",
+          "nextRetryAt": "2026-12-15T10:23:03+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2018/9112308.pdf"
         },
         {
@@ -6291,7 +6300,7 @@
           "filingId": "9112457",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:09+00:00",
+          "nextRetryAt": "2026-12-15T10:23:03+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2018/9112457.pdf"
         },
         {
@@ -6300,7 +6309,7 @@
           "filingId": "9112650",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:09+00:00",
+          "nextRetryAt": "2026-12-15T10:23:04+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2018/9112650.pdf"
         },
         {
@@ -6309,7 +6318,7 @@
           "filingId": "9112651",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:09+00:00",
+          "nextRetryAt": "2026-12-15T10:23:04+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2018/9112651.pdf"
         },
         {
@@ -6318,7 +6327,7 @@
           "filingId": "9113462",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:09+00:00",
+          "nextRetryAt": "2026-12-15T10:23:04+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2018/9113462.pdf"
         },
         {
@@ -6327,7 +6336,7 @@
           "filingId": "9113463",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:09+00:00",
+          "nextRetryAt": "2026-12-15T10:23:04+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2018/9113463.pdf"
         },
         {
@@ -6336,7 +6345,7 @@
           "filingId": "20012343",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:09+00:00",
+          "nextRetryAt": "2026-12-15T10:23:04+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2019/20012343.pdf"
         },
         {
@@ -6345,7 +6354,7 @@
           "filingId": "20016155",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:09+00:00",
+          "nextRetryAt": "2026-12-15T10:23:04+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2020/20016155.pdf"
         },
         {
@@ -6354,7 +6363,7 @@
           "filingId": "20017123",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:09+00:00",
+          "nextRetryAt": "2026-12-15T10:23:04+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2020/20017123.pdf"
         },
         {
@@ -6363,7 +6372,7 @@
           "filingId": "20017460",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:10+00:00",
+          "nextRetryAt": "2026-12-15T10:23:04+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2020/20017460.pdf"
         },
         {
@@ -6372,7 +6381,7 @@
           "filingId": "20020662",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:10+00:00",
+          "nextRetryAt": "2026-12-15T10:23:05+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020662.pdf"
         },
         {
@@ -6381,7 +6390,7 @@
           "filingId": "20020916",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:10+00:00",
+          "nextRetryAt": "2026-12-15T10:23:05+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020916.pdf"
         },
         {
@@ -6390,7 +6399,7 @@
           "filingId": "20021091",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:10+00:00",
+          "nextRetryAt": "2026-12-15T10:23:05+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021091.pdf"
         },
         {
@@ -6399,7 +6408,7 @@
           "filingId": "20021193",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:10+00:00",
+          "nextRetryAt": "2026-12-15T10:23:05+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021193.pdf"
         },
         {
@@ -6408,7 +6417,7 @@
           "filingId": "20021447",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:11+00:00",
+          "nextRetryAt": "2026-12-15T10:23:05+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021447.pdf"
         },
         {
@@ -6417,7 +6426,7 @@
           "filingId": "20022320",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:11+00:00",
+          "nextRetryAt": "2026-12-15T10:23:06+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022320.pdf"
         },
         {
@@ -6426,7 +6435,7 @@
           "filingId": "20022418",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:12+00:00",
+          "nextRetryAt": "2026-12-15T10:23:06+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022418.pdf"
         },
         {
@@ -6435,7 +6444,7 @@
           "filingId": "20022807",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:12+00:00",
+          "nextRetryAt": "2026-12-15T10:23:06+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022807.pdf"
         },
         {
@@ -6444,7 +6453,7 @@
           "filingId": "20024769",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:12+00:00",
+          "nextRetryAt": "2026-12-15T10:23:07+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20024769.pdf"
         },
         {
@@ -6453,7 +6462,7 @@
           "filingId": "20025776",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:12+00:00",
+          "nextRetryAt": "2026-12-15T10:23:07+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20025776.pdf"
         },
         {
@@ -6462,7 +6471,7 @@
           "filingId": "20027932",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:13+00:00",
+          "nextRetryAt": "2026-12-15T10:23:07+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027932.pdf"
         },
         {
@@ -6471,7 +6480,7 @@
           "filingId": "20027855",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:13+00:00",
+          "nextRetryAt": "2026-12-15T10:23:07+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027855.pdf"
         },
         {
@@ -6480,7 +6489,7 @@
           "filingId": "20030262",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:13+00:00",
+          "nextRetryAt": "2026-12-15T10:23:07+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030262.pdf"
         },
         {
@@ -6489,7 +6498,7 @@
           "filingId": "20030336",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:13+00:00",
+          "nextRetryAt": "2026-12-15T10:23:08+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030336.pdf"
         },
         {
@@ -6498,7 +6507,7 @@
           "filingId": "20030746",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:13+00:00",
+          "nextRetryAt": "2026-12-15T10:23:08+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030746.pdf"
         },
         {
@@ -6507,7 +6516,7 @@
           "filingId": "20030998",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:14+00:00",
+          "nextRetryAt": "2026-12-15T10:23:08+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030998.pdf"
         },
         {
@@ -6516,7 +6525,7 @@
           "filingId": "20033337",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:14+00:00",
+          "nextRetryAt": "2026-12-15T10:23:08+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033337.pdf"
         },
         {
@@ -6525,7 +6534,7 @@
           "filingId": "20034085",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:14+00:00",
+          "nextRetryAt": "2026-12-15T10:23:08+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034085.pdf"
         },
         {
@@ -6534,7 +6543,7 @@
           "filingId": "20034295",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:14+00:00",
+          "nextRetryAt": "2026-12-15T10:23:09+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034295.pdf"
         },
         {
@@ -6543,7 +6552,7 @@
           "filingId": "20034357",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:15+00:00",
+          "nextRetryAt": "2026-12-15T10:23:09+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034357.pdf"
         },
         {
@@ -6552,7 +6561,7 @@
           "filingId": "20034591",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:15+00:00",
+          "nextRetryAt": "2026-12-15T10:23:09+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034591.pdf"
         },
         {
@@ -6561,7 +6570,7 @@
           "filingId": "20034891",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:15+00:00",
+          "nextRetryAt": "2026-12-15T10:23:09+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034891.pdf"
         },
         {
@@ -6570,7 +6579,7 @@
           "filingId": "20034952",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:15+00:00",
+          "nextRetryAt": "2026-12-15T10:23:09+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034952.pdf"
         },
         {
@@ -6579,7 +6588,7 @@
           "filingId": "20035023",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:15+00:00",
+          "nextRetryAt": "2026-12-15T10:23:10+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035023.pdf"
         },
         {
@@ -6588,7 +6597,7 @@
           "filingId": "20035216",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:16+00:00",
+          "nextRetryAt": "2026-12-15T10:23:10+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035216.pdf"
         },
         {
@@ -6597,7 +6606,7 @@
           "filingId": "20035291",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:16+00:00",
+          "nextRetryAt": "2026-12-15T10:23:10+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035291.pdf"
         },
         {
@@ -6606,7 +6615,7 @@
           "filingId": "20035345",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:16+00:00",
+          "nextRetryAt": "2026-12-15T10:23:10+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035345.pdf"
         },
         {
@@ -6615,7 +6624,7 @@
           "filingId": "20035743",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:16+00:00",
+          "nextRetryAt": "2026-12-15T10:23:11+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035743.pdf"
         },
         {
@@ -6624,7 +6633,7 @@
           "filingId": "20035780",
           "state": "failed",
           "lastError": "no transaction rows parsed",
-          "nextRetryAt": "2026-12-14T10:22:16+00:00",
+          "nextRetryAt": "2026-12-15T10:23:11+00:00",
           "reportUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035780.pdf"
         }
       ]
