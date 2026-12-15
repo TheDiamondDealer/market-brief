@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-15T01:24:37Z",
+  "generatedAtUtc": "2026-12-15T02:27:23Z",
   "provider": {
     "id": "gdelt-doc-2",
     "name": "GDELT DOC 2.0 API",
@@ -11,11 +11,11 @@
     "status": "partial",
     "expectedCadence": "Hourly",
     "queryCount": 6,
-    "successfulQueryCount": 4,
-    "rawArticleCount": 200,
+    "successfulQueryCount": 2,
+    "rawArticleCount": 100,
     "selectedArticleCount": 48,
-    "lastSuccessfulAt": "2026-12-15T01:24:37Z",
-    "error": "strategic-materials: HTTPError: HTTP Error 429: Too Many Requests; gas-markets: HTTPError: HTTP Error 429: Too Many Requests"
+    "lastSuccessfulAt": "2026-12-15T02:27:23Z",
+    "error": "ags-softs: HTTPError: HTTP Error 429: Too Many Requests; gas-markets: HTTPError: HTTP Error 429: Too Many Requests; macro-policy: HTTPError: HTTP Error 429: Too Many Requests; energy-security: HTTPError: HTTP Error 429: Too Many Requests"
   },
   "disclaimer": "Unverified discovery radar. A GDELT match is evidence that media coverage exists, not proof that the underlying claim is true or financially material.",
   "topics": [
@@ -52,50 +52,56 @@
   ],
   "articles": [
     {
-      "id": "9bc234d30a1f4a74a1a6",
-      "title": "Il crache à plusieurs reprises sur les bénévoles chargés de distribuer de leau sur un marathon : le coureur est disqualifié et suspendu deux ans pour un comportement incivilisé",
-      "url": "https://www.ladepeche.fr/2026/12/14/il-crache-a-plusieurs-reprises-sur-les-benevoles-charges-de-distribuer-de-leau-sur-un-marathon-le-coureur-est-disqualifie-et-suspendu-deux-ans-pour-un-13702945.php",
-      "domain": "ladepeche.fr",
-      "language": "French",
-      "sourceCountry": "France",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "macro-policy"
-      ],
-      "topics": [
-        "Macro, trade & policy"
-      ],
-      "assets": [
-        "global-equities",
-        "rates",
-        "us-dollar"
-      ],
-      "materialityScore": 26,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "207eef763d034deeee17",
-      "title": "Sequía golpea producción de papa en Arequipa : precios se multiplican y problema se alargaría durante 2027",
-      "url": "https://elbuho.pe/2026/12/sequia-golpea-produccion-de-papa-en-arequipa-precios-se-multiplican-y-problema-se-alargaria-durante-2027/",
-      "domain": "elbuho.pe",
+      "id": "f996f95630da914eb1b8",
+      "title": "Venezolanos en Europa : dónde se permiten vapes desechables",
+      "url": "https://ultimasnoticias.com.ve/negocios/venezolanos-en-europa-donde-se-permiten-los-vapes-desechables-y-donde-no/",
+      "domain": "ultimasnoticias.com.ve",
       "language": "Spanish",
-      "sourceCountry": "Peru",
+      "sourceCountry": "Venezuela",
       "seenAt": "2026-12-14T17:45:00Z",
       "firstSeenAt": "2026-12-14T17:45:00Z",
       "topicIds": [
-        "ags-softs"
+        "strategic-materials"
       ],
       "topics": [
-        "Agriculture & softs"
+        "Strategic materials"
       ],
       "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 21,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "2b2bc7864574d284a382",
+      "title": "Vì sao Trung Quốc thống trị ngành đất hiếm toàn cầu ?",
+      "url": "https://baomoi.com/vi-sao-trung-quoc-thong-tri-nganh-dat-hiem-toan-cau-c56756369.epi",
+      "domain": "baomoi.com",
+      "language": "Vietnamese",
+      "sourceCountry": "Vietnam",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -104,180 +110,27 @@
       "duplicateCount": 1
     },
     {
-      "id": "a46bb607b562a43d1c22",
-      "title": "Danas mu je sin Zoran operisan , a evo sa kojim se zdravstvenim problemom Milanče Radosavljević muči",
-      "url": "https://www.alo.rs/vip/estrada/17098687/danas-mu-je-sin-zoran-operisan-a-evo-sa-kojim-se-zdravstvenim-problemom-milance-radosavljevic-muci.html",
-      "domain": "alo.rs",
-      "language": "Serbian",
-      "sourceCountry": "Serbia",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "0c987125f9178fe95ead",
-      "title": "Nawet minus 17 stopni Celsjusza . Najnowsza prognoza IMGW",
-      "url": "https://www.farmer.pl/fakty/nawet-minus-17-stopni-celsjusza-najnowsza-prognoza-imgw,188811.html",
-      "domain": "farmer.pl",
-      "language": "Polish",
-      "sourceCountry": "Poland",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "195cb203bcd835dd2208",
-      "title": "Dégustation : la Briquole , cette gourmandise typiquement de chez nous , sera à lhonneur ce mercredi au métro Jean - Jaurès , à Toulouse",
-      "url": "https://www.ladepeche.fr/2026/12/14/degustation-la-briquole-cette-gourmandise-typiquement-de-chez-nous-sera-a-lhonneur-ce-mercredi-au-metro-jean-jaures-a-toulouse-13702791.php",
-      "domain": "ladepeche.fr",
-      "language": "French",
-      "sourceCountry": "France",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "60da0dac8ed431d1930f",
-      "title": "Na co zwrócić uwagę podczas lustracji rzepaku po jesieni ?",
-      "url": "https://www.farmer.pl/produkcja-roslinna/rzepak/na-co-zwrocic-uwage-podczas-lustracji-rzepaku-po-jesieni,188650.html",
-      "domain": "farmer.pl",
-      "language": "Polish",
-      "sourceCountry": "Poland",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "82ec74f9dc9d7297f02b",
-      "title": "Домашня локшина по - гуцульськи з бринзою та підчеревиною",
-      "url": "https://24tv.ua/smachnonews24/domashnya-lokshina-po-gutsulski-brinzoyu-pidcherevinoyu-golovni_n3225267",
-      "domain": "24tv.ua",
-      "language": "Ukrainian",
-      "sourceCountry": "Ukraine",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "a8d0273eae0247f385a5",
-      "title": "Aca Kos stigao na sud zbog Čede Jovanovića : Evo šta se sada dešava",
-      "url": "https://www.alo.rs/vip/estrada/17098488/aca-kos-stigao-na-sud-zbog-cede-jovanovica-evo-sta-se-sada-desava.html",
-      "domain": "alo.rs",
-      "language": "Serbian",
-      "sourceCountry": "Serbia",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "a23d14898ef749f544b9",
-      "title": "How to Style Ankle Jeans for Winter 2026",
-      "url": "https://www.elle.com/fashion/shopping/a74654853/how-to-style-ankle-length-jeans-outfits/",
-      "domain": "elle.com",
+      "id": "b093dde85e0d2c144833",
+      "title": "Tinubu Pushes Security , Minerals and Energy Deals with US Ahead of Miami G20 Summit",
+      "url": "http://silverbirdtv.com/tinubu-pushes-security-minerals-and-energy-deals-with-us-ahead-of-miami-g20-summit/",
+      "domain": "silverbirdtv.com",
       "language": "English",
-      "sourceCountry": "United States",
+      "sourceCountry": "Nigeria",
       "seenAt": "2026-12-14T17:45:00Z",
       "firstSeenAt": "2026-12-14T17:45:00Z",
       "topicIds": [
-        "ags-softs"
+        "strategic-materials"
       ],
       "topics": [
-        "Agriculture & softs"
+        "Strategic materials"
       ],
       "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -286,206 +139,27 @@
       "duplicateCount": 1
     },
     {
-      "id": "0dde787556e7602b5fca",
-      "title": "Silk Blanco Teeth Whitening Powder : Dont Buy Silk Blanco Till Youve ...",
-      "url": "https://www.pr-inside.com/silk-blanco-teeth-whitening-powder-don-t-buy-silk-blanco-till-you-ve-r5253658.htm",
-      "domain": "pr-inside.com",
-      "language": "English",
-      "sourceCountry": "United States",
+      "id": "a7907798ce154b177215",
+      "title": "Estrella Damm , mejor lager del mundo según la Great International Beer Competition",
+      "url": "https://www.vanitatis.elconfidencial.com/estilo/ocio/2026-12-14/estrella-damm-mejor-cerveza-lager-mundo_4484017/",
+      "domain": "vanitatis.elconfidencial.com",
+      "language": "Spanish",
+      "sourceCountry": "Spain",
       "seenAt": "2026-12-14T17:45:00Z",
       "firstSeenAt": "2026-12-14T17:45:00Z",
       "topicIds": [
-        "ags-softs"
+        "strategic-materials"
       ],
       "topics": [
-        "Agriculture & softs"
+        "Strategic materials"
       ],
       "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "43c153eac5af11a7f25e",
-      "title": "Dont forget the umbrella Monday !",
-      "url": "https://www.wsls.com/weather/2026/12/14/dont-forget-the-umbrella-monday/",
-      "domain": "wsls.com",
-      "language": "English",
-      "sourceCountry": "United States",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "67f292d051b691d3d100",
-      "title": "Su Kindle Finché il caffè è caldo è libro dellanno e McFadden lautrice più letta - Libri",
-      "url": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/14/su-kindle-finche-il-caffe-e-caldo-e-libro-dellanno-e-mcfadden-lautrice-piu-letta_cf60f057-1fe5-4f4c-a01f-8d024701cea5.html",
-      "domain": "ansa.it",
-      "language": "Italian",
-      "sourceCountry": "Italy",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "31aaacb88e6da4e32452",
-      "title": "Su Kindle Finché il caffè è caldo è libro dellanno e McFadden lautrice più letta - Libri - Altre Proposte",
-      "url": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/14/su-kindle-finche-il-caffe-e-caldo-e-libro-dellanno-e-mcfadden-lautrice-piu-letta_5bda0c33-0a5f-4361-88a7-7c7b548522ae.html",
-      "domain": "ansa.it",
-      "language": "Italian",
-      "sourceCountry": "Italy",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "58f0b727e841274700fb",
-      "title": "Decreto que isenta ICMS de derivados do leite produzidos no Ceará é renovado",
-      "url": "https://www.miseria.com.br/ultimas-noticias/decreto-que-isenta-icms-de-derivados-do-leite-produzidos-no-ceara-e-renovado/",
-      "domain": "miseria.com.br",
-      "language": "Portuguese",
-      "sourceCountry": "Brazil",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "1304997d19624b5bb33a",
-      "title": "В лесхозах Брестской области стартовал сезон подкормки диких животных",
-      "url": "https://www.sb.by/articles/v-leskhozakh-brestskoy-oblasti-startoval-sezon-podkormki-dikikh-zhivotnykh.html",
-      "domain": "sb.by",
-      "language": "Russian",
-      "sourceCountry": "Belarus",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "2564f4507424d6aec61f",
-      "title": "Символи Різдва - що означають ялинка , 12 страв , кутя і вертеп",
-      "url": "https://24tv.ua/traditions24/simvoli-rizdva-shho-oznachayut-yalinka-12-strav-kutya-vertep_n3224370",
-      "domain": "24tv.ua",
-      "language": "Ukrainian",
-      "sourceCountry": "Ukraine",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "b26035d82adf582bc0a2",
-      "title": "Российская блогерша откусила пончик в США и пожалела",
-      "url": "https://lenta.ru/news/2026/12/14/rossiyskaya-blogersha-otkusila-ponchik-v-ssha-i-pozhalela/",
-      "domain": "lenta.ru",
-      "language": "Russian",
-      "sourceCountry": "Russia",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -503,15 +177,18 @@
       "seenAt": "2026-12-14T17:45:00Z",
       "firstSeenAt": "2026-12-14T17:45:00Z",
       "topicIds": [
-        "ags-softs"
+        "strategic-materials"
       ],
       "topics": [
-        "Agriculture & softs"
+        "Strategic materials"
       ],
       "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -520,180 +197,27 @@
       "duplicateCount": 1
     },
     {
-      "id": "f934a729a3c9c1ee8653",
-      "title": "Lanima dei marmi , linfluenza artistica di Michelangelo - Arte",
-      "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/14/lanima-dei-marmi-linfluenza-artistica-di-michelangelo_17e07891-f6b4-41a0-ae7f-56381065bdd2.html",
-      "domain": "ansa.it",
-      "language": "Italian",
-      "sourceCountry": "Italy",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "1209ed460ee687711809",
-      "title": "Svih šest pilona na Pelješkom mostu trebalo bi srušiti i izgraditi ponovno",
-      "url": "https://www.index.hr/vijesti/clanak/svih-sest-pilona-na-peljeskom-mostu-trebalo-bi-srusiti-i-izgraditi-ponovno/2868541.aspx?index_tid=1256914&index_ref=naslovnica_vijesti_ostalo_d_0",
-      "domain": "index.hr",
-      "language": "Croatian",
-      "sourceCountry": "Croatia",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "102e8e5cc6b4f006cbb7",
-      "title": "El Govern treu a informació pública el parc eòlic de 45 megawatts que es vol construir entre la Conca i la Segarra",
-      "url": "https://www.segre.com/ca/economia/261214/govern-treu-informacio-publica-parc-eolic-45-megawatts-vol-construir-conca-i-segarra_1429289.html",
-      "domain": "segre.com",
-      "language": "Catalan",
-      "sourceCountry": "Spain",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "b3b55c46edaf595a7625",
-      "title": "Chicken and Rice Soup",
-      "url": "https://jewishpress.com/chicken-and-rice-soup/",
-      "domain": "jewishpress.com",
-      "language": "English",
-      "sourceCountry": "Israel",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "e9bb3eaebadd5dac7a98",
-      "title": "「 同心守窗口 ， 温情暖客心 」 记兴宁南坛路营业厅服务标兵团队",
-      "url": "https://baijiahao.baidu.com/s?id=1884545450075328850",
-      "domain": "baijiahao.baidu.com",
-      "language": "Chinese",
-      "sourceCountry": "China",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "f915e7bdd827775ba5d2",
-      "title": "زراعة النواب تناقش طلبات بشأن أسعار توريد القمح ومحاصيل قصب السكر وبنجر السكر",
-      "url": "https://alahalygate.com/archives/374341",
-      "domain": "alahalygate.com",
-      "language": "Arabic",
-      "sourceCountry": "Egypt",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "1fa2835f7e1ca9894348",
-      "title": "Noruega - España , en directo | Europeo de balonmano 2026",
-      "url": "https://www.rtve.es/deportes/20261214/noruega-espana-directo-europeo-balonmano-femenino-resumen-resultado/17355155.shtml",
-      "domain": "rtve.es",
+      "id": "ecea4e74209ba8cb5a88",
+      "title": "Las campeonas de inferiores : el fútbol femenino rosarino sigue creciendo y los clubes apostando",
+      "url": "https://elciudadanoweb.com/las-campeonas-de-inferiores-el-futbol-femenino-rosarino-sigue-creciendo-y-los-clubes-apostando/",
+      "domain": "elciudadanoweb.com",
       "language": "Spanish",
-      "sourceCountry": "Spain",
+      "sourceCountry": "Argentina",
       "seenAt": "2026-12-14T17:45:00Z",
       "firstSeenAt": "2026-12-14T17:45:00Z",
       "topicIds": [
-        "ags-softs"
+        "strategic-materials"
       ],
       "topics": [
-        "Agriculture & softs"
+        "Strategic materials"
       ],
       "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -702,154 +226,27 @@
       "duplicateCount": 1
     },
     {
-      "id": "24cbb6516fe68450572c",
-      "title": "Ver é um direito : cegueira corneana , transplantao e o acesso que ainda falta",
-      "url": "https://sapo.pt/artigo/ver-e-um-direito-cegueira-corneana-transplantacao-e-o-acesso-que-ainda-falta-6b2010d47663c142d7742811",
-      "domain": "sapo.pt",
-      "language": "Portuguese",
-      "sourceCountry": "Portugal",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "c4bd1bff1c0bb6fcd8ab",
-      "title": "Seniorenklub Leoben - Judendorf : Gemütliches Beisammensein der Seniorinnen im Advent",
-      "url": "https://www.meinbezirk.at/leoben/c-leute/gemuetliches-beisammensein-der-seniorinnen-im-advent_a9071117",
-      "domain": "meinbezirk.at",
-      "language": "German",
-      "sourceCountry": "Austria",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "c76ed646b5e3002c71be",
-      "title": "Logge del grano , luniversità di Siena : Fu il Comune a non rinnovare la concessione",
-      "url": "https://www.arezzonotizie.it/politica/logge-grano-universita-siena-comune-arezzo.html",
-      "domain": "arezzonotizie.it",
-      "language": "Italian",
-      "sourceCountry": "Italy",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "e7652082583b211b66ee",
-      "title": "Toque Profundo presentará tradicional concierto Toque en puya",
-      "url": "https://www.diariolibre.com/revista/musica/2026/12/14/toque-profundo-presentara-tradicional-concierto-toque-en-puya/3748888",
-      "domain": "diariolibre.com",
-      "language": "Spanish",
-      "sourceCountry": "United States",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "dfc8be40f7e09590d10c",
-      "title": "ChatGPT : Πόσο νερό και ρεύμα χρειάζεται για να απαντήσει σε μία ερώτηση ;",
-      "url": "https://digitallife.gr/chatgpt-poso-nero-kai-revma-chreiazetai-gia-na-apantisei-se-mia-erotisi-18527/",
-      "domain": "digitallife.gr",
-      "language": "Greek",
-      "sourceCountry": "Greece",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "4a7478c4348925aec49b",
-      "title": "Saint Jordan says it feels like we failed the city for missing playoffs again",
-      "url": "https://www.yardbarker.com/nfl/articles/saints_cameron_jordan_says_it_feels_like_we_failed_the_city_for_missing_playoffs_again_amid_uncertainty_about_gm_mickey_loomis_hc_kellen_moore/s1_13132_44710509",
+      "id": "bb892294d0a6c63eabc5",
+      "title": "The MLB 3K - hit club quiz",
+      "url": "https://www.yardbarker.com/mlb/articles/the_mlb_3k_hit_club_quiz/s1__44705734",
       "domain": "yardbarker.com",
       "language": "English",
       "sourceCountry": "United States",
       "seenAt": "2026-12-14T17:45:00Z",
       "firstSeenAt": "2026-12-14T17:45:00Z",
       "topicIds": [
-        "ags-softs"
+        "strategic-materials"
       ],
       "topics": [
-        "Agriculture & softs"
+        "Strategic materials"
       ],
       "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -858,24 +255,27 @@
       "duplicateCount": 1
     },
     {
-      "id": "35090855a0f19d2a69d7",
-      "title": "King Plaza y Vakeró lanzan Chaleko Remix",
-      "url": "https://www.diariolibre.com/revista/musica/2026/12/14/king-plaza-y-vakero-lanzan-chaleko-remix/3748955",
-      "domain": "diariolibre.com",
-      "language": "Spanish",
-      "sourceCountry": "United States",
+      "id": "8dcd8aa4e8d4dbfefa34",
+      "title": "« Норникель » прогнозирует рост добычи меди в РФ на 19 % в 2026 году",
+      "url": "https://www.kommersant.ru/doc/9184834",
+      "domain": "kommersant.ru",
+      "language": "Russian",
+      "sourceCountry": "Russia",
       "seenAt": "2026-12-14T17:45:00Z",
       "firstSeenAt": "2026-12-14T17:45:00Z",
       "topicIds": [
-        "ags-softs"
+        "strategic-materials"
       ],
       "topics": [
-        "Agriculture & softs"
+        "Strategic materials"
       ],
       "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -884,180 +284,27 @@
       "duplicateCount": 1
     },
     {
-      "id": "0be6240652ee7efeb761",
-      "title": "Apple CEO 稱每日多次用 Siri AI 搵相 不認同 Apple 做 AI 被動",
-      "url": "https://unwire.hk/2026/12/14/apple-john-ternus-siri-ai-interview/ai/",
-      "domain": "unwire.hk",
-      "language": "Chinese",
-      "sourceCountry": "Hong Kong",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "b8a6d38f9943f4316345",
-      "title": "Brasileiro de 25 anos que atua como hacker recebe carta da Nasa após descobrir falhas em sistemas da agência",
-      "url": "https://www.correio24horas.com.br/brasil/brasileiro-de-25-anos-que-atua-como-hacker-recebe-carta-da-nasa-apos-descobrir-falhas-em-sistemas-da-agencia-1226",
-      "domain": "correio24horas.com.br",
-      "language": "Portuguese",
-      "sourceCountry": "Brazil",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "b467447c3dc8c4b59950",
-      "title": "അമൃത കോളേജിലെ റാഗിങ് ; കേസ് അന്വേഷണത്തിൽ ട്വിസ്റ്റ് , പരാതിക്കാരനെതിരേ ഗുരുതര ആരോപണങ്ങളുമായി വിദ്യാർഥിനികൾ , കേസെടുത്ത് പോലീസ്",
-      "url": "https://www.mathrubhumi.com/crime/news/amrita-medical-college-ragging-case-twist-complainant-voyeurism-charges-x88hz5cc",
-      "domain": "mathrubhumi.com",
-      "language": "Malayalam",
-      "sourceCountry": "India",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "98763a2055904714b439",
-      "title": "Anthropic , OpenAI e xAI dominano i dibattiti parlamentari sullIA",
-      "url": "https://it.euronews.com/2026/12/14/anthropic-openai-e-xai-dominano-i-dibattiti-parlamentari-sullia",
-      "domain": "it.euronews.com",
-      "language": "Italian",
-      "sourceCountry": "United States",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "dd827a360298c7e2e372",
-      "title": "Đedović Handanović : Energetska situacija se dodatno komplikuje , sa MMF - om razrađeno pet scenarija",
-      "url": "https://www.glas-javnosti.rs/vesti/politika/djedovic-handanovic-energetska-situacija-se-dodatno-komplikuje--sa-mmf-om-razradjeno-pet-scenarija",
-      "domain": "glas-javnosti.rs",
-      "language": "Serbian",
-      "sourceCountry": "Serbia",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "4ec24f88759cca8ca7c1",
-      "title": "66 - letnia Małgorzata Pieczyńska prezentuje niesamowitą GIBKOŚĆ : Brak słów , jaka pani jest elastyczna ( ZDJĘCIA )",
-      "url": "https://www.pudelek.pl/66-letnia-malgorzata-pieczynska-prezentuje-niesamowita-gibkosc-brak-slow-jaka-pani-jest-elastyczna-zdjecia-7361532860549152g",
-      "domain": "pudelek.pl",
-      "language": "Polish",
-      "sourceCountry": "Poland",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "5a38bd029f8f9e50176a",
-      "title": "California expanded the damaged Muir Beach Lagoon to help wildlife , and by 2023 , scientists found endangered tidewater gobies there for the first time after decades of surveys | World News",
-      "url": "https://timesofindia.indiatimes.com/world/us/california-expanded-the-damaged-muir-beach-lagoon-to-help-wildlife-and-by-2023-scientists-found-endangered-tidewater-gobies-there-for-the-first-time-after-decades-of-surveys/articleshow/136619368.cms",
+      "id": "838850b0b16648a71e69",
+      "title": "IIT Roorkee alumni pledge Rs 20 crore as silver jubilee gift to institute",
+      "url": "https://timesofindia.indiatimes.com/city/dehradun/iit-roorkee-alumni-pledge-rs-20-crore-as-silver-jubilee-gift-to-institute/articleshow/136735636.cms",
       "domain": "timesofindia.indiatimes.com",
       "language": "English",
       "sourceCountry": "India",
       "seenAt": "2026-12-14T17:45:00Z",
       "firstSeenAt": "2026-12-14T17:45:00Z",
       "topicIds": [
-        "ags-softs"
+        "strategic-materials"
       ],
       "topics": [
-        "Agriculture & softs"
+        "Strategic materials"
       ],
       "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -1066,24 +313,27 @@
       "duplicateCount": 1
     },
     {
-      "id": "06c8accb9ec56ca32b57",
-      "title": "How Much You Should Tip At A Buffet ( And If You Even Need To )",
-      "url": "https://www.aol.com/articles/much-tip-buffet-even-163500000.html",
-      "domain": "aol.com",
+      "id": "ccd6876d8732e6b40633",
+      "title": "Rockies , Trei Cruz Agree To Minor League Contract",
+      "url": "https://www.yardbarker.com/mlb/articles/rockies_trei_cruz_agree_to_minor_league_contract/s1_13237_44710712",
+      "domain": "yardbarker.com",
       "language": "English",
       "sourceCountry": "United States",
       "seenAt": "2026-12-14T17:45:00Z",
       "firstSeenAt": "2026-12-14T17:45:00Z",
       "topicIds": [
-        "ags-softs"
+        "strategic-materials"
       ],
       "topics": [
-        "Agriculture & softs"
+        "Strategic materials"
       ],
       "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -1092,24 +342,404 @@
       "duplicateCount": 1
     },
     {
-      "id": "7efc77d0fe1751878b93",
-      "title": "Venezolano Kevin Vargas nominado a los Voice Arts Awards - Runrun . es : En defensa de tus derechos humanos",
-      "url": "https://runrun.es/noticias/con-proposito/627757/venezolano-kevin-vargas-nominado-a-los-voice-arts-awards/",
-      "domain": "runrun.es",
+      "id": "18680814923ff0080d4f",
+      "title": "Digital School në Olimpiadën e Programimit : Tetova zuri pesë vendet e para , Kumanova fitoi katër medalje",
+      "url": "https://portalb.mk/digital-school-ne-olimpiaden-e-programimit-tetova-zuri-pese-vendet-e-para-kumanova-fitoi-kater-medalje/",
+      "domain": "portalb.mk",
+      "language": "Albanian",
+      "sourceCountry": "Macedonia",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "a9b27aa8a47d94e65901",
+      "title": "PRESIDENT TINUBU : NIGERIA TO PURSUE SECURITY , INVESTMENTS IN $700 BILLION SOLID MINERALS SECTOR AT G20 SUMMIT",
+      "url": "http://silverbirdtv.com/president-tinubu-nigeria-to-pursue-security-investments-in-700-billion-solid-minerals-sector-at-g20-summit/",
+      "domain": "silverbirdtv.com",
+      "language": "English",
+      "sourceCountry": "Nigeria",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "cf3b8dfc21f4581300db",
+      "title": "Vi phạm về thuốc tại Traphaco : Bộ Y tế chính thức lên tiếng",
+      "url": "https://baomoi.com/vi-pham-ve-thuoc-tai-traphaco-bo-y-te-chinh-thuc-len-tieng-c56756388.epi",
+      "domain": "baomoi.com",
+      "language": "Vietnamese",
+      "sourceCountry": "Vietnam",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "e0ca7072fd793d243b2d",
+      "title": "सूने घर का ताला तोडक़र 1 लाख नकद और जेवर पार",
+      "url": "https://navabharat.com/?p=649203",
+      "domain": "navabharat.com",
+      "language": "Hindi",
+      "sourceCountry": "India",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "6e6dfff18638ab181595",
+      "title": "Gold worth Rs 1 . 09 crore seized at Karipur airport",
+      "url": "https://timesofindia.indiatimes.com/city/kochi/gold-worth-rs-1-09-crore-seized-at-karipur-airport/articleshow/136735643.cms",
+      "domain": "timesofindia.indiatimes.com",
+      "language": "English",
+      "sourceCountry": "India",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "c2e943b90bec9c6c1c1f",
+      "title": "Erzincanlı Esila Ravza Arslan , U16 havalı tüfekte Türkiye ikincisi oldu",
+      "url": "https://www.haberler.com/spor/erzincanli-esila-ravza-arslan-u16-havali-tufekte-20525295-haberi/",
+      "domain": "haberler.com",
+      "language": "Turkish",
+      "sourceCountry": "Turkey",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "40a0e20c3f5966cc8582",
+      "title": "Giant McCarthy has love for Seahawk Darnold after article about supposed issues with Vikings",
+      "url": "https://www.yardbarker.com/nfl/articles/giants_jj_mccarthy_has_love_for_seahawks_sam_darnold_after_article_about_supposed_issues_with_vikings/s1_13132_44710261",
+      "domain": "yardbarker.com",
+      "language": "English",
+      "sourceCountry": "United States",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "fa4b409104d77661dfef",
+      "title": "La crise de lorpaillage en Afrique noire : Les solutions existent",
+      "url": "https://lefaso.net/La-crise-de-l-orpaillage-en-Afrique-noire-Les-solutions-existent",
+      "domain": "lefaso.net",
+      "language": "French",
+      "sourceCountry": "Burkina Faso",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "a1941e99065da64def86",
+      "title": "প্রেসিডেন্ট থাকাকালেই ইরান ও ইউক্রেন যুদ্ধের শেষ দেখতে চান ট্রাম্প",
+      "url": "https://www.ntvbd.com/world/news-1852445",
+      "domain": "ntvbd.com",
+      "language": "Bengali",
+      "sourceCountry": "Bangladesh",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "8a242295021cb3900460",
+      "title": "BIST 100 endeksi yüzde 1 , 04 değer kazanarak 10 . 888 , 30 puandan kapandı",
+      "url": "https://www.haberler.com/ekonomi/bist-100-endeksi-yuzde-1-04-deger-kazanarak-10-888-20525239-haberi/",
+      "domain": "haberler.com",
+      "language": "Turkish",
+      "sourceCountry": "Turkey",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "d574443597bab74c4118",
+      "title": "OM eist 5 , 5 jaar cel tegen verdachten van Rotterdamse goudroof",
+      "url": "https://www.hartvannederland.nl/112/rechtszaak/artikelen/rotterdam-coolsingel-om-eist-ruim-5-jaar-cel-tegen-verdachten-goudroof",
+      "domain": "hartvannederland.nl",
+      "language": "Dutch",
+      "sourceCountry": "Netherlands",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "173e72f590dc7a31fb71",
+      "title": "টুঙ্গিপাড়ায় নতুন ঘর পেল আশ্রয়হীন পরিবার",
+      "url": "https://www.ntvbd.com/bangladesh/news-1852429",
+      "domain": "ntvbd.com",
+      "language": "Bengali",
+      "sourceCountry": "Bangladesh",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "a26ef21baadcbbcaa1c3",
+      "title": "মেয়েকে বড় প্রস্তাব ট্রাম্পের , জবাবে যা বললেন ইভাঙ্কা",
+      "url": "https://www.ntvbd.com/world/news-1852365",
+      "domain": "ntvbd.com",
+      "language": "Bengali",
+      "sourceCountry": "Bangladesh",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "e387a4979e67ce70e784",
+      "title": "La Congregación Carmelitas Vedruna recibe la Medalla de Oro de la Ciudad de León",
+      "url": "https://www.abc.es/espana/castilla-leon/congregacion-carmelitas-vedruna-recibe-medalla-oro-ciudad-20261214181905-nt.html",
+      "domain": "abc.es",
       "language": "Spanish",
       "sourceCountry": "Spain",
       "seenAt": "2026-12-14T17:45:00Z",
       "firstSeenAt": "2026-12-14T17:45:00Z",
       "topicIds": [
-        "ags-softs"
+        "strategic-materials"
       ],
       "topics": [
-        "Agriculture & softs"
+        "Strategic materials"
       ],
       "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -1118,24 +748,27 @@
       "duplicateCount": 1
     },
     {
-      "id": "bfb24a8dcbb16ac082e6",
-      "title": "D K Shivkumar Request Devendra Fadnavis To Release 8 TMC Water For Karnataka : Devendra Fadnavis : कर्नाटकसाठी 8 टीएमसी पाणी सोडण्याची विनंती ; मुख्यमंत्री म्हणाले , एकदम पाणी सोडण्यास होकर देणे शक्य नाही",
-      "url": "https://maharashtratimes.com/maharashtra/nagpur/d-k-shivakumar-request-devendra-fadnavis-to-release-8-tmc-water-for-karnataka/articleshow/136733790.cms",
-      "domain": "maharashtratimes.com",
-      "language": "Marathi",
-      "sourceCountry": "India",
+      "id": "8d4cecd55b64af9f1118",
+      "title": "Bước tiến quan trọng của dự án tháp Trump Tower , vốn dự kiến 23 . 866 tỷ đồng",
+      "url": "https://dantri.com.vn/bat-dong-san/buoc-tien-quan-trong-cua-du-an-thap-trump-tower-von-du-kien-23866-ty-dong-20261214223821643.htm",
+      "domain": "dantri.com.vn",
+      "language": "Vietnamese",
+      "sourceCountry": "Vietnam",
       "seenAt": "2026-12-14T17:45:00Z",
       "firstSeenAt": "2026-12-14T17:45:00Z",
       "topicIds": [
-        "ags-softs"
+        "strategic-materials"
       ],
       "topics": [
-        "Agriculture & softs"
+        "Strategic materials"
       ],
       "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -1144,24 +777,172 @@
       "duplicateCount": 1
     },
     {
-      "id": "ba31de6ff4c2a034c11e",
-      "title": "Apfel - Windbeutel backen : So gelingt das schnelle Apfelgebäck",
-      "url": "http://www.merkur.de/leben/genuss/apfel-windbeutel-backen-so-gelingt-das-schnelle-apfelgebaeck-94638796.html",
-      "domain": "merkur.de",
+      "id": "d815b11f3325032d50c7",
+      "title": "Litijum na silaznoj putanji : Metal od kojeg zavisi budućnost baterija suočava se sa velikim padom cena",
+      "url": "https://www.glas-javnosti.rs/vesti/drustvo/litijum-na-silaznoj-putanji-metal-od-kojeg-zavisi-buducnost-baterija-suocava-se-sa-velikim-padom-cena",
+      "domain": "glas-javnosti.rs",
+      "language": "Serbian",
+      "sourceCountry": "Serbia",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "4f8ca7bcbd211cd49047",
+      "title": "Egypt Plans US$50 Million Battery Factory",
+      "url": "https://www.riotimesonline.com/egypt-sokhna-battery-factory-50-million/",
+      "domain": "riotimesonline.com",
+      "language": "English",
+      "sourceCountry": "Brazil",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "a7ac6d0bcc90d5906a47",
+      "title": "কনের ওজন দাঁড়িপাল্লায় মেপে সমান টাকা দেনমোহর দিলেন বর",
+      "url": "https://www.ntvbd.com/bangladesh/news-1852373",
+      "domain": "ntvbd.com",
+      "language": "Bengali",
+      "sourceCountry": "Bangladesh",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "f80aac52e8c4ced3dc0c",
+      "title": "El año dorado de una Bea González que ya acaricia el número uno",
+      "url": "https://www.diariosur.es/deportes/mas-deportes/ano-dorado-bea-gonzalez-acaricia-numero-uno-padel-20261214180102-nt.html",
+      "domain": "diariosur.es",
+      "language": "Spanish",
+      "sourceCountry": "Spain",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "27f0aa04a4cffc6b2d03",
+      "title": "Lost Money on Kinross Gold Corporation ( KGC )? Contact Levi & Korsinsky ...",
+      "url": "https://www.pr-inside.com/lost-money-on-kinross-gold-corporation-kgc-contact-levi-korsinsky-r5253644.htm",
+      "domain": "pr-inside.com",
+      "language": "English",
+      "sourceCountry": "United States",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "8b29d4c468765979563d",
+      "title": "Landesamt für Einwanderung - Berlin . de",
+      "url": "https://www.berlin.de/einwanderung/",
+      "domain": "berlin.de",
       "language": "German",
       "sourceCountry": "Germany",
       "seenAt": "2026-12-14T17:45:00Z",
       "firstSeenAt": "2026-12-14T17:45:00Z",
       "topicIds": [
-        "ags-softs"
+        "strategic-materials"
       ],
       "topics": [
-        "Agriculture & softs"
+        "Strategic materials"
       ],
       "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -1170,24 +951,471 @@
       "duplicateCount": 1
     },
     {
-      "id": "8cfd1085ef3b8964085b",
-      "title": "Elezioni Figc , Galliani presidente : Io pacificatore , Mancini resta . E Ranieri si dimette",
-      "url": "https://www.lapresse.it/calcio/2026/12/14/elezioni-figc-galliani-presidente-io-pacificatore-mancini-resta-e-ranieri-si-dimette/",
+      "id": "5292080d19bac97825e8",
+      "title": "Cyber attack warnings : How much money should you keep in a second bank account ?",
+      "url": "https://www.oneroof.co.nz/news/cyber-attack-warnings-how-much-money-should-you-keep-in-a-second-bank-account-50709",
+      "domain": "oneroof.co.nz",
+      "language": "English",
+      "sourceCountry": "Unknown",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "f7e2c9f413f2a150bfa4",
+      "title": "Luke Bryan Hilariously Dresses As Elvis Presley On Stage In Las Vegas",
+      "url": "https://kixcountry929.iheart.com/content/2026-12-14-luke-bryan-hilariously-dresses-as-elvis-presley-on-stage-in-las-vegas/",
+      "domain": "kixcountry929.iheart.com",
+      "language": "English",
+      "sourceCountry": "United States",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "0f932b8ef1603afa8f5b",
+      "title": "Luke Bryan Hilariously Dresses As Elvis Presley On Stage In Las Vegas",
+      "url": "https://tcrcountry.iheart.com/content/2026-12-14-luke-bryan-hilariously-dresses-as-elvis-presley-on-stage-in-las-vegas/",
+      "domain": "tcrcountry.iheart.com",
+      "language": "English",
+      "sourceCountry": "United States",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "9c0478dee86d84e483df",
+      "title": "甘肃5 . 8级地震罹难增至62人 首批中央救灾物资抵灾区",
+      "url": "https://www.chinapress.com.my/20261214/%E7%94%98%E8%82%835-8%E7%BA%A7%E5%9C%B0%E9%9C%87%EF%BD%9C%E7%BD%B9%E9%9A%BE%E8%80%85%E5%A2%9E%E8%87%B362%E4%BA%BA-%E4%B8%AD%E5%9B%BD%E5%AE%98%E6%96%B9%E9%A6%96%E6%89%B9%E7%89%A9%E8%B5%84%E6%8A%B5/",
+      "domain": "chinapress.com.my",
+      "language": "Chinese",
+      "sourceCountry": "Malaysia",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "69d06d4ac320521f5785",
+      "title": "Gần 80 cơ quan của chính phủ Mỹ bị tấn công mạng bằng AI",
+      "url": "https://baomoi.com/gan-80-co-quan-cua-chinh-phu-my-bi-tan-cong-mang-bang-ai-c56756367.epi",
+      "domain": "baomoi.com",
+      "language": "Vietnamese",
+      "sourceCountry": "Vietnam",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "d2b4ffb5d6706a4c7e37",
+      "title": "Célébration du 11 décembre 2026 : « Nous avons vu une armée qui affirme ses ambitions », Jonas Hien",
+      "url": "https://lefaso.net/Celebration-du-11-decembre-2026-Nous-avons-vu-une-armee-qui-affirme-ses",
+      "domain": "lefaso.net",
+      "language": "French",
+      "sourceCountry": "Burkina Faso",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "4d564fe4864b49b52990",
+      "title": "Fudbalski savez Srbije odložio dodelu nagrada i preusmeri sva sredstva nastradalima",
+      "url": "https://naslovi.net/2026-12-14/rts/fudbalski-savez-srbije-odlozio-dodelu-nagrada-i-preusmeri-sva-sredstva-nastradalima/42739692",
+      "domain": "naslovi.net",
+      "language": "Serbian",
+      "sourceCountry": "Serbia",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "f596877b8351360520df",
+      "title": "5 Burberry Classics That Belong on Your Holiday Wish List",
+      "url": "https://www.elle.com/fashion/shopping/a74615509/burberry-classics-gifts-bloomingdales/",
+      "domain": "elle.com",
+      "language": "English",
+      "sourceCountry": "United States",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "ce08f676904961733016",
+      "title": "G20 다시 위대하게 … 한미 정상회담 가능성 속 트럼프 추켜세운 李",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01144726645678848&mediaCodeNo=257",
+      "domain": "edaily.co.kr",
+      "language": "Korean",
+      "sourceCountry": "South Korea",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "semiconductors-ai",
+        "strategic-materials"
+      ],
+      "topics": [
+        "Semiconductors & AI infrastructure",
+        "Strategic materials"
+      ],
+      "assets": [
+        "ai-infrastructure",
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "semiconductors",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 2
+    },
+    {
+      "id": "647223fce67cf8c50051",
+      "title": "৫ হাজার টাকা বিদ্যুৎ বিলের মামলায় কারাগারে , হাজতির মৃত্যু",
+      "url": "https://bangla.bdnews24.com/samagrabangladesh/tv6oiqylig",
+      "domain": "bangla.bdnews24.com",
+      "language": "Bengali",
+      "sourceCountry": "Bangladesh",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "c9e6930edf1b60d7ae21",
+      "title": "The 2027 Hall of Fame ballot makes for some good debates",
+      "url": "https://www.blessyouboys.com/detroit-tigers-opinions-analysis/101993/detroit-tigers-opinions-hall-of-fame-2027-voting-alex-rodriguez-buster-posey-chase-utley-felix-hernandez",
+      "domain": "blessyouboys.com",
+      "language": "English",
+      "sourceCountry": "United States",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "426aa2d5ff3e67de6bf5",
+      "title": "El nuevo Súper River de Ponzio : refuerzos quirúrgicos en verano con otra fuerte inversión para pelear por la Copa Libertadores 2027",
+      "url": "https://www.clarin.com/deportes/nuevo-super-river-ponzio-refuerzos-quirurgicos-verano-fuerte-inversion-pelear-copa-libertadores-2027_0_8RmzxKRZWB.html",
+      "domain": "clarin.com",
+      "language": "Spanish",
+      "sourceCountry": "Argentina",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "91ec4a210f88c4203ee6",
+      "title": "Carmen Electra a Baywatch szőke bombázója volt : 54 évesen bomba dekoltázzsal ragyogott a premieren",
+      "url": "https://femina.hu/vilagsztar/carmen-electra-baywatch-premier-igy-nez-ki-most/",
+      "domain": "femina.hu",
+      "language": "Hungarian",
+      "sourceCountry": "Hungary",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "b698060c147068f78739",
+      "title": "Meta秘密扫描2000万本书训练AI ， 事成即销毁惹官司",
+      "url": "https://www.chinapress.com.my/20261215/%E8%AE%AD%E7%BB%83ai%E7%A7%98%E5%AF%86%E6%89%AB%E6%8F%8F2%E5%8D%83%E4%B8%87%E6%9C%AC%E4%B9%A6-meta%E4%BA%8B%E6%88%90%E5%86%8D%E9%94%80%E6%AF%81%E5%90%83%E5%AE%98%E5%8F%B8/",
+      "domain": "chinapress.com.my",
+      "language": "Chinese",
+      "sourceCountry": "Malaysia",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "e11096bd25d373cc7b95",
+      "title": "OpenAI又盯上得州一块地 ！ 拟建至少两座数据中心",
+      "url": "https://www.163.com/dy/article/LE55BPT405198CJN.html",
+      "domain": "163.com",
+      "language": "Chinese",
+      "sourceCountry": "China",
+      "seenAt": "2026-12-14T17:45:00Z",
+      "firstSeenAt": "2026-12-14T17:45:00Z",
+      "topicIds": [
+        "semiconductors-ai",
+        "strategic-materials"
+      ],
+      "topics": [
+        "Semiconductors & AI infrastructure",
+        "Strategic materials"
+      ],
+      "assets": [
+        "ai-infrastructure",
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "semiconductors",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 2
+    },
+    {
+      "id": "fc973a761283b5b3099d",
+      "title": "Chi è Federico Croci , il Pallone dOro del Mondiale Under 17",
+      "url": "https://www.lapresse.it/calcio/2026/12/14/chi-e-federico-croci-il-pallone-doro-del-mondiale-under-17/",
       "domain": "lapresse.it",
       "language": "Italian",
       "sourceCountry": "Italy",
       "seenAt": "2026-12-14T17:45:00Z",
       "firstSeenAt": "2026-12-14T17:45:00Z",
       "topicIds": [
-        "ags-softs"
+        "strategic-materials"
       ],
       "topics": [
-        "Agriculture & softs"
+        "Strategic materials"
       ],
       "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium",
+        "us-dollar"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -1196,102 +1424,27 @@
       "duplicateCount": 1
     },
     {
-      "id": "169c99a880c87cfe5248",
-      "title": "Why Christmas veg needs new genes",
-      "url": "http://www.theuknews.com/news/279502775/why-christmas-veg-needs-new-genes",
-      "domain": "theuknews.com",
-      "language": "English",
-      "sourceCountry": "United Kingdom",
+      "id": "9dcb791dd80e8c31ded4",
+      "title": "নাফিসা কামালের বিরুদ্ধে মামলা",
+      "url": "https://www.ntvbd.com/bangladesh/news-1852437",
+      "domain": "ntvbd.com",
+      "language": "Bengali",
+      "sourceCountry": "Bangladesh",
       "seenAt": "2026-12-14T17:45:00Z",
       "firstSeenAt": "2026-12-14T17:45:00Z",
       "topicIds": [
-        "ags-softs"
+        "strategic-materials"
       ],
       "topics": [
-        "Agriculture & softs"
+        "Strategic materials"
       ],
       "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "e73e652ea5fcfc3c20dc",
-      "title": "Chị em mê thời trang đã biết 4 xu hướng hot nhất năm nay chưa ?",
-      "url": "https://afamily.vn/chi-em-me-thoi-trang-da-biet-4-xu-huong-hot-nhat-nam-nay-chua-tu-tho-than-kieu-thi-si-den-chat-the-thao-sang-chanh-phoi-kieu-nao-cung-hop-236261211160006806.chn",
-      "domain": "afamily.vn",
-      "language": "Vietnamese",
-      "sourceCountry": "Vietnam",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "054da92b7b6166f99174",
-      "title": "Lola , 12 ans : Javais envie de me la taper , les confidences effroyables de lhomme qui a passé 4h avec Dahbia Benkired , condamnée pour lhomicide de la jeune fille",
-      "url": "https://www.melty.fr/societe/lola-12-ans-javais-envie-de-me-la-taper-les-confidences-effroyables-de-lhomme-qui-a-passe-4h-avec-dahbia-benkired-condamnee-pour-lhomicide-de-la-jeune-fille-2369222.html",
-      "domain": "melty.fr",
-      "language": "French",
-      "sourceCountry": "France",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "d9c1a617e76259478916",
-      "title": "Η ΕΕ « κλειδώνει » για τρία χρόνια τις κυρώσεις κατά της Ρωσίας – « Πόρτα » στις ρωσικές αθλητικές ομάδες , χωρίς συμφωνία για τις τουριστικές βίζες",
-      "url": "https://www.huffingtonpost.gr/diethnes/i-ee-kleidonei-gia-tria-chronia-tis-kyroseis-kata-tis-rosias-porta-stis-rosikes-athlitikes-omades-choris-symfonia-gia-tis-touristikes-vizes/",
-      "domain": "huffingtonpost.gr",
-      "language": "Greek",
-      "sourceCountry": "Greece",
-      "seenAt": "2026-12-14T17:45:00Z",
-      "firstSeenAt": "2026-12-14T17:45:00Z",
-      "topicIds": [
-        "ags-softs"
-      ],
-      "topics": [
-        "Agriculture & softs"
-      ],
-      "assets": [
-        "cocoa",
-        "coffee",
-        "wheat"
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -1306,10 +1459,10 @@
       "source": "GDELT DOC 2.0 public API",
       "status": "partial",
       "observationDate": "2026-12-14T17:45:00Z",
-      "lastSuccessfulAt": "2026-12-15T01:24:37Z",
+      "lastSuccessfulAt": "2026-12-15T02:27:23Z",
       "expectedCadence": "Hourly",
-      "detail": "48 discovery leads selected from 200 returned records across 4/6 successful queries.",
-      "error": "strategic-materials: HTTPError: HTTP Error 429: Too Many Requests; gas-markets: HTTPError: HTTP Error 429: Too Many Requests",
+      "detail": "48 discovery leads selected from 100 returned records across 2/6 successful queries.",
+      "error": "ags-softs: HTTPError: HTTP Error 429: Too Many Requests; gas-markets: HTTPError: HTTP Error 429: Too Many Requests; macro-policy: HTTPError: HTTP Error 429: Too Many Requests; energy-security: HTTPError: HTTP Error 429: Too Many Requests",
       "url": "https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/"
     }
   ],
