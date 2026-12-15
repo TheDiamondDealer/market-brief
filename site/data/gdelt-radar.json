@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-15T19:18:34Z",
+  "generatedAtUtc": "2026-12-15T23:21:00Z",
   "provider": {
     "id": "gdelt-doc-2",
     "name": "GDELT DOC 2.0 API",
@@ -11,11 +11,11 @@
     "status": "partial",
     "expectedCadence": "Hourly",
     "queryCount": 6,
-    "successfulQueryCount": 3,
-    "rawArticleCount": 136,
+    "successfulQueryCount": 4,
+    "rawArticleCount": 186,
     "selectedArticleCount": 48,
-    "lastSuccessfulAt": "2026-12-15T19:18:34Z",
-    "error": "strategic-materials: HTTPError: HTTP Error 429: Too Many Requests; ags-softs: HTTPError: HTTP Error 429: Too Many Requests; energy-security: HTTPError: HTTP Error 429: Too Many Requests"
+    "lastSuccessfulAt": "2026-12-15T23:21:00Z",
+    "error": "ags-softs: HTTPError: HTTP Error 429: Too Many Requests; semiconductors-ai: HTTPError: HTTP Error 429: Too Many Requests"
   },
   "disclaimer": "Unverified discovery radar. A GDELT match is evidence that media coverage exists, not proof that the underlying claim is true or financially material.",
   "topics": [
@@ -52,6 +52,35 @@
   ],
   "articles": [
     {
+      "id": "2f25e736fed4e756e6ed",
+      "title": "India Export Ban on Battery Waste Highlights Refining Challenges in Recycling Industry",
+      "url": "https://www.downtoearth.org.in/renewable-energy/export-restrictions-highlight-indias-struggle-to-refine-battery-grade-materials",
+      "domain": "downtoearth.org.in",
+      "language": "English",
+      "sourceCountry": "India",
+      "seenAt": "2026-12-15T11:45:00Z",
+      "firstSeenAt": "2026-12-15T11:45:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 30,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
       "id": "4c615e428a303d995849",
       "title": "Gold muted as rate hike bets weigh ; US inflation report in focus",
       "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-muted-rate-hike-bets-weigh-us-inflation-report-focus",
@@ -61,22 +90,29 @@
       "seenAt": "2026-12-15T04:30:00Z",
       "firstSeenAt": "2026-12-15T04:30:00Z",
       "topicIds": [
-        "macro-policy"
+        "macro-policy",
+        "strategic-materials"
       ],
       "topics": [
-        "Macro, trade & policy"
+        "Macro, trade & policy",
+        "Strategic materials"
       ],
       "assets": [
+        "copper",
         "global-equities",
         "gold",
+        "lithium",
+        "rare-earths",
         "rates",
+        "silver",
+        "uranium",
         "us-dollar"
       ],
       "materialityScore": 25,
       "sourceTier": "discovery",
       "verificationStatus": "unverified",
       "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
+      "duplicateCount": 2
     },
     {
       "id": "822173f7ffba7e56eb20",
@@ -192,18 +228,55 @@
       "seenAt": "2026-12-15T03:30:00Z",
       "firstSeenAt": "2026-12-15T03:30:00Z",
       "topicIds": [
+        "energy-security",
         "macro-policy"
       ],
       "topics": [
+        "Energy & security",
         "Macro, trade & policy"
       ],
       "assets": [
+        "brent",
+        "defence",
+        "gas-uk",
+        "gas-us",
         "global-equities",
         "gold",
         "rates",
-        "us-dollar"
+        "uranium",
+        "us-dollar",
+        "wti"
       ],
       "materialityScore": 24,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 2
+    },
+    {
+      "id": "29bfdc5836e29511a409",
+      "title": "Bengisu Avcı ve Egor Tropeano Hollandada 10 madalya aldı - Haber Ekspres - İzmir Haberleri - Son Dakika Haberleri",
+      "url": "https://www.haberekspres.com.tr/bengisu-avci-ve-egor-tropeano-hollandada-10-madalya-aldi",
+      "domain": "haberekspres.com.tr",
+      "language": "Turkish",
+      "sourceCountry": "Turkey",
+      "seenAt": "2026-12-15T15:30:00Z",
+      "firstSeenAt": "2026-12-15T15:30:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
       "sourceTier": "discovery",
       "verificationStatus": "unverified",
       "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
@@ -219,20 +292,26 @@
       "seenAt": "2026-12-15T15:30:00Z",
       "firstSeenAt": "2026-12-15T15:30:00Z",
       "topicIds": [
+        "energy-security",
         "gas-markets"
       ],
       "topics": [
+        "Energy & security",
         "Gas markets"
       ],
       "assets": [
+        "brent",
+        "defence",
         "gas-uk",
-        "gas-us"
+        "gas-us",
+        "uranium",
+        "wti"
       ],
-      "materialityScore": 20,
+      "materialityScore": 14,
       "sourceTier": "discovery",
       "verificationStatus": "unverified",
       "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
+      "duplicateCount": 2
     },
     {
       "id": "5b0bfc2980d953b9ce27",
@@ -244,20 +323,26 @@
       "seenAt": "2026-12-15T15:30:00Z",
       "firstSeenAt": "2026-12-15T15:30:00Z",
       "topicIds": [
+        "energy-security",
         "gas-markets"
       ],
       "topics": [
+        "Energy & security",
         "Gas markets"
       ],
       "assets": [
+        "brent",
+        "defence",
         "gas-uk",
-        "gas-us"
+        "gas-us",
+        "uranium",
+        "wti"
       ],
-      "materialityScore": 20,
+      "materialityScore": 14,
       "sourceTier": "discovery",
       "verificationStatus": "unverified",
       "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
+      "duplicateCount": 2
     },
     {
       "id": "73bddca9881b051612e6",
@@ -278,7 +363,7 @@
         "gas-uk",
         "gas-us"
       ],
-      "materialityScore": 20,
+      "materialityScore": 14,
       "sourceTier": "discovery",
       "verificationStatus": "unverified",
       "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
@@ -303,157 +388,7 @@
         "gas-uk",
         "gas-us"
       ],
-      "materialityScore": 20,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "81bac0556823f4a96a52",
-      "title": "Dolomiti , Messner : Dividere in slot con biglietti online e AI risolverebbe lovertourism",
-      "url": "https://www.ilfattoquotidiano.it/2026/12/15/dividiamo-le-dolomiti-in-zone-a-pagamento-da-prenotare-online-con-ticket-acquistati-in-anticipo-e-gestiti-dallai-il-problema-dellovertourism-si-risolverebbe-in-un-mese-il-piano-di-reinold-me/8603375/",
-      "domain": "ilfattoquotidiano.it",
-      "language": "Italian",
-      "sourceCountry": "Italy",
-      "seenAt": "2026-12-15T15:30:00Z",
-      "firstSeenAt": "2026-12-15T15:30:00Z",
-      "topicIds": [
-        "semiconductors-ai"
-      ],
-      "topics": [
-        "Semiconductors & AI infrastructure"
-      ],
-      "assets": [
-        "ai-infrastructure",
-        "semiconductors"
-      ],
-      "materialityScore": 20,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "3e6ab0112d4e5436e441",
-      "title": "Avustralya ve Yeni Zelandada market rafları boşaldı ! Halka peş peşe uyarılar geldi",
-      "url": "https://www.haberler.com/haberler/avustralya-ve-yeni-zelandada-market-raflari-20528654-haberi/",
-      "domain": "haberler.com",
-      "language": "Turkish",
-      "sourceCountry": "Turkey",
-      "seenAt": "2026-12-15T15:30:00Z",
-      "firstSeenAt": "2026-12-15T15:30:00Z",
-      "topicIds": [
-        "semiconductors-ai"
-      ],
-      "topics": [
-        "Semiconductors & AI infrastructure"
-      ],
-      "assets": [
-        "ai-infrastructure",
-        "semiconductors"
-      ],
-      "materialityScore": 20,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "7f2620504fdd6ff849ec",
-      "title": "Англоязычная « Википедия » оставляет без внимания миллионы научных публикаций | Москва",
-      "url": "https://fedpress.ru/article/3463993",
-      "domain": "fedpress.ru",
-      "language": "Russian",
-      "sourceCountry": "Russia",
-      "seenAt": "2026-12-15T15:30:00Z",
-      "firstSeenAt": "2026-12-15T15:30:00Z",
-      "topicIds": [
-        "semiconductors-ai"
-      ],
-      "topics": [
-        "Semiconductors & AI infrastructure"
-      ],
-      "assets": [
-        "ai-infrastructure",
-        "semiconductors"
-      ],
-      "materialityScore": 20,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "1079bf2761b3294c4678",
-      "title": "До небезпечного інциденту зі ШІ можуть залишатися лічені тижні : прем єр Великої Британії попередив про загрозу",
-      "url": "https://glavnoe.in.ua/news/do-nebezpechnoho-inczydentu-zi-shi-mozhut-zalyshatysya-licheni-tyzhni-premyer-velykoyi-brytaniyi-poperedyv-pro-zahrozu",
-      "domain": "glavnoe.in.ua",
-      "language": "Ukrainian",
-      "sourceCountry": "Unknown",
-      "seenAt": "2026-12-15T15:30:00Z",
-      "firstSeenAt": "2026-12-15T15:30:00Z",
-      "topicIds": [
-        "semiconductors-ai"
-      ],
-      "topics": [
-        "Semiconductors & AI infrastructure"
-      ],
-      "assets": [
-        "ai-infrastructure",
-        "semiconductors"
-      ],
-      "materialityScore": 20,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "16fb1c65302c021a4eda",
-      "title": "GM社長に元テスラ幹部アンダーソン氏 バーラCEOは留任",
-      "url": "https://www.nikkei.com/article/DGXZQOGN2304Y0T21C26A1000000/",
-      "domain": "nikkei.com",
-      "language": "Japanese",
-      "sourceCountry": "Japan",
-      "seenAt": "2026-12-15T15:30:00Z",
-      "firstSeenAt": "2026-12-15T15:30:00Z",
-      "topicIds": [
-        "semiconductors-ai"
-      ],
-      "topics": [
-        "Semiconductors & AI infrastructure"
-      ],
-      "assets": [
-        "ai-infrastructure",
-        "semiconductors"
-      ],
-      "materialityScore": 20,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "1105859eab478961bedb",
-      "title": "A Napoli America Cup Live Experience , una tre giorni per vivere la vela - Notizie",
-      "url": "https://www.ansa.it/campania/notizie/2026/12/15/a-napoli-americas-cup-live-experience-una-tre-giorni-per-vivere_8e89f5e1-e57b-4c4f-b6e8-0dc77e00ee43.html",
-      "domain": "ansa.it",
-      "language": "Italian",
-      "sourceCountry": "Italy",
-      "seenAt": "2026-12-15T15:30:00Z",
-      "firstSeenAt": "2026-12-15T15:30:00Z",
-      "topicIds": [
-        "semiconductors-ai"
-      ],
-      "topics": [
-        "Semiconductors & AI infrastructure"
-      ],
-      "assets": [
-        "ai-infrastructure",
-        "semiconductors"
-      ],
-      "materialityScore": 20,
+      "materialityScore": 14,
       "sourceTier": "discovery",
       "verificationStatus": "unverified",
       "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
@@ -479,7 +414,7 @@
         "rates",
         "us-dollar"
       ],
-      "materialityScore": 20,
+      "materialityScore": 14,
       "sourceTier": "discovery",
       "verificationStatus": "unverified",
       "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
@@ -505,7 +440,7 @@
         "rates",
         "us-dollar"
       ],
-      "materialityScore": 20,
+      "materialityScore": 14,
       "sourceTier": "discovery",
       "verificationStatus": "unverified",
       "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
@@ -531,11 +466,74 @@
         "rates",
         "us-dollar"
       ],
-      "materialityScore": 20,
+      "materialityScore": 14,
       "sourceTier": "discovery",
       "verificationStatus": "unverified",
       "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
       "duplicateCount": 1
+    },
+    {
+      "id": "5c32f66a580dea5a0b4b",
+      "title": "Lukashenko explains his choice of ex - military official as Belaru Ambassador to North Korea",
+      "url": "https://www.sb.by/en/lukashenko-explains-his-choice-of-ex-military-official-as-belarus-ambassador-to-north-korea.html",
+      "domain": "sb.by",
+      "language": "English",
+      "sourceCountry": "Belarus",
+      "seenAt": "2026-12-15T15:30:00Z",
+      "firstSeenAt": "2026-12-15T15:30:00Z",
+      "topicIds": [
+        "energy-security"
+      ],
+      "topics": [
+        "Energy & security"
+      ],
+      "assets": [
+        "brent",
+        "defence",
+        "gas-uk",
+        "gas-us",
+        "uranium",
+        "wti"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "8f18f188abe4cfc12bfa",
+      "title": "Ceny miedzi są najniższe od roku . Fed trzęsie rynkiem",
+      "url": "https://www.wnp.pl/przemysl/ceny-miedzi-najnizsze-od-roku-rynek-obawia-sie-dalszych-podwyzek-stop-w-usa,1129955.html",
+      "domain": "wnp.pl",
+      "language": "Polish",
+      "sourceCountry": "Poland",
+      "seenAt": "2026-12-15T11:45:00Z",
+      "firstSeenAt": "2026-12-15T11:45:00Z",
+      "topicIds": [
+        "macro-policy",
+        "strategic-materials"
+      ],
+      "topics": [
+        "Macro, trade & policy",
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "global-equities",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "rates",
+        "silver",
+        "uranium",
+        "us-dollar"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 2
     },
     {
       "id": "5f40a44ba537efdb6c97",
@@ -547,20 +545,26 @@
       "seenAt": "2026-12-15T11:45:00Z",
       "firstSeenAt": "2026-12-15T11:45:00Z",
       "topicIds": [
+        "energy-security",
         "gas-markets"
       ],
       "topics": [
+        "Energy & security",
         "Gas markets"
       ],
       "assets": [
+        "brent",
+        "defence",
         "gas-uk",
-        "gas-us"
+        "gas-us",
+        "uranium",
+        "wti"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
       "verificationStatus": "unverified",
       "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
+      "duplicateCount": 2
     },
     {
       "id": "2eba44cca8c49bb7f7ce",
@@ -597,95 +601,26 @@
       "seenAt": "2026-12-15T11:45:00Z",
       "firstSeenAt": "2026-12-15T11:45:00Z",
       "topicIds": [
+        "energy-security",
         "gas-markets"
       ],
       "topics": [
+        "Energy & security",
         "Gas markets"
       ],
       "assets": [
+        "brent",
+        "defence",
         "gas-uk",
-        "gas-us"
+        "gas-us",
+        "uranium",
+        "wti"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
       "verificationStatus": "unverified",
       "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "cad99e8abf355f706e8c",
-      "title": "[ TODAY엔비디아 ] 아마존에 1년 외상 파격 조건 … AI 칩 수요 방어 총력전",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=04677286645678848&mediaCodeNo=257",
-      "domain": "edaily.co.kr",
-      "language": "Korean",
-      "sourceCountry": "South Korea",
-      "seenAt": "2026-12-15T11:45:00Z",
-      "firstSeenAt": "2026-12-15T11:45:00Z",
-      "topicIds": [
-        "semiconductors-ai"
-      ],
-      "topics": [
-        "Semiconductors & AI infrastructure"
-      ],
-      "assets": [
-        "ai-infrastructure",
-        "semiconductors"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "24d8e1cafb69850e8095",
-      "title": "Como um agente de IA preservou as regras de negócio do projeto Sigma",
-      "url": "https://imasters.com.br/ouca/lSBEy1Ts9eX",
-      "domain": "imasters.com.br",
-      "language": "Portuguese",
-      "sourceCountry": "Brazil",
-      "seenAt": "2026-12-15T11:45:00Z",
-      "firstSeenAt": "2026-12-15T11:45:00Z",
-      "topicIds": [
-        "semiconductors-ai"
-      ],
-      "topics": [
-        "Semiconductors & AI infrastructure"
-      ],
-      "assets": [
-        "ai-infrastructure",
-        "semiconductors"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "a08eecd0992db7681b21",
-      "title": "동의대 특허로 서목태 루테인 개발 … 올해 식품기술 183건 , 기업으로 이전",
-      "url": "https://www.busan.com/view/busan/view.php?code=2026121518560602958",
-      "domain": "busan.com",
-      "language": "Korean",
-      "sourceCountry": "South Korea",
-      "seenAt": "2026-12-15T11:45:00Z",
-      "firstSeenAt": "2026-12-15T11:45:00Z",
-      "topicIds": [
-        "semiconductors-ai"
-      ],
-      "topics": [
-        "Semiconductors & AI infrastructure"
-      ],
-      "assets": [
-        "ai-infrastructure",
-        "semiconductors"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
+      "duplicateCount": 2
     },
     {
       "id": "81a7cd9a60ae33203b99",
@@ -694,32 +629,6 @@
       "domain": "azatutyun.am",
       "language": "Armenian",
       "sourceCountry": "Armenia",
-      "seenAt": "2026-12-15T11:45:00Z",
-      "firstSeenAt": "2026-12-15T11:45:00Z",
-      "topicIds": [
-        "macro-policy"
-      ],
-      "topics": [
-        "Macro, trade & policy"
-      ],
-      "assets": [
-        "global-equities",
-        "rates",
-        "us-dollar"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "8f18f188abe4cfc12bfa",
-      "title": "Ceny miedzi są najniższe od roku . Fed trzęsie rynkiem",
-      "url": "https://www.wnp.pl/przemysl/ceny-miedzi-najnizsze-od-roku-rynek-obawia-sie-dalszych-podwyzek-stop-w-usa,1129955.html",
-      "domain": "wnp.pl",
-      "language": "Polish",
-      "sourceCountry": "Poland",
       "seenAt": "2026-12-15T11:45:00Z",
       "firstSeenAt": "2026-12-15T11:45:00Z",
       "topicIds": [
@@ -818,253 +727,27 @@
       "duplicateCount": 1
     },
     {
-      "id": "9c18a43bef8add97db84",
-      "title": "韩国呼吁利用北方海路在该国建立液化气产业集群",
-      "url": "https://sputniknews.cn/20261215/1074663034.html",
-      "domain": "sputniknews.cn",
-      "language": "Chinese",
-      "sourceCountry": "China",
-      "seenAt": "2026-12-15T04:30:00Z",
-      "firstSeenAt": "2026-12-15T04:30:00Z",
-      "topicIds": [
-        "gas-markets"
-      ],
-      "topics": [
-        "Gas markets"
-      ],
-      "assets": [
-        "gas-uk",
-        "gas-us"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "e5a3556e2ac11cc678fb",
-      "title": "카타르 , 인도 페트로넷 LNG 공급 3분의 1 감축 … 생산시설 피해",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=03007766645678848&mediaCodeNo=257",
-      "domain": "edaily.co.kr",
+      "id": "67769ede750d75817a12",
+      "title": "미사일 기지 표적 북핵 위험이 더 커",
+      "url": "https://www.busan.com/view/busan/view.php?code=2026121517522158060",
+      "domain": "busan.com",
       "language": "Korean",
       "sourceCountry": "South Korea",
-      "seenAt": "2026-12-15T04:30:00Z",
-      "firstSeenAt": "2026-12-15T04:30:00Z",
+      "seenAt": "2026-12-15T11:45:00Z",
+      "firstSeenAt": "2026-12-15T11:45:00Z",
       "topicIds": [
-        "gas-markets"
+        "energy-security"
       ],
       "topics": [
-        "Gas markets"
+        "Energy & security"
       ],
       "assets": [
-        "gas-uk",
-        "gas-us"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "39f05a6dcdf2c862c86d",
-      "title": "河南各地全力筑牢民生保障线 确保供水供电供气安全稳定 _ 新闻频道 _ 中华网",
-      "url": "https://news.china.com/socialgd/10000169/20261215/50044401.html",
-      "domain": "news.china.com",
-      "language": "Chinese",
-      "sourceCountry": "China",
-      "seenAt": "2026-12-15T04:30:00Z",
-      "firstSeenAt": "2026-12-15T04:30:00Z",
-      "topicIds": [
-        "gas-markets"
-      ],
-      "topics": [
-        "Gas markets"
-      ],
-      "assets": [
-        "gas-uk",
-        "gas-us"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "2bdfcfb87522f6f83a4d",
-      "title": "Trumptan G20 nin kurucu ülkesine veto ! Zirveye davet etmedi !",
-      "url": "https://www.haber7.com/dunya/haber/3684909-trumptan-g20nin-kurucu-ulkesine-veto-zirveye-davet-etmedi",
-      "domain": "haber7.com",
-      "language": "Turkish",
-      "sourceCountry": "Turkey",
-      "seenAt": "2026-12-15T04:30:00Z",
-      "firstSeenAt": "2026-12-15T04:30:00Z",
-      "topicIds": [
-        "gas-markets"
-      ],
-      "topics": [
-        "Gas markets"
-      ],
-      "assets": [
-        "gas-uk",
-        "gas-us"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "87ad348772845d1706d3",
-      "title": "Nessel looks back at civil cases some successful , some not during 8 years in office",
-      "url": "https://www.wmuk.org/2026-12-14/nessel-looks-back-at-civil-cases-some-successful-some-not-during-8-years-in-office",
-      "domain": "wmuk.org",
-      "language": "English",
-      "sourceCountry": "United States",
-      "seenAt": "2026-12-15T04:30:00Z",
-      "firstSeenAt": "2026-12-15T04:30:00Z",
-      "topicIds": [
-        "gas-markets"
-      ],
-      "topics": [
-        "Gas markets"
-      ],
-      "assets": [
-        "gas-uk",
-        "gas-us"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "73e39853013b163f4a06",
-      "title": "Study recommends increase in Danville utility rates",
-      "url": "https://www.wdbj7.com/2026/12/15/study-recommends-increase-danville-utility-rates/",
-      "domain": "wdbj7.com",
-      "language": "English",
-      "sourceCountry": "United States",
-      "seenAt": "2026-12-15T04:30:00Z",
-      "firstSeenAt": "2026-12-15T04:30:00Z",
-      "topicIds": [
-        "gas-markets"
-      ],
-      "topics": [
-        "Gas markets"
-      ],
-      "assets": [
-        "gas-uk",
-        "gas-us"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "6e22e06ce3b66a9441b7",
-      "title": "Невидимые швы мировой экономики - АНАЛИЗ от Азера Ахмедбейли",
-      "url": "https://news.day.az/politics/1880773.html",
-      "domain": "news.day.az",
-      "language": "Russian",
-      "sourceCountry": "Azerbaijan",
-      "seenAt": "2026-12-15T04:30:00Z",
-      "firstSeenAt": "2026-12-15T04:30:00Z",
-      "topicIds": [
-        "gas-markets"
-      ],
-      "topics": [
-        "Gas markets"
-      ],
-      "assets": [
-        "gas-uk",
-        "gas-us"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "9bc9f6a8ff9ed3e03771",
-      "title": "Queensland budget takes $2 . 5b stamp - duty hit amid property market slump",
-      "url": "https://www.afr.com/politics/federal/queensland-takes-2-5b-budget-hit-blames-labor-s-tax-changes-20261215-p61mi5",
-      "domain": "afr.com",
-      "language": "English",
-      "sourceCountry": "Australia",
-      "seenAt": "2026-12-15T04:30:00Z",
-      "firstSeenAt": "2026-12-15T04:30:00Z",
-      "topicIds": [
-        "gas-markets"
-      ],
-      "topics": [
-        "Gas markets"
-      ],
-      "assets": [
-        "gas-uk",
-        "gas-us"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 1
-    },
-    {
-      "id": "02f7ab9403ddaa7abe63",
-      "title": "Coal terminal failure threaten electricity generation - Newspaper",
-      "url": "https://www.dawn.com/news/2051346/coal-terminal-failures-threaten-electricity-generation",
-      "domain": "dawn.com",
-      "language": "English",
-      "sourceCountry": "Pakistan",
-      "seenAt": "2026-12-15T04:30:00Z",
-      "firstSeenAt": "2026-12-15T04:30:00Z",
-      "topicIds": [
-        "gas-markets",
-        "macro-policy"
-      ],
-      "topics": [
-        "Gas markets",
-        "Macro, trade & policy"
-      ],
-      "assets": [
+        "brent",
+        "defence",
         "gas-uk",
         "gas-us",
-        "global-equities",
-        "rates",
-        "us-dollar"
-      ],
-      "materialityScore": 14,
-      "sourceTier": "discovery",
-      "verificationStatus": "unverified",
-      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 2
-    },
-    {
-      "id": "d92082490655e744c9bc",
-      "title": "Запасы газа в европейских ПХГ обновили исторические минимумы к середине декабря",
-      "url": "https://energyland.info/news-show--neftegaz-290355",
-      "domain": "energyland.info",
-      "language": "Russian",
-      "sourceCountry": "Russia",
-      "seenAt": "2026-12-15T04:30:00Z",
-      "firstSeenAt": "2026-12-15T04:30:00Z",
-      "topicIds": [
-        "gas-markets"
-      ],
-      "topics": [
-        "Gas markets"
-      ],
-      "assets": [
-        "gas-uk",
-        "gas-us"
+        "uranium",
+        "wti"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -1073,53 +756,56 @@
       "duplicateCount": 1
     },
     {
-      "id": "841928a1502b50904bd1",
-      "title": "수출은 좋은데 중국 소비 · 투자 부진 심화 … 경기 부양책 언제",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=02850326645678848&mediaCodeNo=257",
-      "domain": "edaily.co.kr",
-      "language": "Korean",
-      "sourceCountry": "South Korea",
+      "id": "057cdb15864856236be0",
+      "title": "Ngày 15 / 12 : Giá bạc trong nước và thế giới biến động trái chiều",
+      "url": "https://thoibaotaichinhvietnam.vn/ngay-15-12-gia-bac-trong-nuoc-va-the-gioi-bien-dong-trai-chieu-208514.html",
+      "domain": "thoibaotaichinhvietnam.vn",
+      "language": "Vietnamese",
+      "sourceCountry": "Vietnam",
       "seenAt": "2026-12-15T04:30:00Z",
       "firstSeenAt": "2026-12-15T04:30:00Z",
       "topicIds": [
-        "gas-markets",
-        "macro-policy"
+        "strategic-materials"
       ],
       "topics": [
-        "Gas markets",
-        "Macro, trade & policy"
+        "Strategic materials"
       ],
       "assets": [
-        "gas-uk",
-        "gas-us",
-        "global-equities",
-        "rates",
-        "us-dollar"
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
       "verificationStatus": "unverified",
       "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 2
+      "duplicateCount": 1
     },
     {
-      "id": "7c36b69043ba70fc560e",
-      "title": "控创推出工业边缘AI计算机 ， AI算力最高可达180TOPS",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-12-15/doc-inkeermr4475307.shtml",
+      "id": "6f9ac9544ac3e44906fb",
+      "title": "能量密度逼近500Wh / kg ！ 韩国无负极锂金属电池研究取得新突破",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-15/doc-inkeermp2657691.shtml",
       "domain": "finance.sina.com.cn",
       "language": "Chinese",
       "sourceCountry": "China",
       "seenAt": "2026-12-15T04:30:00Z",
       "firstSeenAt": "2026-12-15T04:30:00Z",
       "topicIds": [
-        "gas-markets"
+        "strategic-materials"
       ],
       "topics": [
-        "Gas markets"
+        "Strategic materials"
       ],
       "assets": [
-        "gas-uk",
-        "gas-us"
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -1128,23 +814,201 @@
       "duplicateCount": 1
     },
     {
-      "id": "ccdd63e662454cdfde3c",
-      "title": "Лидеры по зарплатам добыча нефти и газа : данные Росстата",
-      "url": "https://regions.ru/ekonomika/pochti-v-45-raza-kak-izmenilas-srednjaja-zarplata-za-15-let",
-      "domain": "regions.ru",
-      "language": "Russian",
-      "sourceCountry": "Russia",
+      "id": "190d82bbdd3c5399c528",
+      "title": "柔軟性と導電性を両立した電子部品外部電極向け樹脂銅ペーストを開発 ｜共同通信PRワイヤー プレスリリース｜京都新聞デジタル 京都 ・ 滋賀のニュースサイト",
+      "url": "https://www.kyoto-np.co.jp/ud/pressrelease/6b20bdc7126217bcd3000003",
+      "domain": "kyoto-np.co.jp",
+      "language": "Japanese",
+      "sourceCountry": "Japan",
       "seenAt": "2026-12-15T04:30:00Z",
       "firstSeenAt": "2026-12-15T04:30:00Z",
       "topicIds": [
-        "gas-markets"
+        "strategic-materials"
       ],
       "topics": [
-        "Gas markets"
+        "Strategic materials"
       ],
       "assets": [
-        "gas-uk",
-        "gas-us"
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "b10b01340deb2dbe86a6",
+      "title": "Today Gold Price in Pakistan – 18 , 21 , 22 , 24Karat Gold Rate Per Tola",
+      "url": "https://en.dailypakistan.com.pk/15-Dec-2026/today-gold-price-in-pakistan-18-21-22-24karat-gold-rate-per-tola-15-december-2026",
+      "domain": "en.dailypakistan.com.pk",
+      "language": "English",
+      "sourceCountry": "Pakistan",
+      "seenAt": "2026-12-15T04:30:00Z",
+      "firstSeenAt": "2026-12-15T04:30:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "7aa3bef1226e9e283e0d",
+      "title": "ExGen Reports Improved Economics and Extended Mine Life at the Empire Copper - Gold - Silver Project",
+      "url": "https://www.northernnews.ca/press-releases/globe-newswire/exgen-reports-improved-economics-and-extended-mine-life-at-the-empire-copper-gold-silver-project/",
+      "domain": "northernnews.ca",
+      "language": "English",
+      "sourceCountry": "Canada",
+      "seenAt": "2026-12-15T04:30:00Z",
+      "firstSeenAt": "2026-12-15T04:30:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "088b1bfad8bc0a2170f5",
+      "title": "8 diseños de uñas navideñas color negro para lucir en diciembre 2026 : presume unas manos elegantes , sofisticadas y llenas de estilo",
+      "url": "https://www.tvazteca.com/aztecauno/estilo-de-vida/8-disenos-de-unas-navidenas-color-negro-para-lucir-en-diciembre-2026-presume-unas-manos-elegantes-sofisticadas-y-llenas-de-estilo/",
+      "domain": "tvazteca.com",
+      "language": "Spanish",
+      "sourceCountry": "Mexico",
+      "seenAt": "2026-12-15T04:30:00Z",
+      "firstSeenAt": "2026-12-15T04:30:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "aa07fb69904caaeb6354",
+      "title": "4 diseños de uñas con relieve 3D y efecto chrome que se ven lujosas",
+      "url": "https://www.tvazteca.com/aztecauno/estilo-de-vida/4-disenos-de-unas-con-relieve-3d-y-efecto-chrome-que-se-ven-super-lujosas/",
+      "domain": "tvazteca.com",
+      "language": "Spanish",
+      "sourceCountry": "Mexico",
+      "seenAt": "2026-12-15T04:30:00Z",
+      "firstSeenAt": "2026-12-15T04:30:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "64ecdf254892cc2ea4fe",
+      "title": "午盘播报 12月15日 周二 _ 东方财富网",
+      "url": "https://finance.eastmoney.com/a/202612153955607717.html",
+      "domain": "finance.eastmoney.com",
+      "language": "Chinese",
+      "sourceCountry": "China",
+      "seenAt": "2026-12-15T04:30:00Z",
+      "firstSeenAt": "2026-12-15T04:30:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "7e7bba9cf0576a2a118b",
+      "title": "Dàn xe máy độc lạ xuất hiện tại TPHCM , giá từ 225 triệu đồng - Xe máy",
+      "url": "https://vietgiaitri.com/dan-xe-may-doc-la-xuat-hien-tai-tphcm-gia-tu-225-trieu-dong-20261215i7835321/",
+      "domain": "vietgiaitri.com",
+      "language": "Vietnamese",
+      "sourceCountry": "Vietnam",
+      "seenAt": "2026-12-15T04:30:00Z",
+      "firstSeenAt": "2026-12-15T04:30:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -1162,47 +1026,61 @@
       "seenAt": "2026-12-15T04:30:00Z",
       "firstSeenAt": "2026-12-15T04:30:00Z",
       "topicIds": [
+        "energy-security",
         "gas-markets",
-        "semiconductors-ai"
+        "strategic-materials"
       ],
       "topics": [
+        "Energy & security",
         "Gas markets",
-        "Semiconductors & AI infrastructure"
+        "Strategic materials"
       ],
       "assets": [
-        "ai-infrastructure",
+        "brent",
+        "copper",
+        "defence",
         "gas-uk",
         "gas-us",
-        "semiconductors"
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium",
+        "wti"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
       "verificationStatus": "unverified",
       "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
-      "duplicateCount": 2
+      "duplicateCount": 3
     },
     {
-      "id": "66205e7de55571078c02",
-      "title": "德银 ： AI瓶颈或从芯片转向数据中心 ， 2029年起美国容量或跟不上芯片存量",
-      "url": "https://www.163.com/dy/article/LE6HLPJB05198NMR.html",
-      "domain": "163.com",
+      "id": "7aaecba9df2986bfbd33",
+      "title": "机构看金市 ： 12月15日 _ 东方财富网",
+      "url": "https://finance.eastmoney.com/a/202612153955597964.html",
+      "domain": "finance.eastmoney.com",
       "language": "Chinese",
       "sourceCountry": "China",
       "seenAt": "2026-12-15T04:30:00Z",
       "firstSeenAt": "2026-12-15T04:30:00Z",
       "topicIds": [
-        "gas-markets",
-        "semiconductors-ai"
+        "macro-policy",
+        "strategic-materials"
       ],
       "topics": [
-        "Gas markets",
-        "Semiconductors & AI infrastructure"
+        "Macro, trade & policy",
+        "Strategic materials"
       ],
       "assets": [
-        "ai-infrastructure",
-        "gas-uk",
-        "gas-us",
-        "semiconductors"
+        "copper",
+        "global-equities",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "rates",
+        "silver",
+        "uranium",
+        "us-dollar"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -1211,23 +1089,27 @@
       "duplicateCount": 2
     },
     {
-      "id": "c86b70233f15fd0a7426",
-      "title": "Κίνα : Άνοδος 4 , 6 % στη βιομηχανία , με ταχύτερη αύξηση στην υψηλή τεχνολογία",
-      "url": "https://www.sbctv.gr/2026/12/%CE%B2%CE%B9%CE%BF%CE%BC%CE%B7%CF%87%CE%B1%CE%BD%CE%B9%CE%BA%CE%B7-%CF%80%CE%B1%CF%81%CE%B1%CE%B3%CF%89%CE%B3%CE%B7-10/",
-      "domain": "sbctv.gr",
-      "language": "Greek",
-      "sourceCountry": "Greece",
+      "id": "9d7b4747109593277cb1",
+      "title": "빛 만들고 계산까지 척척 … 양자컴퓨터 소형화 국산 반도체칩 나왔다",
+      "url": "https://biz.heraldcorp.com/article/10969986",
+      "domain": "biz.heraldcorp.com",
+      "language": "Korean",
+      "sourceCountry": "South Korea",
       "seenAt": "2026-12-15T04:30:00Z",
       "firstSeenAt": "2026-12-15T04:30:00Z",
       "topicIds": [
-        "gas-markets"
+        "strategic-materials"
       ],
       "topics": [
-        "Gas markets"
+        "Strategic materials"
       ],
       "assets": [
-        "gas-uk",
-        "gas-us"
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -1236,23 +1118,27 @@
       "duplicateCount": 1
     },
     {
-      "id": "5599d0544d15395ea1b7",
-      "title": "Normalise These Guilty Pleasures Because Frankly Were All Doing Them",
-      "url": "https://www.pedestrian.tv/culture/guilty-pleasures-to-be-proud-of",
-      "domain": "pedestrian.tv",
+      "id": "21e8c023997eb7ba76e3",
+      "title": "Omani honey wins top three places in international competition",
+      "url": "https://timesofoman.com/article/180347-omani-honey-wins-top-three-places-in-international-competition",
+      "domain": "timesofoman.com",
       "language": "English",
-      "sourceCountry": "Australia",
+      "sourceCountry": "Oman",
       "seenAt": "2026-12-15T04:30:00Z",
       "firstSeenAt": "2026-12-15T04:30:00Z",
       "topicIds": [
-        "gas-markets"
+        "strategic-materials"
       ],
       "topics": [
-        "Gas markets"
+        "Strategic materials"
       ],
       "assets": [
-        "gas-uk",
-        "gas-us"
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -1261,23 +1147,307 @@
       "duplicateCount": 1
     },
     {
-      "id": "969e5edd91a5ecb3a682",
-      "title": "Diputada Analí Márquez niega pactos tras ausencia de JPP en censura al canciller",
-      "url": "https://larepublica.pe:443/politica/2026/12/14/diputada-anali-marquez-niega-pactos-tras-ausencia-de-jpp-en-censura-al-canciller-hnews-282898",
-      "domain": "larepublica.pe",
-      "language": "Spanish",
-      "sourceCountry": "Peru",
+      "id": "777d5d7fd7e9613eba99",
+      "title": "Người đàn bà giấu vàng vào vùng kín hòng qua mặt lực lượng chức năng",
+      "url": "https://anninhthudo.vn/nguoi-dan-ba-giau-vang-vao-vung-kin-hong-qua-mat-luc-luong-chuc-nang-post679372.antd",
+      "domain": "anninhthudo.vn",
+      "language": "Vietnamese",
+      "sourceCountry": "Vietnam",
       "seenAt": "2026-12-15T04:30:00Z",
       "firstSeenAt": "2026-12-15T04:30:00Z",
       "topicIds": [
-        "gas-markets"
+        "strategic-materials"
       ],
       "topics": [
-        "Gas markets"
+        "Strategic materials"
       ],
       "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "633a11cac0fa1e350aee",
+      "title": "港股午评 ： 恒指跌1 . 24 % 科指跌1 . 56 % 科网股普跌 锂电池股走弱",
+      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-15/doc-inkeermp2658955.shtml",
+      "domain": "finance.sina.com.cn",
+      "language": "Chinese",
+      "sourceCountry": "China",
+      "seenAt": "2026-12-15T04:30:00Z",
+      "firstSeenAt": "2026-12-15T04:30:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "3950fc7a897e85d32ccd",
+      "title": "Trade Gap Yawns to Just Shy of $50 billion",
+      "url": "https://economictimes.indiatimes.com/epaper/delhicapital/2026/dec/15/et-front/trade-gap-yawns-to-just-shy-of-50b/articleshow/136740459.cms",
+      "domain": "economictimes.indiatimes.com",
+      "language": "English",
+      "sourceCountry": "India",
+      "seenAt": "2026-12-15T04:30:00Z",
+      "firstSeenAt": "2026-12-15T04:30:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "99ed48fc7393a640fec5",
+      "title": "6 loại cây cảnh rất hợp trồng trong nhà năm Đinh Mùi 2027",
+      "url": "https://kenh14.vn/6-loai-cay-canh-rat-hop-trong-trong-nha-nam-dinh-mui-2027-215261214165857946.chn",
+      "domain": "kenh14.vn",
+      "language": "Vietnamese",
+      "sourceCountry": "Vietnam",
+      "seenAt": "2026-12-15T04:30:00Z",
+      "firstSeenAt": "2026-12-15T04:30:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "068d550174317dc1dbc5",
+      "title": "La energía nuclear es necesaria",
+      "url": "https://www.laregion.es/opinion/energia-nuclear-necesaria_1_20261215-4531454.html",
+      "domain": "laregion.es",
+      "language": "Spanish",
+      "sourceCountry": "Spain",
+      "seenAt": "2026-12-15T04:30:00Z",
+      "firstSeenAt": "2026-12-15T04:30:00Z",
+      "topicIds": [
+        "energy-security",
+        "strategic-materials"
+      ],
+      "topics": [
+        "Energy & security",
+        "Strategic materials"
+      ],
+      "assets": [
+        "brent",
+        "copper",
+        "defence",
         "gas-uk",
-        "gas-us"
+        "gas-us",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium",
+        "wti"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 2
+    },
+    {
+      "id": "85b20101e7f433dc5cb0",
+      "title": "Giá vàng lao dốc 27 USD : Cơ hội bắt đáy hay bẫy rủi ro ?",
+      "url": "https://motthegioi.vn/gia-vang-lao-doc-27-usd/",
+      "domain": "motthegioi.vn",
+      "language": "Vietnamese",
+      "sourceCountry": "Vietnam",
+      "seenAt": "2026-12-15T04:30:00Z",
+      "firstSeenAt": "2026-12-15T04:30:00Z",
+      "topicIds": [
+        "energy-security",
+        "macro-policy",
+        "strategic-materials"
+      ],
+      "topics": [
+        "Energy & security",
+        "Macro, trade & policy",
+        "Strategic materials"
+      ],
+      "assets": [
+        "brent",
+        "copper",
+        "defence",
+        "gas-uk",
+        "gas-us",
+        "global-equities",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "rates",
+        "silver",
+        "uranium",
+        "us-dollar",
+        "wti"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 3
+    },
+    {
+      "id": "7fc72999abd0988b90d2",
+      "title": "Effie Awards Poland 2026 : Grand Prix dla Wedla , 2012 Agency i TBWA Warsaw agencjami roku",
+      "url": "https://www.wirtualnemedia.pl/effie-awards-poland-2026-grand-prix-dla-wedla-2012-agency-i-tbwa-warsaw-agencjami-roku,7361573056154080a",
+      "domain": "wirtualnemedia.pl",
+      "language": "Polish",
+      "sourceCountry": "Poland",
+      "seenAt": "2026-12-15T04:30:00Z",
+      "firstSeenAt": "2026-12-15T04:30:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "3bdad8859a935679905f",
+      "title": "Pakistan , 3 regional powers step up Afghan diplomacy - Newspaper",
+      "url": "https://www.dawn.com/news/2051352/pakistan-3-regional-powers-step-up-afghan-diplomacy",
+      "domain": "dawn.com",
+      "language": "English",
+      "sourceCountry": "Pakistan",
+      "seenAt": "2026-12-15T04:30:00Z",
+      "firstSeenAt": "2026-12-15T04:30:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "15d359fb96a13cb4a08d",
+      "title": "Giá vàng hôm nay 15 / 12 : Lùi về mốc thấp nhất trong 12 ngày qua",
+      "url": "https://kenh14.vn/gia-vang-hom-nay-15-12-lui-ve-moc-thap-nhat-trong-12-ngay-qua-215261215092219614.chn",
+      "domain": "kenh14.vn",
+      "language": "Vietnamese",
+      "sourceCountry": "Vietnam",
+      "seenAt": "2026-12-15T04:30:00Z",
+      "firstSeenAt": "2026-12-15T04:30:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
+      ],
+      "materialityScore": 14,
+      "sourceTier": "discovery",
+      "verificationStatus": "unverified",
+      "verificationNote": "Discovery lead only. Confirm against an official filing, company release, government source or trusted financial wire.",
+      "duplicateCount": 1
+    },
+    {
+      "id": "9123e23f9c66b21592f2",
+      "title": "Mở rộng quốc lộ 3 qua Sóc Sơn tăng vốn hơn 551 tỷ đồng",
+      "url": "https://anninhthudo.vn/vi-sao-du-an-mo-rong-quoc-lo-3-qua-soc-son-tang-von-hon-550-ty-dong-post679381.antd",
+      "domain": "anninhthudo.vn",
+      "language": "Vietnamese",
+      "sourceCountry": "Vietnam",
+      "seenAt": "2026-12-15T04:30:00Z",
+      "firstSeenAt": "2026-12-15T04:30:00Z",
+      "topicIds": [
+        "strategic-materials"
+      ],
+      "topics": [
+        "Strategic materials"
+      ],
+      "assets": [
+        "copper",
+        "gold",
+        "lithium",
+        "rare-earths",
+        "silver",
+        "uranium"
       ],
       "materialityScore": 14,
       "sourceTier": "discovery",
@@ -1292,10 +1462,10 @@
       "source": "GDELT DOC 2.0 public API",
       "status": "partial",
       "observationDate": "2026-12-15T15:30:00Z",
-      "lastSuccessfulAt": "2026-12-15T19:18:34Z",
+      "lastSuccessfulAt": "2026-12-15T23:21:00Z",
       "expectedCadence": "Hourly",
-      "detail": "48 discovery leads selected from 136 returned records across 3/6 successful queries.",
-      "error": "strategic-materials: HTTPError: HTTP Error 429: Too Many Requests; ags-softs: HTTPError: HTTP Error 429: Too Many Requests; energy-security: HTTPError: HTTP Error 429: Too Many Requests",
+      "detail": "48 discovery leads selected from 186 returned records across 4/6 successful queries.",
+      "error": "ags-softs: HTTPError: HTTP Error 429: Too Many Requests; semiconductors-ai: HTTPError: HTTP Error 429: Too Many Requests",
       "url": "https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/"
     }
   ],
